@@ -1,9 +1,8 @@
 /* Hey Fabs HQ service worker: offline shell + fresh data. Doubles as the OneSignal worker when push is on. */
-if (new URL(self.location.href).searchParams.get("onesignal") === "1") {
-  try { importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js"); } catch (e) { /* push disabled */ }
-}
+// Always load OneSignal's worker code: OneSignal re-registers this file under its own query string, so a URL flag can't be relied on.
+try { importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js"); } catch (e) { /* push disabled */ }
 
-const VERSION = "hq-v3";
+const VERSION = "hq-v4";
 const SHELL = ["./", "index.html", "css/style.css", "js/app.js", "manifest.webmanifest", "config.json"];
 
 self.addEventListener("install", (e) => {

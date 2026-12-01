@@ -255,7 +255,7 @@
     window.addEventListener("hashchange", render);
     render(); setupTheme(); setupInstall(); setupNotify();
     if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-      navigator.serviceWorker.register(`sw.js${state.config.onesignalAppId ? "?onesignal=1" : ""}`).catch(() => {});
+      navigator.serviceWorker.register("sw.js").catch(() => {});
     }
   }
   boot();

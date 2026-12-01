@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:14:23+00:00",
+  "generated_at": "2026-12-01T14:24:16+00:00",
   "source": "https://github.com/MicrosoftDocs/fabric-docs/blob/main/docs/fundamentals/whats-new.md",
   "learn_url": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
   "workloads": [
@@ -26,14 +26,56 @@
   },
   "items": [
     {
+      "id": "sql-analytics-endpoint-metadata-sync",
+      "title": "SQL analytics endpoint metadata sync",
+      "summary": "New metadata sync on SQL analytics endpoint provides improved data freshness, and performance. For more information, see SQL analytics endpoint metadata sync",
+      "status": "ga",
+      "workload": "Data Engineering",
+      "date": "2026-11-19",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "New metadata sync on SQL analytics endpoint",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/sql-analytics-endpoint-metadata-sync#new-metadata-sync"
+        },
+        {
+          "label": "SQL analytics endpoint metadata sync",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/sql-analytics-endpoint-metadata-sync"
+        }
+      ]
+    },
+    {
+      "id": "publish-and-consume-business-events-from-eventstream",
+      "title": "Publish and consume Business Events from Eventstream",
+      "summary": "Turn streaming data into business events and consume them in Eventstream to filter, transform, and route business signals in real time. For more information, see Publish business events from an eventstream and Consume business events in an eventstream.",
+      "status": "ga",
+      "workload": "Real-Time Intelligence",
+      "date": "2026-11-18",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "Publish business events from an eventstream",
+          "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/event-streams/add-destination-business-events"
+        },
+        {
+          "label": "Consume business events in an eventstream",
+          "url": "https://learn.microsoft.com/en-us/fabric/real-time-hub/add-source-business-events"
+        }
+      ]
+    },
+    {
       "id": "database-hub",
       "title": "Database Hub",
       "summary": "Database Hub provides a unified operational experience for managing database estates across Azure, Microsoft Fabric, on-premises environments, and supported multicloud environments.",
       "status": "ga",
       "workload": "Databases",
-      "date": "2026-11-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
+      "date": "2026-11-17",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
       "went_ga": false,
       "links": [
         {
@@ -48,9 +90,9 @@
       "summary": "Mapping data flow transforms in Dataflow Gen2 and the built-in Mapping Data Flow migration experience are generally available. Author, execute, and monitor Spark-based transformations in Fabric, or upgrade eligible Azure Data Factory and Azure Synapse Analytics pipelines containing Mapping Data Flows. For networking restrictions, see MDF transform limitations. For pricing details, see Dataflow Gen2 pricing.",
       "status": "ga",
       "workload": "Data Factory",
-      "date": "2026-11-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
+      "date": "2026-11-17",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
       "went_ga": false,
       "links": [
         {
@@ -72,56 +114,14 @@
       ]
     },
     {
-      "id": "publish-and-consume-business-events-from-eventstream",
-      "title": "Publish and consume Business Events from Eventstream",
-      "summary": "Turn streaming data into business events and consume them in Eventstream to filter, transform, and route business signals in real time. For more information, see Publish business events from an eventstream and Consume business events in an eventstream.",
-      "status": "ga",
-      "workload": "Real-Time Intelligence",
-      "date": "2026-11-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Publish business events from an eventstream",
-          "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/event-streams/add-destination-business-events"
-        },
-        {
-          "label": "Consume business events in an eventstream",
-          "url": "https://learn.microsoft.com/en-us/fabric/real-time-hub/add-source-business-events"
-        }
-      ]
-    },
-    {
-      "id": "sql-analytics-endpoint-metadata-sync",
-      "title": "SQL analytics endpoint metadata sync",
-      "summary": "New metadata sync on SQL analytics endpoint provides improved data freshness, and performance. For more information, see SQL analytics endpoint metadata sync",
-      "status": "ga",
-      "workload": "Data Engineering",
-      "date": "2026-11-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "New metadata sync on SQL analytics endpoint",
-          "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/sql-analytics-endpoint-metadata-sync#new-metadata-sync"
-        },
-        {
-          "label": "SQL analytics endpoint metadata sync",
-          "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/sql-analytics-endpoint-metadata-sync"
-        }
-      ]
-    },
-    {
       "id": "workspace-level-surge-protection",
       "title": "Workspace-level surge protection",
       "summary": "Workspace-level surge protection lets capacity admins cap a workspace's compute consumption, automatically or manually block excessive consumers, exempt mission-critical workspaces, and restore blocked workspaces. For release status, see the Microsoft Fabric roadmap. For more information, see Manage surge protection for Fabric capacities.",
       "status": "ga",
       "workload": "Admin & Capacity",
-      "date": "2026-11-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
+      "date": "2026-11-17",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
       "went_ga": false,
       "links": [
         {
@@ -131,6 +131,170 @@
         {
           "label": "Manage surge protection for Fabric capacities",
           "url": "https://learn.microsoft.com/en-us/fabric/enterprise/surge-protection#workspace-level-surge-protection"
+        }
+      ]
+    },
+    {
+      "id": "capacity-overage",
+      "title": "Capacity overage",
+      "summary": "Capacity overage is now generally available for Fabric F SKUs and is enabled by default when you create a capacity. It pays for eligible excess capacity usage to help prevent throttling, up to a configurable rolling 24-hour threshold. For more information, see Capacity overage in Microsoft Fabric and Enable capacity overage in Microsoft Fabric.",
+      "status": "ga",
+      "workload": "Admin & Capacity",
+      "date": "2026-09-29",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "Capacity overage in Microsoft Fabric",
+          "url": "https://learn.microsoft.com/en-us/fabric/enterprise/capacity-overage-overview"
+        },
+        {
+          "label": "Enable capacity overage in Microsoft Fabric",
+          "url": "https://learn.microsoft.com/en-us/fabric/enterprise/enable-capacity-overage"
+        }
+      ]
+    },
+    {
+      "id": "dbt-job-in-fabric-data-factory",
+      "title": "dbt job in Fabric Data Factory",
+      "summary": "dbt job in Fabric Data Factory lets you author, schedule, and monitor dbt projects natively with serverless execution, integrated testing and documentation, and governance through Microsoft Entra ID and SQL security policies. For more information, see dbt job in Microsoft Fabric.",
+      "status": "ga",
+      "workload": "Data Factory",
+      "date": "2026-09-29",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "dbt job in Microsoft Fabric",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-factory/dbt-job-overview"
+        }
+      ]
+    },
+    {
+      "id": "sharepoint-list-mirroring",
+      "title": "SharePoint List mirroring",
+      "summary": "SharePoint List mirroring is now generally available. You can continuously replicate SharePoint list data into OneLake and use it across Fabric workloads. For more information, see SharePoint List mirroring.",
+      "status": "ga",
+      "workload": "OneLake",
+      "date": "2026-09-29",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "SharePoint List mirroring",
+          "url": "https://learn.microsoft.com/en-us/fabric/mirroring/sharepoint-list"
+        }
+      ]
+    },
+    {
+      "id": "vector-indexes-and-vector-search-in-sql-database-in-fabric",
+      "title": "Vector indexes and vector search in SQL database in Fabric",
+      "summary": "Vector indexes and vector search in SQL database in Fabric are now generally available. For more information, see CREATE VECTOR INDEX and Vector indexes and vector search general availability.",
+      "status": "ga",
+      "workload": "Databases",
+      "date": "2026-09-29",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "Vector indexes and vector search in SQL database in Fabric",
+          "url": "https://learn.microsoft.com/en-us/sql/sql-server/ai/vectors?view=fabric-sqldb&preserve-view=true"
+        },
+        {
+          "label": "CREATE VECTOR INDEX",
+          "url": "https://learn.microsoft.com/en-us/sql/t-sql/statements/create-vector-index-transact-sql?view=fabric-sqldb&preserve-view=true"
+        },
+        {
+          "label": "Vector indexes and vector search general availability",
+          "url": "https://aka.ms/azuresql-vectorindex-ga"
+        }
+      ]
+    },
+    {
+      "id": "result-set-caching",
+      "title": "Result set caching",
+      "summary": "Result set caching works by persisting the final result sets for applicable SELECT T-SQL queries, bypassing complex compilation and data processing of the original query to return queries faster. To learn more, review the preview announcement at Result Set Caching for Microsoft Fabric Data Warehouse. Result set caching is enabled by default.",
+      "status": "ga",
+      "workload": "Data Warehouse",
+      "date": "2026-09-23",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "Result set caching",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/result-set-caching"
+        },
+        {
+          "label": "Result Set Caching for Microsoft Fabric Data Warehouse",
+          "url": "https://blog.fabric.microsoft.com/blog/result-set-caching-preview-for-microsoft-fabric?ft=All"
+        }
+      ]
+    },
+    {
+      "id": "fabric-networking-communication-policies-admin-api",
+      "title": "Fabric networking communication policies Admin API",
+      "summary": "The List Networking Communication Policies Admin API provides a tenant-wide, paginated view of workspace inbound and outbound networking policies. For more information, see List Networking Communication Policies.",
+      "status": "ga",
+      "workload": "Power BI",
+      "date": "2026-09-09",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "List Networking Communication Policies Admin API",
+          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Get-tenant-wide-visibility-into-workspace-networking-policies/ba-p/5361690"
+        },
+        {
+          "label": "List Networking Communication Policies",
+          "url": "https://learn.microsoft.com/en-us/rest/api/fabric/admin/workspaces/list-networking-communication-policies"
+        }
+      ]
+    },
+    {
+      "id": "odbc-to-adbc-driver-transition",
+      "title": "ODBC to ADBC driver transition",
+      "summary": "ADBC drivers for supported Power BI and Fabric connectors are available for validation before they become the default and embedded ODBC drivers are disabled. For more information, see Transition from ODBC to ADBC drivers.",
+      "status": "ga",
+      "workload": "Power BI",
+      "date": "2026-09-09",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "ADBC drivers for supported Power BI and Fabric connectors",
+          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Start-validating-today-The-ODBC-to-ADBC-driver-transition-in/ba-p/5362917"
+        },
+        {
+          "label": "Transition from ODBC to ADBC drivers",
+          "url": "https://learn.microsoft.com/en-us/power-query/transition-to-adbc"
+        }
+      ]
+    },
+    {
+      "id": "sql-query-editor-enhancements",
+      "title": "SQL query editor enhancements",
+      "summary": "SQL query editor enhancements add a faster results grid, scalable object explorer and IntelliSense, autosave controls, bulk query management, .sql file import and export, and integrations with OneLake analytics and semantic models. For more information, see SQL query editor.",
+      "status": "ga",
+      "workload": "Data Warehouse",
+      "date": "2026-09-09",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "SQL query editor enhancements",
+          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Advancing-the-Microsoft-Fabric-SQL-Query-Editor/ba-p/5364033"
+        },
+        {
+          "label": "SQL query editor",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/sql-query-editor"
         }
       ]
     },
@@ -447,27 +611,6 @@
         {
           "label": "Capacity Metrics app",
           "url": "https://learn.microsoft.com/en-us/fabric/enterprise/metrics-app"
-        }
-      ]
-    },
-    {
-      "id": "capacity-overage",
-      "title": "Capacity overage",
-      "summary": "Capacity overage is now generally available for Fabric F SKUs and is enabled by default when you create a capacity. It pays for eligible excess capacity usage to help prevent throttling, up to a configurable rolling 24-hour threshold. For more information, see Capacity overage in Microsoft Fabric and Enable capacity overage in Microsoft Fabric.",
-      "status": "ga",
-      "workload": "Admin & Capacity",
-      "date": "2026-09-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Capacity overage in Microsoft Fabric",
-          "url": "https://learn.microsoft.com/en-us/fabric/enterprise/capacity-overage-overview"
-        },
-        {
-          "label": "Enable capacity overage in Microsoft Fabric",
-          "url": "https://learn.microsoft.com/en-us/fabric/enterprise/enable-capacity-overage"
         }
       ]
     },
@@ -1006,23 +1149,6 @@
       ]
     },
     {
-      "id": "dbt-job-in-fabric-data-factory",
-      "title": "dbt job in Fabric Data Factory",
-      "summary": "dbt job in Fabric Data Factory lets you author, schedule, and monitor dbt projects natively with serverless execution, integrated testing and documentation, and governance through Microsoft Entra ID and SQL security policies. For more information, see dbt job in Microsoft Fabric.",
-      "status": "ga",
-      "workload": "Data Factory",
-      "date": "2026-09-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "dbt job in Microsoft Fabric",
-          "url": "https://learn.microsoft.com/en-us/fabric/data-factory/dbt-job-overview"
-        }
-      ]
-    },
-    {
       "id": "delegated-custom-live-pool-management",
       "title": "Delegated Custom Live Pool management",
       "summary": "Delegated Custom Live Pool management (Preview) lets workspace Members configure pools through Fabric environments when an administrator enables delegation. For more information, see Configure Custom Live Pools.",
@@ -1452,27 +1578,6 @@
       ]
     },
     {
-      "id": "fabric-networking-communication-policies-admin-api",
-      "title": "Fabric networking communication policies Admin API",
-      "summary": "The List Networking Communication Policies Admin API provides a tenant-wide, paginated view of workspace inbound and outbound networking policies. For more information, see List Networking Communication Policies.",
-      "status": "ga",
-      "workload": "Power BI",
-      "date": "2026-09-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "List Networking Communication Policies Admin API",
-          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Get-tenant-wide-visibility-into-workspace-networking-policies/ba-p/5361690"
-        },
-        {
-          "label": "List Networking Communication Policies",
-          "url": "https://learn.microsoft.com/en-us/rest/api/fabric/admin/workspaces/list-networking-communication-policies"
-        }
-      ]
-    },
-    {
       "id": "file-level-git-commit",
       "title": "File-level Git commit",
       "summary": "File-level Git commit (Preview) commits selected files from a supported Fabric item while unfinished files remain in the workspace. For more information, see Compare and commit Fabric items.",
@@ -1877,27 +1982,6 @@
       ]
     },
     {
-      "id": "odbc-to-adbc-driver-transition",
-      "title": "ODBC to ADBC driver transition",
-      "summary": "ADBC drivers for supported Power BI and Fabric connectors are available for validation before they become the default and embedded ODBC drivers are disabled. For more information, see Transition from ODBC to ADBC drivers.",
-      "status": "ga",
-      "workload": "Power BI",
-      "date": "2026-09-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "ADBC drivers for supported Power BI and Fabric connectors",
-          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Start-validating-today-The-ODBC-to-ADBC-driver-transition-in/ba-p/5362917"
-        },
-        {
-          "label": "Transition from ODBC to ADBC drivers",
-          "url": "https://learn.microsoft.com/en-us/power-query/transition-to-adbc"
-        }
-      ]
-    },
-    {
       "id": "onelake-catalog-govern-experience",
       "title": "OneLake catalog Govern experience",
       "summary": "OneLake catalog Govern experience centralizes governance for tenants, domains, capacities, workspaces, tags, and policies. For more information, see Govern your data estate.",
@@ -2121,27 +2205,6 @@
       ]
     },
     {
-      "id": "result-set-caching",
-      "title": "Result set caching",
-      "summary": "Result set caching works by persisting the final result sets for applicable SELECT T-SQL queries, bypassing complex compilation and data processing of the original query to return queries faster. To learn more, review the preview announcement at Result Set Caching for Microsoft Fabric Data Warehouse. Result set caching is enabled by default.",
-      "status": "ga",
-      "workload": "Data Warehouse",
-      "date": "2026-09-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Result set caching",
-          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/result-set-caching"
-        },
-        {
-          "label": "Result Set Caching for Microsoft Fabric Data Warehouse",
-          "url": "https://blog.fabric.microsoft.com/blog/result-set-caching-preview-for-microsoft-fabric?ft=All"
-        }
-      ]
-    },
-    {
       "id": "richer-real-time-dashboard-visuals",
       "title": "Richer Real-Time Dashboard visuals",
       "summary": "Richer Real-Time Dashboard visuals add responsive KPI modes, reference lines, titles, text, and dividers. For more information, see Customize Real-Time Dashboard visuals.",
@@ -2197,23 +2260,6 @@
         {
           "label": "Copy job connectors",
           "url": "https://learn.microsoft.com/en-us/fabric/data-factory/copy-job-connectors"
-        }
-      ]
-    },
-    {
-      "id": "sharepoint-list-mirroring",
-      "title": "SharePoint List mirroring",
-      "summary": "SharePoint List mirroring is now generally available. You can continuously replicate SharePoint list data into OneLake and use it across Fabric workloads. For more information, see SharePoint List mirroring.",
-      "status": "ga",
-      "workload": "OneLake",
-      "date": "2026-09-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "SharePoint List mirroring",
-          "url": "https://learn.microsoft.com/en-us/fabric/mirroring/sharepoint-list"
         }
       ]
     },
@@ -2319,27 +2365,6 @@
       ]
     },
     {
-      "id": "sql-query-editor-enhancements",
-      "title": "SQL query editor enhancements",
-      "summary": "SQL query editor enhancements add a faster results grid, scalable object explorer and IntelliSense, autosave controls, bulk query management, .sql file import and export, and integrations with OneLake analytics and semantic models. For more information, see SQL query editor.",
-      "status": "ga",
-      "workload": "Data Warehouse",
-      "date": "2026-09-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "SQL query editor enhancements",
-          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Advancing-the-Microsoft-Fabric-SQL-Query-Editor/ba-p/5364033"
-        },
-        {
-          "label": "SQL query editor",
-          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/sql-query-editor"
-        }
-      ]
-    },
-    {
       "id": "telmai-data-reliability",
       "title": "Telmai Data Reliability",
       "summary": "Telmai Data Reliability for Fabric monitors OneLake tables for volume, schema, freshness, and completeness changes.",
@@ -2374,31 +2399,6 @@
         {
           "label": "Update policies on accelerated shortcuts",
           "url": "https://aka.ms/qap-up-shortcuts"
-        }
-      ]
-    },
-    {
-      "id": "vector-indexes-and-vector-search-in-sql-database-in-fabric",
-      "title": "Vector indexes and vector search in SQL database in Fabric",
-      "summary": "Vector indexes and vector search in SQL database in Fabric are now generally available. For more information, see CREATE VECTOR INDEX and Vector indexes and vector search general availability.",
-      "status": "ga",
-      "workload": "Databases",
-      "date": "2026-09-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Vector indexes and vector search in SQL database in Fabric",
-          "url": "https://learn.microsoft.com/en-us/sql/sql-server/ai/vectors?view=fabric-sqldb&preserve-view=true"
-        },
-        {
-          "label": "CREATE VECTOR INDEX",
-          "url": "https://learn.microsoft.com/en-us/sql/t-sql/statements/create-vector-index-transact-sql?view=fabric-sqldb&preserve-view=true"
-        },
-        {
-          "label": "Vector indexes and vector search general availability",
-          "url": "https://aka.ms/azuresql-vectorindex-ga"
         }
       ]
     },
@@ -2525,6 +2525,219 @@
       ]
     },
     {
+      "id": "mirroring-for-google-bigquery",
+      "title": "Mirroring for Google BigQuery",
+      "summary": "Mirroring in Fabric offers a simple, low-latency way to continuously replicate your Google BigQuery data into OneLake with no ETL pipelines, no data movement, and no proprietary formats. Once in Fabric, mirrored BigQuery data is queryable in near real time across Power BI Direct Lake, the SQL analytics endpoint, Data Engineering, Data Science, Real-Time Intelligence, and Copilot. For more information, see Mirrored da",
+      "status": "ga",
+      "workload": "OneLake",
+      "date": "2026-08-28",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "Mirroring in Fabric",
+          "url": "https://learn.microsoft.com/en-us/fabric/mirroring/overview"
+        },
+        {
+          "label": "Mirrored databases from Google BigQuery",
+          "url": "https://learn.microsoft.com/en-us/fabric/mirroring/google-bigquery"
+        },
+        {
+          "label": "Tutorial: Set up mirroring for Google BigQuery",
+          "url": "https://learn.microsoft.com/en-us/fabric/mirroring/google-bigquery-tutorial"
+        }
+      ]
+    },
+    {
+      "id": "migration-assistant-to-sql-database",
+      "title": "Migration Assistant to SQL database",
+      "summary": "Migration Assistant to SQL database is generally available and lets you validate a source DACPAC for compatibility before provisioning a SQL database in Fabric. For more information, see Fabric Migration Assistant for SQL database.",
+      "status": "ga",
+      "workload": "Databases",
+      "date": "2026-08-26",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "Migration Assistant to SQL database",
+          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Migration-Assistant-for-SQL-database-Generally-Available/ba-p/5363606"
+        },
+        {
+          "label": "Fabric Migration Assistant for SQL database",
+          "url": "https://learn.microsoft.com/en-us/fabric/database/sql/migration-assistant"
+        }
+      ]
+    },
+    {
+      "id": "warehouse-identity-columns",
+      "title": "Warehouse IDENTITY columns",
+      "summary": "IDENTITY columns are now generally available in Fabric Data Warehouse. You can use IDENTITYINSERT and reseed operations for migration and controlled data loads. For more information, see IDENTITY columns and Use IDENTITY columns to create surrogate keys.",
+      "status": "ga",
+      "workload": "Data Warehouse",
+      "date": "2026-08-26",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "IDENTITY columns",
+          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/IDENTITY-columns-support-for-Identity-Insert-Generally-Available/ba-p/5361138"
+        },
+        {
+          "label": "IDENTITY columns",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/identity"
+        },
+        {
+          "label": "Use IDENTITY columns to create surrogate keys",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/tutorial-identity"
+        }
+      ]
+    },
+    {
+      "id": "powertable-billing-personas",
+      "title": "PowerTable billing personas",
+      "summary": "Billing personas for PowerTable in Fabric Planning are generally available, with role-based billing for Planners, Stakeholders, and Viewers. For more information, see Billing and usage for planning in Fabric.",
+      "status": "ga",
+      "workload": "Fabric IQ & AI",
+      "date": "2026-08-25",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "Billing personas for PowerTable in Fabric Planning are generally available",
+          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Billing-personas-for-PowerTable-within-Planning-in-Fabric-IQ/ba-p/5360168"
+        },
+        {
+          "label": "Billing and usage for planning in Fabric",
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/plan/resources/billing-fabric-plan"
+        }
+      ]
+    },
+    {
+      "id": "real-time-dashboard-kpi-visualization",
+      "title": "Real-Time Dashboard KPI visualization",
+      "summary": "The KPI visualization in Real-Time Dashboards is now generally available, providing at-a-glance metrics with goals, status indicators, trends, and conditional formatting. For more information, see Customize Real-Time Dashboard visuals and Apply conditional formatting in Real-Time Dashboards.",
+      "status": "ga",
+      "workload": "Real-Time Intelligence",
+      "date": "2026-08-25",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "The KPI visualization in Real-Time Dashboards is now generally available",
+          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Monitor-key-metrics-at-a-glance-with-the-new-KPI-visualization/ba-p/5360033"
+        },
+        {
+          "label": "Customize Real-Time Dashboard visuals",
+          "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/dashboard-visuals-customize"
+        },
+        {
+          "label": "Apply conditional formatting in Real-Time Dashboards",
+          "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/dashboard-conditional-formatting"
+        }
+      ]
+    },
+    {
+      "id": "workspace-customer-managed-key-apis",
+      "title": "Workspace customer-managed key APIs",
+      "summary": "Workspace customer-managed key APIs are generally available, so administrators can automate workspace encryption-key assignment and removal. For more information, see Customer-managed keys for Fabric workspaces and Assign workspace encryption.",
+      "status": "ga",
+      "workload": "Governance & Security",
+      "date": "2026-08-25",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "Workspace customer-managed key APIs are generally available",
+          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Customer-Managed-Key-CMK-APIs-for-Microsoft-Fabric-Workspaces/ba-p/5360035"
+        },
+        {
+          "label": "Customer-managed keys for Fabric workspaces",
+          "url": "https://learn.microsoft.com/en-us/fabric/security/workspace-customer-managed-keys"
+        },
+        {
+          "label": "Assign workspace encryption",
+          "url": "https://learn.microsoft.com/en-us/rest/api/fabric/core/workspaces/assign-workspace-encryption"
+        }
+      ]
+    },
+    {
+      "id": "data-source-routing-in-fabric-data-agents",
+      "title": "Data source routing in Fabric data agents",
+      "summary": "Data source routing in Fabric data agents selects the most relevant lakehouse, warehouse, semantic model, or KQL database for each question by using schema metadata, source descriptions, example queries, and routing rules. For more information, see Configure a Fabric data agent and Provide example queries.",
+      "status": "ga",
+      "workload": "Data Science",
+      "date": "2026-08-18",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "Data source routing in Fabric data agents",
+          "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/data-source-routing-in-microsoft-fabric-data-agents-generally-available/5358696"
+        },
+        {
+          "label": "Configure a Fabric data agent",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-configurations"
+        },
+        {
+          "label": "Provide example queries",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-example-queries"
+        }
+      ]
+    },
+    {
+      "id": "capacity-overview-events-in-real-time-hub",
+      "title": "Capacity Overview Events in Real-Time Hub",
+      "summary": "Capacity Overview Events in Real-Time Hub (Generally Available) stream capacity summary and state signals so you can monitor utilization and health, detect throttling or lifecycle changes, and trigger alerts or automated actions. For more information, see Introduction to Azure and Fabric events and Explore Fabric capacity overview events.",
+      "status": "ga",
+      "workload": "Real-Time Intelligence",
+      "date": "2026-08-12",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "Capacity Overview Events in Real-Time Hub (Generally Available)",
+          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Capacity-Overview-Events-in-Real-Time-Hub-Generally-Available/ba-p/5356729"
+        },
+        {
+          "label": "Introduction to Azure and Fabric events",
+          "url": "https://aka.ms/tutorial-capacity-overview-events"
+        },
+        {
+          "label": "Explore Fabric capacity overview events",
+          "url": "https://aka.ms/explore-capacity-overview-events"
+        }
+      ]
+    },
+    {
+      "id": "fabric-runtime-2-0",
+      "title": "Fabric Runtime 2.0",
+      "summary": "Fabric Runtime 2.0 (Generally Available) includes Apache Spark 4.1, Delta Lake 4.2, Python 3.13, Java 21, Scala 2.13, and Azure Linux 3.0, and remains opt-in until its planned default rollout. For more information, see Runtime 2.0 in Fabric.",
+      "status": "ga",
+      "workload": "Data Engineering",
+      "date": "2026-08-12",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "Fabric Runtime 2.0 (Generally Available)",
+          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Runtime-2-0-Generally-Available/ba-p/5326359"
+        },
+        {
+          "label": "Runtime 2.0 in Fabric",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/runtime-2-0"
+        }
+      ]
+    },
+    {
       "id": "activator-rules-in-eventstream",
       "title": "Activator rules in Eventstream",
       "summary": "Activator rules in Eventstream let you create, edit, delete, and open alert rules without leaving Eventstream. For more information, see Add a Fabric Activator destination to an eventstream.",
@@ -2546,31 +2759,6 @@
       ]
     },
     {
-      "id": "capacity-overview-events-in-real-time-hub",
-      "title": "Capacity Overview Events in Real-Time Hub",
-      "summary": "Capacity Overview Events in Real-Time Hub (Generally Available) stream capacity summary and state signals so you can monitor utilization and health, detect throttling or lifecycle changes, and trigger alerts or automated actions. For more information, see Introduction to Azure and Fabric events and Explore Fabric capacity overview events.",
-      "status": "ga",
-      "workload": "Real-Time Intelligence",
-      "date": "2026-08-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Capacity Overview Events in Real-Time Hub (Generally Available)",
-          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Capacity-Overview-Events-in-Real-Time-Hub-Generally-Available/ba-p/5356729"
-        },
-        {
-          "label": "Introduction to Azure and Fabric events",
-          "url": "https://aka.ms/tutorial-capacity-overview-events"
-        },
-        {
-          "label": "Explore Fabric capacity overview events",
-          "url": "https://aka.ms/explore-capacity-overview-events"
-        }
-      ]
-    },
-    {
       "id": "copy-into-with-workspace-identity",
       "title": "COPY INTO with workspace identity",
       "summary": "COPY INTO with workspace identity lets Fabric Data Warehouse load approved data from OneLake or Azure Data Lake Storage Gen2 by using the workspace identity. For more information, see Ingest data into your warehouse using the COPY statement.",
@@ -2588,31 +2776,6 @@
         {
           "label": "Ingest data into your warehouse using the COPY statement",
           "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/ingest-data-copy"
-        }
-      ]
-    },
-    {
-      "id": "data-source-routing-in-fabric-data-agents",
-      "title": "Data source routing in Fabric data agents",
-      "summary": "Data source routing in Fabric data agents selects the most relevant lakehouse, warehouse, semantic model, or KQL database for each question by using schema metadata, source descriptions, example queries, and routing rules. For more information, see Configure a Fabric data agent and Provide example queries.",
-      "status": "ga",
-      "workload": "Data Science",
-      "date": "2026-08-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Data source routing in Fabric data agents",
-          "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/data-source-routing-in-microsoft-fabric-data-agents-generally-available/5358696"
-        },
-        {
-          "label": "Configure a Fabric data agent",
-          "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-configurations"
-        },
-        {
-          "label": "Provide example queries",
-          "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-example-queries"
         }
       ]
     },
@@ -2676,27 +2839,6 @@
       ]
     },
     {
-      "id": "fabric-runtime-2-0",
-      "title": "Fabric Runtime 2.0",
-      "summary": "Fabric Runtime 2.0 (Generally Available) includes Apache Spark 4.1, Delta Lake 4.2, Python 3.13, Java 21, Scala 2.13, and Azure Linux 3.0, and remains opt-in until its planned default rollout. For more information, see Runtime 2.0 in Fabric.",
-      "status": "ga",
-      "workload": "Data Engineering",
-      "date": "2026-08-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Fabric Runtime 2.0 (Generally Available)",
-          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Runtime-2-0-Generally-Available/ba-p/5326359"
-        },
-        {
-          "label": "Runtime 2.0 in Fabric",
-          "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/runtime-2-0"
-        }
-      ]
-    },
-    {
       "id": "git-integration-workspace-relation-api",
       "title": "Git Integration Workspace Relation API",
       "summary": "The Workspace Relations API lets automation create, query, update, and delete relationships between parent and branched workspaces. For more information, see Development process using the Branch out experience.",
@@ -2735,98 +2877,6 @@
         {
           "label": "SQL analytics endpoint metadata synchronization",
           "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/sql-analytics-endpoint-metadata-sync"
-        }
-      ]
-    },
-    {
-      "id": "migration-assistant-to-sql-database",
-      "title": "Migration Assistant to SQL database",
-      "summary": "Migration Assistant to SQL database is generally available and lets you validate a source DACPAC for compatibility before provisioning a SQL database in Fabric. For more information, see Fabric Migration Assistant for SQL database.",
-      "status": "ga",
-      "workload": "Databases",
-      "date": "2026-08-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Migration Assistant to SQL database",
-          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Migration-Assistant-for-SQL-database-Generally-Available/ba-p/5363606"
-        },
-        {
-          "label": "Fabric Migration Assistant for SQL database",
-          "url": "https://learn.microsoft.com/en-us/fabric/database/sql/migration-assistant"
-        }
-      ]
-    },
-    {
-      "id": "mirroring-for-google-bigquery",
-      "title": "Mirroring for Google BigQuery",
-      "summary": "Mirroring in Fabric offers a simple, low-latency way to continuously replicate your Google BigQuery data into OneLake with no ETL pipelines, no data movement, and no proprietary formats. Once in Fabric, mirrored BigQuery data is queryable in near real time across Power BI Direct Lake, the SQL analytics endpoint, Data Engineering, Data Science, Real-Time Intelligence, and Copilot. For more information, see Mirrored da",
-      "status": "ga",
-      "workload": "OneLake",
-      "date": "2026-08-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Mirroring in Fabric",
-          "url": "https://learn.microsoft.com/en-us/fabric/mirroring/overview"
-        },
-        {
-          "label": "Mirrored databases from Google BigQuery",
-          "url": "https://learn.microsoft.com/en-us/fabric/mirroring/google-bigquery"
-        },
-        {
-          "label": "Tutorial: Set up mirroring for Google BigQuery",
-          "url": "https://learn.microsoft.com/en-us/fabric/mirroring/google-bigquery-tutorial"
-        }
-      ]
-    },
-    {
-      "id": "powertable-billing-personas",
-      "title": "PowerTable billing personas",
-      "summary": "Billing personas for PowerTable in Fabric Planning are generally available, with role-based billing for Planners, Stakeholders, and Viewers. For more information, see Billing and usage for planning in Fabric.",
-      "status": "ga",
-      "workload": "Fabric IQ & AI",
-      "date": "2026-08-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Billing personas for PowerTable in Fabric Planning are generally available",
-          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Billing-personas-for-PowerTable-within-Planning-in-Fabric-IQ/ba-p/5360168"
-        },
-        {
-          "label": "Billing and usage for planning in Fabric",
-          "url": "https://learn.microsoft.com/en-us/fabric/iq/plan/resources/billing-fabric-plan"
-        }
-      ]
-    },
-    {
-      "id": "real-time-dashboard-kpi-visualization",
-      "title": "Real-Time Dashboard KPI visualization",
-      "summary": "The KPI visualization in Real-Time Dashboards is now generally available, providing at-a-glance metrics with goals, status indicators, trends, and conditional formatting. For more information, see Customize Real-Time Dashboard visuals and Apply conditional formatting in Real-Time Dashboards.",
-      "status": "ga",
-      "workload": "Real-Time Intelligence",
-      "date": "2026-08-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "The KPI visualization in Real-Time Dashboards is now generally available",
-          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Monitor-key-metrics-at-a-glance-with-the-new-KPI-visualization/ba-p/5360033"
-        },
-        {
-          "label": "Customize Real-Time Dashboard visuals",
-          "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/dashboard-visuals-customize"
-        },
-        {
-          "label": "Apply conditional formatting in Real-Time Dashboards",
-          "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/dashboard-conditional-formatting"
         }
       ]
     },
@@ -2919,52 +2969,23 @@
       ]
     },
     {
-      "id": "warehouse-identity-columns",
-      "title": "Warehouse IDENTITY columns",
-      "summary": "IDENTITY columns are now generally available in Fabric Data Warehouse. You can use IDENTITYINSERT and reseed operations for migration and controlled data loads. For more information, see IDENTITY columns and Use IDENTITY columns to create surrogate keys.",
+      "id": "plan",
+      "title": "Plan",
+      "summary": "Plan in Fabric IQ (Generally Available) is a unified no-code platform for collaborative planning, reporting, analytics, data integration, and management. For more information, see What is plan?",
       "status": "ga",
-      "workload": "Data Warehouse",
-      "date": "2026-08-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
+      "workload": "Fabric IQ & AI",
+      "date": "2026-07-30",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
       "went_ga": false,
       "links": [
         {
-          "label": "IDENTITY columns",
-          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/IDENTITY-columns-support-for-Identity-Insert-Generally-Available/ba-p/5361138"
+          "label": "Plan in Fabric IQ (Generally Available)",
+          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-Enterprise-planning-to-the-AI-Era-with-Planning-in/ba-p/5326315"
         },
         {
-          "label": "IDENTITY columns",
-          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/identity"
-        },
-        {
-          "label": "Use IDENTITY columns to create surrogate keys",
-          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/tutorial-identity"
-        }
-      ]
-    },
-    {
-      "id": "workspace-customer-managed-key-apis",
-      "title": "Workspace customer-managed key APIs",
-      "summary": "Workspace customer-managed key APIs are generally available, so administrators can automate workspace encryption-key assignment and removal. For more information, see Customer-managed keys for Fabric workspaces and Assign workspace encryption.",
-      "status": "ga",
-      "workload": "Governance & Security",
-      "date": "2026-08-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Workspace customer-managed key APIs are generally available",
-          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Customer-Managed-Key-CMK-APIs-for-Microsoft-Fabric-Workspaces/ba-p/5360035"
-        },
-        {
-          "label": "Customer-managed keys for Fabric workspaces",
-          "url": "https://learn.microsoft.com/en-us/fabric/security/workspace-customer-managed-keys"
-        },
-        {
-          "label": "Assign workspace encryption",
-          "url": "https://learn.microsoft.com/en-us/rest/api/fabric/core/workspaces/assign-workspace-encryption"
+          "label": "What is plan?",
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/plan/overview"
         }
       ]
     },
@@ -3238,27 +3259,6 @@
         {
           "label": "OneLake diagnostics",
           "url": "https://learn.microsoft.com/en-us/fabric/onelake/onelake-diagnostics-overview"
-        }
-      ]
-    },
-    {
-      "id": "plan",
-      "title": "Plan",
-      "summary": "Plan in Fabric IQ (Generally Available) is a unified no-code platform for collaborative planning, reporting, analytics, data integration, and management. For more information, see What is plan?",
-      "status": "ga",
-      "workload": "Fabric IQ & AI",
-      "date": "2026-07-01",
-      "date_precision": "month",
-      "date_basis": "ga-month",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Plan in Fabric IQ (Generally Available)",
-          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-Enterprise-planning-to-the-AI-Era-with-Planning-in/ba-p/5326315"
-        },
-        {
-          "label": "What is plan?",
-          "url": "https://learn.microsoft.com/en-us/fabric/iq/plan/overview"
         }
       ]
     },

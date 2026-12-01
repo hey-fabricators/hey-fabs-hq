@@ -1116,8 +1116,10 @@
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "preview"
-    ]
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2026-07-15"
   },
   "resource-profiles-in-fabric-data-engineering": {
     "first_seen": null,
@@ -1327,769 +1329,2224 @@
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-11-19"
   },
   "publish-and-consume-business-events-from-eventstream": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-11-18"
   },
   "workspace-level-surge-protection": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
-    ]
+      "ga",
+      "preview"
+    ],
+    "ga_seen": "2026-11-17"
   },
   "database-hub": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
-    ]
+      "ga",
+      "preview"
+    ],
+    "ga_seen": "2026-11-17"
   },
   "mapping-data-flow-transforms-in-dataflow-gen2": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
-    ]
+      "ga",
+      "preview"
+    ],
+    "ga_seen": "2026-11-17"
   },
   "fabric-iq-in-microsoft-365-copilot": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "sql-cdc-custom-capture-names": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "copy-job-workspace-monitoring": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "custom-copy-job-staging": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "snowflake-read-only-cdc": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "oracle-cdc-initial-load-improvements": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "postgresql-connector-for-copy-job": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "multi-folder-copy-job": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "sharepoint-folders-in-copy-job": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "optimized-dataflow-copy-to-lakehouse": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "my-queries-in-dataflow-gen2": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
-    ]
+      "ga",
+      "preview"
+    ],
+    "ga_seen": "2026-10-02"
   },
   "new-dataflow-destinations": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "dataflow-diagnostics-download": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "connection-authentication-allowlist": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "connection-tenant-allowlist": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "cloud-connection-admin-apis": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "atlan-connector-for-fabric": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "arcgis-maps-for-fabric": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "telmai-data-reliability": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "celonis-process-intelligence": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "spectral-core-fabric-migration": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "financial-fabric-datahub": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "intuigenceai-for-fabric": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "capacity-metrics-app-enhancements": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "onelake-catalog-govern-experience": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "materialized-lake-views": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
-    ]
+      "ga",
+      "preview"
+    ],
+    "ga_seen": "2026-04-22"
   },
   "capacity-alert-templates": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "event-schema-registry": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "new-eventstream-connectors": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "activator-query-visibility": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "activator-fabric-item-actions": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "activator-stateful-conditions": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "granular-shortcut-database-sharing": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "eventhouse-entity-diagram": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "eventhouse-outbound-access-protection": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "eventhouse-workspace-private-link": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "eventhouse-customer-managed-keys": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "fabric-iq-mcp-server": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "fabric-data-agent-visualizations": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "data-agent-mcp-tasks": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "lakehouse-maintenance-activity": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "pipeline-retry-backoff": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "extended-mirroring-capabilities": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "copy-job-cdc": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "copy-job-scd-type-2": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "copy-job-audit-columns": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "dlp-restrict-access": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "fabric-core-mcp-server": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
-    ]
+      "ga",
+      "preview"
+    ],
+    "ga_seen": "2026-10-02"
   },
   "branch-workspaces-and-selective-branching": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "compare-and-commit-git-changes": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "bulk-item-definition-apis": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "onelake-outbound-access-protection": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "onelake-security-members-and-data-ux": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "custom-live-pools": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "spark-connector-for-sql-databases": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
-    ]
+      "ga",
+      "preview"
+    ],
+    "ga_seen": "2026-10-02"
   },
   "fabric-livy-api-high-concurrency": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "ado-net-driver-high-concurrency": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "jdbc-driver-high-concurrency": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "odbc-driver-high-concurrency": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "lakehouse-explorer-resizable-columns": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "warehouse-custom-sql-pools-and-the-sql-pool-statement-classifier": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-11-17"
   },
   "distributed-bitmap-filters": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "business-events": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "richer-real-time-dashboard-visuals": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "guided-streaming-data-monitoring": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "warehouse-operations-skill-sqldw-cli": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-10-02"
   },
   "capacity-overage": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
-    ]
+      "ga",
+      "preview"
+    ],
+    "ga_seen": "2026-09-29"
   },
   "vector-indexes-and-vector-search-in-sql-database-in-fabric": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-09-29"
   },
   "sharepoint-list-mirroring": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-09-29"
   },
   "dbt-job-in-fabric-data-factory": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
-    ]
+      "ga",
+      "preview"
+    ],
+    "ga_seen": "2026-09-29"
   },
   "result-set-caching": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-09-23"
   },
   "sql-query-editor-enhancements": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-09-09"
   },
   "fabric-networking-communication-policies-admin-api": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-09-09"
   },
   "odbc-to-adbc-driver-transition": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-09-09"
   },
   "activator-rules-in-eventstream": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
-    ]
+      "ga",
+      "preview"
+    ],
+    "ga_seen": "2026-09-09"
   },
   "copy-into-with-workspace-identity": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-09-09"
   },
   "data-driven-styling-and-map-improvements": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-09-09"
   },
   "eventstream-mqtt-connector": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-09-09"
   },
   "fabric-data-agent-integration-with-microsoft-copilot-studio": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
-    ]
+      "ga",
+      "preview"
+    ],
+    "ga_seen": "2026-09-09"
   },
   "metadata-sync-support-for-delta-checkpoint-v2": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-09-09"
   },
   "set-alerts-from-anomaly-detector": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-09-09"
   },
   "mirroring-for-google-bigquery": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
-    ]
+      "ga",
+      "preview"
+    ],
+    "ga_seen": "2026-08-28"
   },
   "migration-assistant-to-sql-database": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
-    ]
+      "ga",
+      "preview"
+    ],
+    "ga_seen": "2026-08-26"
   },
   "warehouse-identity-columns": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
-    ]
+      "ga",
+      "preview"
+    ],
+    "ga_seen": "2026-08-26"
   },
   "real-time-dashboard-kpi-visualization": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-08-25"
   },
   "powertable-billing-personas": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-08-25"
   },
   "workspace-customer-managed-key-apis": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-08-25"
   },
   "data-source-routing-in-fabric-data-agents": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-08-18"
   },
   "capacity-overview-events-in-real-time-hub": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-08-12"
   },
   "fabric-runtime-2-0": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
-    ]
+      "ga",
+      "preview"
+    ],
+    "ga_seen": "2026-08-12"
   },
   "custom-ca-and-mtls-in-eventstream-connectors": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-08-04"
   },
   "native-execution-engine-udfs-and-complex-types": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-08-04"
   },
   "materialized-lake-views-analytics-and-insights": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-08-04"
   },
   "usage-based-resource-estimations": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-08-04"
   },
   "folders-in-eventhouse-tree": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-08-04"
   },
   "eventhouse-update-policies-with-accelerated-shortcuts": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-08-04"
   },
   "fabric-maps-tilesets": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-08-04"
   },
   "real-time-dashboard": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-08-04"
   },
   "spark-job-monitoring": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-08-04"
   },
   "resource-instance-rules-for-onelake-network-security-for-azure-services": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-08-04"
   },
   "lakehouse-query-explorer": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-08-04"
   },
   "onelake-item-size-reporting": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
-    ]
+      "ga",
+      "preview"
+    ],
+    "ga_seen": "2026-08-04"
   },
   "onelake-storage-tiers-and-lifecycle-management": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
-    ]
+      "ga",
+      "preview"
+    ],
+    "ga_seen": "2026-08-04"
   },
   "plan": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "ga"
-    ]
+    ],
+    "ga_seen": "2026-07-30"
   },
   "dropped-warehouse-recovery": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
+      "ga",
+      "preview"
+    ],
+    "ga_seen": "2026-08-31"
+  },
+  "access-your-delta-lake-tables-as-apache-iceberg-in-onelake": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
     ]
+  },
+  "apache-iceberg-data-in-onelake-using-snowflake-and-shortcuts": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "azure-blob-storage-in-onelake-shortcut-type": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "azure-key-vault-references-to-authenticate-to-fabric-data-connections": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "business-events-in-real-time-intelligence": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "code-first-hyperparameter-tuning-preview": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "confluent-schema-registry-support-in-eventstream": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "copilot-for-dataflow-gen-2-modern-get-data": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "copilot-for-data-warehouse-chat-preview": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "copilot-for-sql-analytics-endpoint": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "copy-job-support-for-change-data-capture-cdc": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "dacfx-integration-for-warehouse-alm": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "dataflow-gen2-public-apis": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "enhanced-conversation-with-microsoft-fabric-copilot": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "entity-diagram-in-eventhouse-kql-database": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "evaluate-your-fabric-data-agents-with-the-python-sdk": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "eventstream-connectors-support-for-private-network-streaming": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "eventstream-derived-streams-in-direct-ingestion-mode": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "fabric-activator-integration-in-fabric-user-data-functions": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "fabric-capacity-overview-events-in-real-time-hub": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "fabric-data-agents-microsoft-copilot-studio": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "fabric-sql-database-customer-managed-keys": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "fabric-mcp": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "fabric-spark-applications-comparison": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "fabric-spark-diagnostic-emitter": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "fabric-variable-libraries-in-dataflow-gen2-with-ci-cd": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2026-04-22"
+  },
+  "inline-code-completion-in-fabric-notebooks": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "iq-workload-and-ontology-item": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "livy-rest-api": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "manage-built-in-sql-database-mirroring-to-onelake": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "mcp-support-for-real-time-intelligence": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "microsoft-fabric-admin-apis": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "microsoft-fabric-sku-estimator": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "microsoft-jdbc-driver": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "migration-assistant-for-fabric-data-warehouse-can-now-connect-directly": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "ml-model-endpoints": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "onelake-catalog-search-api-and-mcp-tool": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "onelake-data-access-roles": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "onelake-security": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "onelake-table-apis": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2026-03-31"
+  },
+  "on-premises-data-gateway-manual-update": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "plan-item": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "real-time-intelligence-cribl-source": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "sap-datasphere-mirroring-and-copy-job-support": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "schema-registry": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "secure-mirrored-azure-databricks-data-with-onelake-security": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "share-the-fabric-data-agent": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "sharepoint-and-onedrive-shortcut-identities": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "shortcut-transformations": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2026-04-03"
+  },
+  "solace-pubsub-connector": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "sql-database-control-compute-utilization-with-maximum-vcore-setting": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "sql-database-support-for-tenant-level-private-links": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "sql-operator-under-fabric-eventstream": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "synapse-data-explorer-to-eventhouse-migration-tooling": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "tabbed-navigation-for-multitasking-and-other-ui-improvements": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "warehouse-custom-sql-pools": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "workspace-ip-firewall-rules": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2026-04-06"
+  },
+  "fabric-maps-in-real-time-intelligence": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "mirroring-from-sap-databases": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "preview-only-steps-for-dataflow-gen2": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "schema-support-in-fabric-data-destinations": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "ai-powered-prompt-transform": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "ibm-netezza-odbc-driver-connector-for-power-query": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "google-bigquery-connector-for-power-query": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "powershell-model-for-gateways": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "certificate-and-proxy-support-for-vnet-data-gateway": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "automl-low-code-user-experience-in-fabric": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "fabric-notebook-public-apis": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "eventstream-sql-operator": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "outbound-access-protection-oap-for-warehouse": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "workspace-level-workload-assignment-and-centralized-admin": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "fabric-extensibility-toolkit": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "workspace-tags": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "govern-in-onelake-catalog-for-fabric-admins": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "on-premises-data-gateway-auto-update-admin-triggered": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "warehouse-sql-audit-logs": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "onelake-as-a-source-for-copy-into-and-openrowset": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "oracle-database-mirroring-in-microsoft-fabric": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "sql-database-dynamic-data-masking-ddm": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "microsoft-entra-service-principal-support-for-amazon-s3-shortcuts": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "modern-evaluator-for-dataflow-gen2": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "ci-cd-for-api-for-graphql": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "snowflake-key-pair-authentication": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "semantic-link": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "default-domain-labels-in-fabric": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "microsoft-onelake-and-snowflake-interoperability": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "data-series-colors": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "mirroring-azure-databricks-catalogs-from-azure-databricks-workspaces-behind-private-endpoints": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "fabric-identities": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "merge-support": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "datebucket-function-in-fabric-data-warehouse": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "fabric-data-warehouse-incremental-statistics-refresh": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "fabric-data-warehouse-proactive-statistics-refresh": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "lakehouse-schemas": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-19"
+  },
+  "march-2026": {
+    "first_seen": "2026-03-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "ai-functions-in-fabric-data-warehouse": {
+    "first_seen": "2026-03-23",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "anyvalue-aggregate-function": {
+    "first_seen": "2026-03-23",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-23"
+  },
+  "fabric-data-agent": {
+    "first_seen": "2026-03-30",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-30"
+  },
+  "multimodal-support-in-fabric-ai-functions": {
+    "first_seen": "2026-03-31",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "ai-functions-helpers-for-multimodal-workflows": {
+    "first_seen": "2026-03-31",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-31"
+  },
+  "warehouse-alter-table-support-in-an-explicit-transaction": {
+    "first_seen": "2026-04-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-04-03"
+  },
+  "bulk-import-and-export-items-definition": {
+    "first_seen": "2026-04-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "copilot-context-awareness-for-notebooks": {
+    "first_seen": "2026-04-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "data-protection-dlp-restrict-access-for-structured-data-in-onelake": {
+    "first_seen": "2026-04-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "dataflow-gen2-diagnostics-download": {
+    "first_seen": "2026-04-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "git-developer-experiences": {
+    "first_seen": "2026-04-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "lakehouse-utility-suite": {
+    "first_seen": "2026-04-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "workspace-customer-managed-keys-for-byok": {
+    "first_seen": "2026-04-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "workspace-monitoring-for-copy-job": {
+    "first_seen": "2026-04-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "sensitivity-labels-in-fabric-public-apis": {
+    "first_seen": "2026-04-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-04-22"
+  },
+  "scheduled-job-failure-notifications": {
+    "first_seen": "2026-04-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-04-22"
+  },
+  "microsoft-jdbc-driver-for-fabric-data-engineering": {
+    "first_seen": "2026-04-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-04-22"
+  },
+  "new-dataflow-gen2-capabilities-at-fabcon-atlanta-2026": {
+    "first_seen": "2026-04-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-04-22"
+  },
+  "copy-job-watermark-column-types": {
+    "first_seen": "2026-04-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-04-22"
+  },
+  "fabric-cli-v1-5": {
+    "first_seen": "2026-04-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-04-22"
+  },
+  "private-link-support-for-api-for-graphql": {
+    "first_seen": "2026-04-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-04-22"
+  },
+  "self-service-workload-publishing": {
+    "first_seen": "2026-04-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-04-22"
+  },
+  "onelake-security-and-onelake-data-access-roles": {
+    "first_seen": "2026-04-30",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-04-30"
+  },
+  "resource-instance-rules-for-onelake": {
+    "first_seen": "2026-05-13",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "onelake-storage-report": {
+    "first_seen": "2026-05-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "custom-ca-and-mtls-support-in-eventstream-connectors": {
+    "first_seen": "2026-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "customer-managed-keys-cmk-for-eventhouse": {
+    "first_seen": "2026-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "data-warehouse-monitor": {
+    "first_seen": "2026-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "eventstream-business-events-publisher": {
+    "first_seen": "2026-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "fabric-remote-mcp": {
+    "first_seen": "2026-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "high-concurrency-support-for-the-fabric-livy-api": {
+    "first_seen": "2026-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "create-support-tickets-from-within-microsoft-fabric": {
+    "first_seen": "2026-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-05-20"
+  },
+  "capacity-metrics-app-enhancements-and-chargeback-app": {
+    "first_seen": "2026-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-05-20"
+  },
+  "onelake-catalog-natively-available-in-microsoft-foundry": {
+    "first_seen": "2026-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-05-20"
+  },
+  "tabbed-multitasking-and-object-explorer": {
+    "first_seen": "2026-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-05-20"
+  },
+  "nested-folders-support-in-shortcut-transformations": {
+    "first_seen": "2026-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-05-20"
+  },
+  "outbound-access-protection-for-data-factory": {
+    "first_seen": "2026-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-05-20"
+  },
+  "cross-workspace-logging-for-mlflow-in-microsoft-fabric": {
+    "first_seen": "2026-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-05-20"
+  },
+  "fabric-local-mcp": {
+    "first_seen": "2026-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-05-20"
+  },
+  "may-2026": {
+    "first_seen": "2026-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "warehouse-connection-string-changes": {
+    "first_seen": "2026-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-05-20"
+  },
+  "new-sql-analytics-endpoint-metadata-sync-option": {
+    "first_seen": "2026-05-21",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "sharepoint-and-onedrive-shortcuts": {
+    "first_seen": "2026-05-29",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-05-29"
+  },
+  "activator-rule-actions-copy-job-and-publish-a-business-event": {
+    "first_seen": "2026-06-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "activator-rules-for-onelake-items": {
+    "first_seen": "2026-06-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "business-events-persisted-into-eventhouse": {
+    "first_seen": "2026-06-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "fabric-graph": {
+    "first_seen": "2026-06-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-06-02"
+  },
+  "migration-assistant-direct-connection": {
+    "first_seen": "2026-06-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-06-02"
+  },
+  "refresh-sql-endpoint-activity": {
+    "first_seen": "2026-06-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-06-02"
+  },
+  "code-interpreter-tool-for-fabric-data-agent": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "creator-agent-for-sql-and-eventhouse-sources-in-fabric-data-agent": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "custom-live-pools-for-fabric-data-engineering": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "extended-iot-hub-source-eventstream-connector": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "extended-scd-type-2-support-in-copy-job-for-fabric-data-warehouse": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "pre-postscripts-for-fabric-data-warehouse-deployments": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "real-time-dashboards-powered-by-ai": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "secure-mqtt-broker-and-eventstream-connector-with-mtls": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "time-series-visualization-in-real-time-dashboards": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "fabric-git-integration-github-enterprise-cloud-with-data-residency": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-06-03"
+  },
+  "new-default-ai-functions": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-06-03"
+  },
+  "data-agents-in-microsoft-365-copilot": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-06-03"
+  },
+  "real-time-dashboards-live-refresh": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-06-03"
+  },
+  "business-events-capacity-consumption": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-06-03"
+  },
+  "eventstream-streaming-connectors-for-apache-kafka-and-azure-service-bus": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-06-03"
+  },
+  "cdc-with-sql-estates-in-copy-job": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-06-03"
+  },
+  "edit-copy-job-via-json-payloads": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-06-03"
+  },
+  "switch-between-full-and-incremental-copy-mode-in-copy-job": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-06-03"
+  },
+  "june-2026": {
+    "first_seen": "2026-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "bcp-support-in-fabric-data-warehouse": {
+    "first_seen": "2026-06-25",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "operations-agent": {
+    "first_seen": "2026-06-26",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-06-26"
+  },
+  "diagnose-lakehouse-table-health-with-t-sql": {
+    "first_seen": "2026-06-26",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-06-26"
+  },
+  "event-driven-copy-job-execution-with-activator": {
+    "first_seen": "2026-06-26",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-06-26"
+  },
+  "item-recovery": {
+    "first_seen": "2026-07-07",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-07-07"
+  },
+  "july-2026": {
+    "first_seen": "2026-07-07",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "refresh-materialized-lake-view-activity-in-data-factory-pipelines": {
+    "first_seen": "2026-07-15",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "sql-analytics-endpoint-metadata-sync-option": {
+    "first_seen": "2026-07-15",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "fabric-lakehouse-support-in-dbt-job": {
+    "first_seen": "2026-08-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "real-time-dashboards-powered-by-copilot-ai": {
+    "first_seen": "2026-08-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "fabric-data-agent-enhanced-visualizations": {
+    "first_seen": "2026-08-25",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "august-2026": {
+    "first_seen": "2026-08-25",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "planning": {
+    "first_seen": "2026-08-31",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-08-31"
+  },
+  "sql-pool-statement-classifier": {
+    "first_seen": "2026-10-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-10-02"
   }
 }

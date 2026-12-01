@@ -281,11 +281,20 @@ def _neg(iso: str) -> str:
 
 
 def fetch_history(limit: int) -> list[tuple[str, str]]:
+    """Return [(commit_date, markdown)] oldest-first for the last `limit` commits of the docs file."""
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
-    api = f"https://api.github.com/repos/{REPO}/commits?path={DOC_PATH}&per_page={min(limit, 100)}"
-    commits = json.loads(http_get(api, token=token, accept="application/vnd.github+json"))[:limit]
+    commits: list[dict] = []
+    page = 1
+    while len(commits) < limit:  # the API caps each page at 100, so keep paging
+        per = min(100, limit - len(commits))
+        api = f"https://api.github.com/repos/{REPO}/commits?path={DOC_PATH}&per_page={per}&page={page}"
+        batch = json.loads(http_get(api, token=token, accept="application/vnd.github+json"))
+        commits += batch
+        if len(batch) < per:
+            break
+        page += 1
     out = []
-    for c in reversed(commits):  # oldest first
+    for c in reversed(commits[:limit]):  # oldest first
         sha, when = c["sha"], c["commit"]["committer"]["date"][:10]
         md = http_get(f"https://raw.githubusercontent.com/{REPO}/{sha}/{DOC_PATH}").decode("utf-8", "replace")
         out.append((when, md))

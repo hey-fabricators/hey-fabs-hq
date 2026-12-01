@@ -1,0 +1,157 @@
+{
+  "generated_at": "2026-12-01T14:14:23+00:00",
+  "channel_id": "UCjsYKYnqkgN-t0ThciAfzyw",
+  "channel_url": "https://www.youtube.com/@Hey-Fabricators",
+  "videos": [
+    {
+      "id": "UotSFGMGG1E",
+      "title": "Will AI Replace Data Engineers?",
+      "published": "2026-11-04T08:33:00+00:00",
+      "url": "https://www.youtube.com/watch?v=UotSFGMGG1E",
+      "thumbnail": "https://i.ytimg.com/vi/UotSFGMGG1E/hqdefault.jpg",
+      "description": "AI is writing more of our Fabric code every week. Is anyone checking it? We use AI for our development every day, and this got us both thinking about how we use Claude to build, why experience matters more now and not less, and what happens to the junior developer pipeline when s",
+      "views": 125,
+      "is_short": false
+    },
+    {
+      "id": "nluiJfUGDGE",
+      "title": "Fab Five News Round-Up: FABCON Europe 2026 Special",
+      "published": "2026-10-21T09:45:42+00:00",
+      "url": "https://www.youtube.com/watch?v=nluiJfUGDGE",
+      "thumbnail": "https://i.ytimg.com/vi/nluiJfUGDGE/hqdefault.jpg",
+      "description": "Hey Fabricators! Join Craig and Johnny as they travel to Barcelona for the 2026 edition of the European Microsoft Fabric and SQL Community Conference. They'll also go through their top five picks from the conference announcements. Links: GPU Accelerated Warehouse - https://commun",
+      "views": 115,
+      "is_short": false
+    },
+    {
+      "id": "pya_Cs30H88",
+      "title": "What is Fabric Jumpstart?",
+      "published": "2026-07-22T10:59:36+00:00",
+      "url": "https://www.youtube.com/watch?v=pya_Cs30H88",
+      "thumbnail": "https://i.ytimg.com/vi/pya_Cs30H88/hqdefault.jpg",
+      "description": "In this video Craig explores what Fabric Jumpstart is, building a demo and a monitoring accelerator, all in a few minutes! References: Fabric Jumpstart Site https://jumpstart.fabric.microsoft.com/ Credits: background music - Psychedelic Therapy by StreamBeats https://streambeats.",
+      "views": 48,
+      "is_short": false
+    },
+    {
+      "id": "gnfBK_R9vGY",
+      "title": "Fab Five News Round-Up: June 2026",
+      "published": "2026-06-24T08:30:20+00:00",
+      "url": "https://www.youtube.com/watch?v=gnfBK_R9vGY",
+      "thumbnail": "https://i.ytimg.com/vi/gnfBK_R9vGY/hqdefault.jpg",
+      "description": "Join Craig and Johnny for the Fab Five News Round-Up for June 2026. They'll be picking their top 5 items from the June Fabric release summary. #data #analytics #microsoftfabric #fabric #news #fabfive 0:00 Intro 1:07 GA all the things 2:57 Storage Tiers and lifecycle management 5:",
+      "views": 61,
+      "is_short": false
+    },
+    {
+      "id": "CiswkT-gynE",
+      "title": "DataGrillen 2026",
+      "published": "2026-06-03T07:22:06+00:00",
+      "url": "https://www.youtube.com/watch?v=CiswkT-gynE",
+      "thumbnail": "https://i.ytimg.com/vi/CiswkT-gynE/hqdefault.jpg",
+      "description": "Craig and Johnny took a trip to Lingen, Germany in May to visit the legendary DataGrillen conference. Check out how their event went, as well as an interview with the event organisers. References: https://datagrillen.com/ https://www.newstarsofdata.com/ #data #analytics #datagril",
+      "views": 74,
+      "is_short": false
+    },
+    {
+      "id": "-f6llV8wBoI",
+      "title": "Fab Five News Round-Up: April 2026",
+      "published": "2026-05-13T06:30:00+00:00",
+      "url": "https://www.youtube.com/watch?v=-f6llV8wBoI",
+      "thumbnail": "https://i.ytimg.com/vi/-f6llV8wBoI/hqdefault.jpg",
+      "description": "Join Craig and Johnny for the Fab Five News Round-Up for April 2026. They'll be picking their top 5 items from the April Fabric release summary. #data #analytics #microsoftfabric #fabric #news #fabfive References: April 2026 Feature Summary - https://community.fabric.microsoft.co",
+      "views": 64,
+      "is_short": false
+    },
+    {
+      "id": "5OgHymE7KhA",
+      "title": "Johnny was at SQLBits 2026. come see what the event was like!",
+      "published": "2026-04-29T08:06:29+00:00",
+      "url": "https://www.youtube.com/watch?v=5OgHymE7KhA",
+      "thumbnail": "https://i.ytimg.com/vi/5OgHymE7KhA/hqdefault.jpg",
+      "description": "",
+      "views": 28,
+      "is_short": true
+    },
+    {
+      "id": "UNmiNGRheL4",
+      "title": "Fab Five News Round Up: March 2026 - FABCON Special",
+      "published": "2026-04-08T07:17:11+00:00",
+      "url": "https://www.youtube.com/watch?v=UNmiNGRheL4",
+      "thumbnail": "https://i.ytimg.com/vi/UNmiNGRheL4/hqdefault.jpg",
+      "description": "Join Craig and Johnny as they select their top 5 picks from all the news announcements made from the March Fabric releases, with this edition also including footage from the FABCON event hosted in Atlanta. ...please excuse some of the video quality in this. Our recording software",
+      "views": 73,
+      "is_short": false
+    },
+    {
+      "id": "ULgch40JgbE",
+      "title": "How many Fabric Workspaces do you need?",
+      "published": "2026-03-18T08:18:51+00:00",
+      "url": "https://www.youtube.com/watch?v=ULgch40JgbE",
+      "thumbnail": "https://i.ytimg.com/vi/ULgch40JgbE/hqdefault.jpg",
+      "description": "Join Craig and Johnny as they discuss workspace strategies for Microsoft Fabric. How many workspaces do you actually need? What considerations should you take into account when planning your workspaces? Craig and Johnny discuss their thoughts and share a couple of example strateg",
+      "views": 254,
+      "is_short": false
+    },
+    {
+      "id": "FbKdEag9e80",
+      "title": "Fab Five News Round-Up: February 2026",
+      "published": "2026-03-03T11:43:05+00:00",
+      "url": "https://www.youtube.com/watch?v=FbKdEag9e80",
+      "thumbnail": "https://i.ytimg.com/vi/FbKdEag9e80/hqdefault.jpg",
+      "description": "Join Craig and Johnny for the Fab Five News Round-Up for February 2026. They'll be picking their top 5 items from the February Fabric release summary. #data #analytics #microsoftfabric #fabric #news #fabfive 0:00 Intro 0:32 Horizontal Tab Display Settings 2:10 Zero-copy access to",
+      "views": 61,
+      "is_short": false
+    },
+    {
+      "id": "HWU5Ah8jT5Q",
+      "title": "You can customise your Fabric Service!",
+      "published": "2026-02-25T09:15:02+00:00",
+      "url": "https://www.youtube.com/watch?v=HWU5Ah8jT5Q",
+      "thumbnail": "https://i.ytimg.com/vi/HWU5Ah8jT5Q/hqdefault.jpg",
+      "description": "In this video Johnny walks through how you can customise the Fabric service with your company's branding. #data #analytics #microsoftfabric 0:00 Intro 0:38 Why add branding? 1:57 Customise the service 5:00 Add workspace branding 7:15 Closing thoughts Credits: background music - P",
+      "views": 173,
+      "is_short": false
+    },
+    {
+      "id": "TQvQRIil31s",
+      "title": "If Fabric were an animal...",
+      "published": "2026-02-16T22:20:08+00:00",
+      "url": "https://www.youtube.com/watch?v=TQvQRIil31s",
+      "thumbnail": "https://i.ytimg.com/vi/TQvQRIil31s/hqdefault.jpg",
+      "description": "We caught up with the speakers and organisers at Fabric February to ask the important question of \"If Fabric were an animal, what would it be?\" #TeamOtter",
+      "views": 396,
+      "is_short": true
+    },
+    {
+      "id": "g2qm3RqYvYU",
+      "title": "Fabric February 2026",
+      "published": "2026-02-12T13:27:06+00:00",
+      "url": "https://www.youtube.com/watch?v=g2qm3RqYvYU",
+      "thumbnail": "https://i.ytimg.com/vi/g2qm3RqYvYU/hqdefault.jpg",
+      "description": "Craig and Johnny have recently returned from Fabric February, held in Oslo, Norway. Find out what they got up to as well as catching up with some of the attendees. #data #analytics #microsoftfabric #fabfeb #snaecks 0:00 Intro 2:52 Chatting with Johan 3:44 Chatting with Marthe 4:2",
+      "views": 83,
+      "is_short": false
+    },
+    {
+      "id": "ol6EDcYJ2B8",
+      "title": "Fabric February 2026!",
+      "published": "2026-02-06T17:16:39+00:00",
+      "url": "https://www.youtube.com/watch?v=ol6EDcYJ2B8",
+      "thumbnail": "https://i.ytimg.com/vi/ol6EDcYJ2B8/hqdefault.jpg",
+      "description": "We were at #FabFeb this week! look out for a wrap-up video where we caught up with some speakers, asking a few serious, and one not-so-serious question!",
+      "views": 77,
+      "is_short": true
+    },
+    {
+      "id": "a7Ei-_yiq3k",
+      "title": "Hey Fabricators!",
+      "published": "2026-02-01T21:17:26+00:00",
+      "url": "https://www.youtube.com/watch?v=a7Ei-_yiq3k",
+      "thumbnail": "https://i.ytimg.com/vi/a7Ei-_yiq3k/hqdefault.jpg",
+      "description": "Welcome to our channel all about Microsoft Fabric #data #analytics #microsoftfabric #community Credits: background music - Psychedelic Therapy by StreamBeats https://streambeats.com/",
+      "views": 78,
+      "is_short": false
+    }
+  ]
+}

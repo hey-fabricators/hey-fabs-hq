@@ -1286,8 +1286,10 @@
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "preview"
-    ]
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
   },
   "workspace-outbound-access-protection-for-azure-and-fabric-events": {
     "first_seen": null,
@@ -1937,7 +1939,8 @@
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
-      "ga"
+      "ga",
+      "preview"
     ],
     "ga_seen": "2026-09-23"
   },
@@ -2643,7 +2646,8 @@
     "first_seen": "2026-03-19",
     "first_seen_basis": "history",
     "seen_as": [
-      "ga"
+      "ga",
+      "preview"
     ],
     "ga_seen": "2026-03-19"
   },
@@ -2651,7 +2655,8 @@
     "first_seen": "2026-03-19",
     "first_seen_basis": "history",
     "seen_as": [
-      "ga"
+      "ga",
+      "preview"
     ],
     "ga_seen": "2026-03-19"
   },
@@ -2707,7 +2712,8 @@
     "first_seen": "2026-03-19",
     "first_seen_basis": "history",
     "seen_as": [
-      "ga"
+      "ga",
+      "preview"
     ],
     "ga_seen": "2026-03-19"
   },
@@ -2747,7 +2753,8 @@
     "first_seen": "2026-03-19",
     "first_seen_basis": "history",
     "seen_as": [
-      "ga"
+      "ga",
+      "preview"
     ],
     "ga_seen": "2026-03-19"
   },
@@ -2763,7 +2770,8 @@
     "first_seen": "2026-03-19",
     "first_seen_basis": "history",
     "seen_as": [
-      "ga"
+      "ga",
+      "preview"
     ],
     "ga_seen": "2026-03-19"
   },
@@ -2779,7 +2787,8 @@
     "first_seen": "2026-03-19",
     "first_seen_basis": "history",
     "seen_as": [
-      "ga"
+      "ga",
+      "preview"
     ],
     "ga_seen": "2026-03-19"
   },
@@ -2787,7 +2796,8 @@
     "first_seen": "2026-03-19",
     "first_seen_basis": "history",
     "seen_as": [
-      "ga"
+      "ga",
+      "preview"
     ],
     "ga_seen": "2026-03-19"
   },
@@ -2811,7 +2821,8 @@
     "first_seen": "2026-03-19",
     "first_seen_basis": "history",
     "seen_as": [
-      "ga"
+      "ga",
+      "preview"
     ],
     "ga_seen": "2026-03-19"
   },
@@ -2819,7 +2830,8 @@
     "first_seen": "2026-03-19",
     "first_seen_basis": "history",
     "seen_as": [
-      "ga"
+      "ga",
+      "preview"
     ],
     "ga_seen": "2026-03-19"
   },
@@ -2891,7 +2903,8 @@
     "first_seen": "2026-03-19",
     "first_seen_basis": "history",
     "seen_as": [
-      "ga"
+      "ga",
+      "preview"
     ],
     "ga_seen": "2026-03-19"
   },
@@ -3548,5 +3561,1423 @@
       "ga"
     ],
     "ga_seen": "2026-10-02"
+  },
+  "automl-code-first-preview": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "azure-data-factory-item": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "capacity-pools-preview": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "copy-job": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-02-20"
+  },
+  "data-factory-apache-airflow-jobs-preview": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "data-pipeline-capabilities-in-copilot-for-data-factory": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-04-09"
+  },
+  "data-wrangler-for-spark-dataframes-preview": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "data-science-ai-skill": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "dataflow-gen2-with-ci-cd-and-git-integration": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "eventhouse-query-acceleration-for-onelake-shortcuts": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-05-21"
+  },
+  "eventhouse-monitoring": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "eventstream-processing-and-routing-events-to-activator": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "high-concurrency-mode-for-notebooks-in-pipelines": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-04-09"
+  },
+  "fabric-gateway-enables-onelake-shortcuts-to-on-premises-data": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "fabric-spark-connector-for-fabric-data-warehouse-in-spark-runtime": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-05-21"
+  },
+  "fabric-sql-database": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-11-18"
+  },
+  "iceberg-data-in-onelake-using-snowflake-and-shortcuts": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "incremental-refresh-for-dataflow-gen2": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "invoke-remote-pipeline-in-data-pipeline": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "lakehouse-schemas-feature": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "managed-virtual-networks": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "microsoft-365-connector-now-supports-ingesting-data-into-lakehouse": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "mirroring-in-microsoft-fabric-preview": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "native-execution-engine-on-runtime-1-3": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "nested-common-table-expressions-ctes": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-03-24"
+  },
+  "notebook-version-history": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "onelake-sas": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-04-09"
+  },
+  "open-mirroring": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-05-05"
+  },
+  "prebuilt-azure-ai-services-in-fabric-preview": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "purview-data-loss-prevention-policies-have-been-extended-to-fabric-lakehouses": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "purview-data-loss-prevention-policies-now-support-the-restrict-access-action-for-semantic-models": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "python-notebook": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "real-time-dashboards-and-underlying-kql-databases-access-separation": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "reserve-maximum-cores-for-jobs": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "rest-apis-for-fabric-data-factory-pipelines-preview": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "secure-data-streaming-with-managed-private-endpoints-in-eventstream": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "semantic-model-refresh-activity": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-05-15"
+  },
+  "set-showplanxml-support": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-08-13"
+  },
+  "session-expiry-control-in-workspace-settings-for-notebook-interactive-runs": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "share-feature-for-fabric-ai-skill": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "share-the-fabric-ai-skill": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "spark-run-series-analysis-preview": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "splunk-add-on-preview": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "tags": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-04-09"
+  },
+  "task-flows-in-microsoft-fabric": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-05-20"
+  },
+  "varchar-max-and-varbinary-max-support-in-preview": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "terraform-provider-for-fabric": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "t-sql-support-in-fabric-notebooks": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "warehouse-restore-points-and-restore-in-place": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "folder-in-workspace": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "onelake-external-data-sharing": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "graphql-api-in-microsoft-fabric-ga": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "real-time-intelligence-now-generally-available": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "fabric-workload-dev-kit": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "mirroring-for-azure-sql-database-ga": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "real-time-hub": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "notebook-git-integration": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "notebook-in-deployment-pipeline": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "mirroring-for-snowflake": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "copilot-for-data-factory": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "fast-copy-in-dataflow-gen2": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "fabric-pipeline-integration-in-on-premises-data-gateway-ga": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "data-wrangler-for-spark-dataframes": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "fabric-runtime-1-3": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "onelake-shortcuts-api": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "github-integration-for-source-control": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "onelake-shortcuts-to-google-cloud-storage": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "onelake-shortcuts-to-s3-compatible-data-sources": {
+    "first_seen": "2025-01-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-24"
+  },
+  "json-aggregate-support": {
+    "first_seen": "2025-01-28",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-05-21"
+  },
+  "dataflow-gen2-ci-cd-support": {
+    "first_seen": "2025-01-31",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-05-20"
+  },
+  "mirroring-ci-cd": {
+    "first_seen": "2025-01-31",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "real-time-intelligence-alm-and-rest-api-ga": {
+    "first_seen": "2025-01-31",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-01-31"
+  },
+  "openrowset-support": {
+    "first_seen": "2025-02-10",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-04-09"
+  },
+  "rest-apis-for-fabric-data-factory-pipelines": {
+    "first_seen": "2025-02-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-02-20"
+  },
+  "approximate-or-fuzzy-string-matching": {
+    "first_seen": "2025-02-26",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "arcgis-geoanalytics-for-microsoft-fabric-spark": {
+    "first_seen": "2025-02-26",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-11-06"
+  },
+  "dateadd-number-allows-bigint": {
+    "first_seen": "2025-02-26",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "regular-expression-functions": {
+    "first_seen": "2025-02-26",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "mirroring-in-microsoft-fabric": {
+    "first_seen": "2025-02-27",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "ai-functions": {
+    "first_seen": "2025-03-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "copilot-for-data-warehouse-chat": {
+    "first_seen": "2025-03-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "support-for-storage-accounts-behind-a-firewall-for-mirrored-azure-databricks-catalog-items": {
+    "first_seen": "2025-03-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "variable-libraries": {
+    "first_seen": "2025-04-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "environment-sharing-across-workspaces": {
+    "first_seen": "2025-04-09",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "fabric-cli": {
+    "first_seen": "2025-04-09",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-05-22"
+  },
+  "fabric-spark-monitoring-apis": {
+    "first_seen": "2025-04-09",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "fabric-user-data-functions": {
+    "first_seen": "2025-04-09",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "postgresql-flexible-server-mirroring-to-fabric": {
+    "first_seen": "2025-04-09",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-11-18"
+  },
+  "virtual-network-vnet-data-gateway-support-for-data-factory": {
+    "first_seen": "2025-04-09",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "multi-tenant-organization-mto": {
+    "first_seen": "2025-04-09",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-04-09"
+  },
+  "ci-cd-for-fabric-data-pipelines": {
+    "first_seen": "2025-04-09",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-04-09"
+  },
+  "data-factory-apache-airflow-jobs": {
+    "first_seen": "2025-04-09",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-04-09"
+  },
+  "terraform-provider-ga": {
+    "first_seen": "2025-04-09",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-04-09"
+  },
+  "migration-assistant-for-fabric-data-warehouse": {
+    "first_seen": "2025-04-27",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-09-11"
+  },
+  "session-scoped-distributed-temp-tables": {
+    "first_seen": "2025-04-27",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-04-27"
+  },
+  "bulk-insert-support": {
+    "first_seen": "2025-04-27",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-04-27"
+  },
+  "open-mirroring-ga": {
+    "first_seen": "2025-05-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-05-02"
+  },
+  "warehouse-snaphots": {
+    "first_seen": "2025-05-09",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "public-api-capabilities-for-dataflows-gen2-in-fabric-data-factory": {
+    "first_seen": "2025-05-15",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "encrypt-data-at-rest-using-customer-managed-keys": {
+    "first_seen": "2025-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "microsoft-fabric-spark-native-execution-engine-now-generally-available": {
+    "first_seen": "2025-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-05-20"
+  },
+  "onelake-shortcut-cache-and-on-prem-gateway-support-now-generally-available": {
+    "first_seen": "2025-05-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-05-20"
+  },
+  "dataflow-gen2-parameterization": {
+    "first_seen": "2025-05-21",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "lakehouse-as-an-incremental-refresh-destination-in-dataflow-gen2": {
+    "first_seen": "2025-05-21",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "sharepoint-files-as-a-destination-in-dataflow-gen2": {
+    "first_seen": "2025-05-21",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "warehouse-snapshots": {
+    "first_seen": "2025-05-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-11-10"
+  },
+  "onelake-shortcut-cache-and-on-premises-gateway-support-now-generally-available": {
+    "first_seen": "2025-05-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-05-22"
+  },
+  "boost-performance-effortlessly-with-automated-table-statistics-in-fabric-spark": {
+    "first_seen": "2025-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-06-03"
+  },
+  "azure-data-factory-item-mounting": {
+    "first_seen": "2025-06-03",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-06-03"
+  },
+  "capacity-pools": {
+    "first_seen": "2025-06-23",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-06-23"
+  },
+  "customer-managed-keys-for-fabric-workspaces": {
+    "first_seen": "2025-07-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-10-22"
+  },
+  "data-source-instructions-in-fabric-data-agent": {
+    "first_seen": "2025-07-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "refresh-sql-analytics-endpoint-metadata-with-rest-api": {
+    "first_seen": "2025-07-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "virtual-network-data-gateway-support-for-data-factory": {
+    "first_seen": "2025-07-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "secure-data-streaming-with-managed-private-endpoints-in-fabric-eventstream-ga": {
+    "first_seen": "2025-07-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-07-02"
+  },
+  "notebook-version-history-ga": {
+    "first_seen": "2025-07-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-07-02"
+  },
+  "t-sql-notebooks-ga": {
+    "first_seen": "2025-07-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-07-02"
+  },
+  "azure-database-for-postgresql-connector-2-0": {
+    "first_seen": "2025-07-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-07-02"
+  },
+  "incremental-copy-ga-lakehouse-upserts-and-new-connectors": {
+    "first_seen": "2025-07-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-07-02"
+  },
+  "azure-data-factory-item-in-microsoft-fabric": {
+    "first_seen": "2025-07-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-07-02"
+  },
+  "mirrored-azure-databricks": {
+    "first_seen": "2025-07-02",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-07-02"
+  },
+  "dop-feedback-generally-available": {
+    "first_seen": "2025-07-09",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-07-09"
+  },
+  "july-2025": {
+    "first_seen": "2025-07-15",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "june-2025": {
+    "first_seen": "2025-07-15",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "april-2025": {
+    "first_seen": "2025-07-15",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "march-2025": {
+    "first_seen": "2025-07-15",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "may-2025": {
+    "first_seen": "2025-07-15",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "cosmos-db-in-microsoft-fabric": {
+    "first_seen": "2025-08-06",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-11-12"
+  },
+  "json-lines-support-in-openrowset": {
+    "first_seen": "2025-08-06",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-09-11"
+  },
+  "mirroring-for-azure-sql-database-with-data-gateway-ga": {
+    "first_seen": "2025-08-06",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-08-06"
+  },
+  "autoscale-billing-for-spark-in-microsoft-fabric": {
+    "first_seen": "2025-08-06",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-08-06"
+  },
+  "sql-analytics-endpoint-metadata-sync-with-rest-api": {
+    "first_seen": "2025-08-06",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-08-06"
+  },
+  "copy-job-support-for-multiple-scheduler": {
+    "first_seen": "2025-08-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "develop-mode-for-fabric-user-data-functions": {
+    "first_seen": "2025-08-20",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "fabric-variable-libraries-in-dataflow-gen2": {
+    "first_seen": "2025-09-08",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "variable-library-integration-with-pipelines": {
+    "first_seen": "2025-09-08",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-09-08"
+  },
+  "teams-and-outlook-activities-in-pipelines": {
+    "first_seen": "2025-09-08",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-09-08"
+  },
+  "workspace-level-private-link": {
+    "first_seen": "2025-09-09",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-10-22"
+  },
+  "workspace-outbound-access-protection-for-spark": {
+    "first_seen": "2025-09-09",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview",
+      "ga"
+    ],
+    "ga_seen": "2025-10-22"
+  },
+  "september-2025": {
+    "first_seen": "2025-09-09",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "workspace-level-workload-assignment": {
+    "first_seen": "2025-09-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "govern-tab": {
+    "first_seen": "2025-09-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "purview-data-loss-protection-and-prevention-policies": {
+    "first_seen": "2025-09-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "python-notebooks": {
+    "first_seen": "2025-09-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "environment-public-apis": {
+    "first_seen": "2025-09-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "spark-run-series-analysis": {
+    "first_seen": "2025-09-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "data-wrangler": {
+    "first_seen": "2025-09-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "incremental-refresh-destinations-in-dataflow-gen2": {
+    "first_seen": "2025-09-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "mirroring-for-azure-sql-managed-instance": {
+    "first_seen": "2025-09-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "new-generally-available-dataflow-gen2-data-destinations": {
+    "first_seen": "2025-09-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "copilot-in-dataflow-gen2": {
+    "first_seen": "2025-09-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "invoke-remote-pipeline": {
+    "first_seen": "2025-09-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "azure-databricks-jobs-activity": {
+    "first_seen": "2025-09-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "virtual-network-data-gateway-supports-fabric-pipeline-and-copy-job": {
+    "first_seen": "2025-09-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "fabric-vs-code-extension": {
+    "first_seen": "2025-09-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "variable-library": {
+    "first_seen": "2025-09-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "discover-dataflow-gen2-parameters-api": {
+    "first_seen": "2025-09-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-09-18"
+  },
+  "october-2025": {
+    "first_seen": "2025-10-06",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "graph-in-microsoft-fabric": {
+    "first_seen": "2025-10-06",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "outbound-access-protection": {
+    "first_seen": "2025-10-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "query-and-ingest-jsonl-files": {
+    "first_seen": "2025-10-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-10-22"
+  },
+  "outbound-access-protection-for-warehouse-sql-analytics-endpoint": {
+    "first_seen": "2025-10-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-10-22"
+  },
+  "onelake-diagnostics": {
+    "first_seen": "2025-10-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-10-22"
+  },
+  "azure-synapse-runtime-for-apache-spark-3-5": {
+    "first_seen": "2025-10-22",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-10-22"
+  },
+  "varchar-max-and-varbinary-max-columns": {
+    "first_seen": "2025-10-31",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "eventstream-supports-sourcing-events-with-schema-from-an-eventhub-source": {
+    "first_seen": "2025-11-06",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "sql-database-ai-functions-available-in-preview": {
+    "first_seen": "2025-11-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "varchar-max-and-varbinary-max-support": {
+    "first_seen": "2025-11-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "sql-server-2025-mirroring": {
+    "first_seen": "2025-11-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-11-18"
+  },
+  "sql-server-mirroring-to-fabric": {
+    "first_seen": "2025-11-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-11-18"
+  },
+  "november-2025": {
+    "first_seen": "2025-11-18",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "copilot-in-fabric-sql-database": {
+    "first_seen": "2025-11-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-11-19"
+  },
+  "real-time-intelligence-maps-support-imagery-files-and-data-labeling": {
+    "first_seen": "2025-11-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "cosmos-db-mirroring": {
+    "first_seen": "2025-11-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-11-19"
+  },
+  "eventstream-activator-destination": {
+    "first_seen": "2025-11-19",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-11-19"
+  },
+  "fabric-ai-functions": {
+    "first_seen": "2025-11-24",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-11-24"
+  },
+  "auditing-for-fabric-sql-database": {
+    "first_seen": "2025-12-05",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
+  },
+  "copy-job-activity-in-data-factory-pipeline": {
+    "first_seen": "2025-12-05",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-12-05"
+  },
+  "large-string-and-binary-values-in-fabric-data-warehouse-and-sql-analytics-endpoint-for-mirrored-items": {
+    "first_seen": "2025-12-05",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2025-12-05"
+  },
+  "incremental-statistics-refresh": {
+    "first_seen": "2026-01-27",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-01-27"
+  },
+  "proactive-statistics-refresh": {
+    "first_seen": "2026-01-27",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-01-27"
+  },
+  "sql-database-customer-managed-keys": {
+    "first_seen": "2026-03-10",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "ga"
+    ],
+    "ga_seen": "2026-03-10"
+  },
+  "mirroring-extended-capabilities": {
+    "first_seen": "2026-03-13",
+    "first_seen_basis": "history",
+    "seen_as": [
+      "preview"
+    ]
   }
 }

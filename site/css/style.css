@@ -121,3 +121,6 @@ dialog::backdrop { background: rgba(0,0,0,.6); }
 .foot { border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; padding: 1.2rem 1rem calc(1.2rem + env(safe-area-inset-bottom)); text-align: center; }
 .foot p { margin: .2rem auto; max-width: 70ch; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+
+#toast { position: fixed; left: 50%; bottom: 1.2rem; transform: translateX(-50%); width: min(92vw, 460px); background: var(--surface); color: var(--text); border: 1px solid var(--teal); border-radius: var(--radius); padding: .8rem 1rem; box-shadow: 0 8px 30px rgba(0,0,0,.45); z-index: 50; font-size: .9rem; cursor: pointer; }
+#toast[hidden] { display: none; }

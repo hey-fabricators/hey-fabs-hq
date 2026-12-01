@@ -180,6 +180,15 @@
     dlg.showModal();
   }
 
+  let toastTimer;
+  function toast(msg, ms = 9000) {
+    let t = $("#toast");
+    if (!t) { t = document.createElement("div"); t.id = "toast"; t.setAttribute("role", "status"); document.body.append(t); }
+    t.textContent = msg; t.hidden = false;
+    clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.hidden = true; }, ms);
+    t.onclick = () => { t.hidden = true; };
+  }
+
   /* ---------- install as app ---------- */
   let deferred = null;
   const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
@@ -216,8 +225,24 @@
         run: () => {
           // read the ticks now, before the dialog closes
           const tags = {}; document.querySelectorAll("[data-topic]").forEach((c) => (tags[c.dataset.topic] = c.checked ? "1" : "0"));
-          return new Promise((resolve, reject) => OneSignalDeferred.push(async (OneSignal) => {
-            try { await OneSignal.Notifications.requestPermission(); await OneSignal.User.addTags(tags); resolve(); } catch (e) { reject(e); }
+          return new Promise((resolve) => OneSignalDeferred.push(async (OneSignal) => {
+            const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+            let step = "asking permission";
+            try {
+              await OneSignal.Notifications.requestPermission();
+              const perm = Notification.permission;
+              if (perm !== "granted") { toast(`Alerts are off: the browser permission is "${perm}". Allow notifications for this site in your browser settings, then try again.`); return resolve(); }
+              step = "subscribing";
+              await OneSignal.User.PushSubscription.optIn();
+              for (let i = 0; i < 20 && !OneSignal.User.PushSubscription.id; i++) await sleep(500);
+              const sub = OneSignal.User.PushSubscription;
+              if (!sub.id) { toast("Permission granted, but the push service didn't register this device (no subscription id after 10 s). Try Chrome rather than another browser, or tell Johnny."); return resolve(); }
+              step = "saving topics";
+              await OneSignal.User.addTags(tags);
+              toast("Alerts are on ✓ You'll hear about the topics you ticked."); resolve();
+            } catch (e) {
+              toast(`Alerts failed while ${step}: ${e && e.message ? e.message : e}`); resolve();
+            }
           }));
         },
       });

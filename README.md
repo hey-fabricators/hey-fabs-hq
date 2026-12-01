@@ -1,0 +1,63 @@
+# Hey Fabs HQ
+
+The home base for **Hey Fabricators!**: every Microsoft Fabric feature drop, the Hey Fabs repos, and the latest YouTube videos in one installable web app. Static site on GitHub Pages, kept fresh by GitHub Actions.
+
+| Section | Source | Refresh |
+|---|---|---|
+| **Drops** | Microsoft's public [What's new in Microsoft Fabric](https://learn.microsoft.com/fabric/fundamentals/whats-new) (the Markdown in `MicrosoftDocs/fabric-docs`) | every 3 h |
+| **Repos** | GitHub API, public repos of the `hey-fabricators` org (featured ones set in `config/repos.json`) | every 3 h |
+| **Videos** | YouTube channel RSS feed (no API key) | every 3 h |
+
+## How it fits together
+
+```
+Actions (cron)  ->  scripts/update_*.py  ->  `data` branch (JSON + state)
+                                          ->  scripts/notify.py (optional push)
+                                          ->  site/ + data/*.json  ->  GitHub Pages
+```
+
+* The `data` branch keeps bot commits out of `main` and holds `drops-state.json`, which is how the pipeline remembers when it first saw each feature and spots **preview -> GA** transitions.
+* Microsoft doesn't date preview features. Dates come from, in order: the GA month, the month in a linked blog URL, the date this pipeline first saw the item, and (optionally) the docs file's git history.
+
+## One-off setup
+
+1. Create the repo in the org and push this code to `main`.
+2. **Settings -> Pages -> Source: GitHub Actions.**
+3. Run the workflow once from the Actions tab (**Update data and deploy**). To date old preview items properly on that first run, set `backfill` to e.g. `150`.
+4. Drop in brand assets (see below), run `python scripts/make_icons.py`, commit.
+5. Optional custom domain: Settings -> Pages. (A domain or an org-root repo keeps the service worker scope simple.)
+
+### Brand assets
+
+| File | Put it at |
+|---|---|
+| Norwester font | `site/assets/fonts/Norwester.otf` |
+| Wide logo, white lettering (for the navy header) | `site/assets/brand/logo-white.png` |
+| Square logo (app icon) | `site/assets/brand/logo-square.png` |
+
+Without them the site falls back to a text wordmark, a condensed fallback font and placeholder icons.
+
+### Push notifications (optional)
+
+Web push needs somewhere to keep subscriptions, so this uses OneSignal's free tier.
+
+1. Create a OneSignal **Web** app for the Pages URL.
+2. Put the app ID in `site/config.json` (`onesignalAppId`).
+3. Add repo secrets `ONESIGNAL_APP_ID` and `ONESIGNAL_API_KEY`.
+
+Visitors then see an **Alerts** button and choose Drops / Videos / Repos. On iPhone and iPad web push only works once the site has been added to the Home Screen; the site says so.
+
+## Local development
+
+```bash
+python scripts/update_drops.py          # needs network (GitHub raw)
+python scripts/update_repos.py
+python scripts/update_videos.py
+python -m http.server -d site 8000
+```
+
+Tests use saved samples: `python scripts/update_drops.py --source tests/fixtures/whatsnew.md` with `HQ_DATA_DIR=/tmp/x`; `HQ_YT_FEED_FILE` and `HQ_REPOS_FILE` do the same for videos and repos.
+
+## Not affiliated with Microsoft
+
+Independent community project. Data is compiled from Microsoft's public documentation.

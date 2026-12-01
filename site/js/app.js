@@ -1,0 +1,222 @@
+/* Hey Fabs HQ — static front end. No framework, no build step. */
+(() => {
+  "use strict";
+  const $ = (s, el = document) => el.querySelector(s);
+  const main = $("#main");
+  const state = { drops: null, repos: null, videos: null, config: {}, filters: { q: "", workload: "", status: "all" }, shown: 60 };
+
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const safeUrl = (u) => (/^https?:\/\//i.test(u) ? esc(u) : "#");
+  const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  const fmtMonth = (iso) => `${MONTHS[+iso.slice(5, 7) - 1]} ${iso.slice(0, 4)}`;
+  const fmtDay = (iso) => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+  const compact = (n) => (n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1) + "k" : String(n));
+
+  async function load(name) {
+    try {
+      const r = await fetch(`data/${name}.json`, { cache: "no-cache" });
+      if (!r.ok) throw new Error(r.status);
+      return await r.json();
+    } catch (e) { return null; }
+  }
+
+  /* ---------- views ---------- */
+  function dropCard(d) {
+    const badge = d.went_ga ? `<span class="badge went">Now GA</span>` : `<span class="badge ${d.status}">${d.status === "ga" ? "GA" : "Preview"}</span>`;
+    const when = d.date ? (d.date_precision === "month" ? fmtMonth(d.date) : fmtDay(d.date)) : "";
+    const whyDate = { "ga-month": "Microsoft only publishes the month for this one", "added-to-docs": "Day this was added to Microsoft's What's new page", "git-history": "Day this was first listed on Microsoft's What's new page", "first-seen": "Day Hey Fabs HQ first spotted it", "linked-post": "Month of the linked announcement post" }[d.date_basis] || "";
+    const links = (d.links || []).slice(0, 2).map((l, i) => `<a href="${safeUrl(l.url)}" rel="noopener" target="_blank">${i ? esc(l.label || "More") : "Read more"} ↗</a>`).join("");
+    return `<article class="card">
+      <div class="meta">${badge}<span class="tag">${esc(d.workload)}</span>${when ? `<span title="${esc(whyDate)}">${esc(when)}</span>` : ""}</div>
+      <h3>${esc(d.title)}</h3>
+      <p class="clamp">${esc(d.summary)}</p>
+      ${links ? `<div class="links">${links}</div>` : ""}
+    </article>`;
+  }
+
+  function videoCard(v) {
+    return `<a class="card video" href="${safeUrl(v.url)}" target="_blank" rel="noopener">
+      <img src="${safeUrl(v.thumbnail)}" alt="" loading="lazy" width="480" height="270">
+      <div class="pad"><h3>${esc(v.title)}</h3>
+      <div class="meta">${v.is_short ? '<span class="badge preview">Short</span>' : ""}<span>${v.published ? esc(fmtDay(v.published)) : ""}</span>${v.views != null ? `<span>${esc(compact(v.views))} views</span>` : ""}</div></div></a>`;
+  }
+
+  function repoCard(r) {
+    return `<article class="card">
+      <div class="meta">${r.featured ? '<span class="badge went">Featured</span>' : ""}${r.language ? `<span class="tag">${esc(r.language)}</span>` : ""}</div>
+      <h3><a class="title" href="${safeUrl(r.url)}" target="_blank" rel="noopener">${esc(r.title || r.name)}</a></h3>
+      <p>${esc(r.description || "No description yet.")}</p>
+      <div class="repo-stats"><span>★ ${esc(r.stars)}</span><span>⑂ ${esc(r.forks)}</span><span>Updated ${esc(fmtDay(r.pushed_at))}</span></div>
+    </article>`;
+  }
+
+  const emptyVideos = () => `<div class="empty">No videos loaded yet. Watch on <a href="${safeUrl(state.videos?.channel_url || "https://www.youtube.com/@Hey-Fabricators")}" target="_blank" rel="noopener">YouTube</a>.</div>`;
+  const emptyRepos = () => `<div class="empty">Repos are on their way. Follow <a href="${safeUrl(state.repos?.org_url || "https://github.com/hey-fabricators")}" target="_blank" rel="noopener">hey-fabricators on GitHub</a>.</div>`;
+
+  function home() {
+    const d = state.drops, items = d?.items || [];
+    const latest = items.filter((i) => i.date).slice(0, 6);
+    const c = d?.counts || {};
+    const videos = (state.videos?.videos || []).slice(0, 3);
+    const repos = (state.repos?.repos || []).slice(0, 3);
+    return `
+    <section class="hero">
+      <h1>Hey <span>Fabricators!</span><br>What's <em>new</em> in Fabric?</h1>
+      <p class="lead">Every Fabric feature drop, the Hey Fabs repos and the latest videos, kept up to date automatically.</p>
+      ${d ? `<div class="stats">
+        <div class="stat"><b>${esc(c.preview)}</b><span>features in preview</span></div>
+        <div class="stat"><b>${esc(c.ga)}</b><span>recently GA</span></div>
+        <div class="stat"><b>${esc(c.went_ga)}</b><span>went GA since we started watching</span></div></div>` : ""}
+    </section>
+    <div class="section-head"><h2>Latest <em>drops</em></h2><a href="#drops">All drops →</a></div>
+    ${latest.length ? `<div class="grid">${latest.map(dropCard).join("")}</div>` : `<div class="empty">Drops couldn't be loaded. Try again shortly.</div>`}
+    <div class="section-head"><h2>New on <em>YouTube</em></h2><a href="#videos">All videos →</a></div>
+    ${videos.length ? `<div class="grid">${videos.map(videoCard).join("")}</div>` : emptyVideos()}
+    <div class="section-head"><h2>From the <em>repos</em></h2><a href="#repos">All repos →</a></div>
+    ${repos.length ? `<div class="grid">${repos.map(repoCard).join("")}</div>` : emptyRepos()}`;
+  }
+
+  function filterDrops() {
+    const { q, workload, status } = state.filters;
+    const needle = q.trim().toLowerCase();
+    return (state.drops?.items || []).filter((i) => {
+      if (workload && i.workload !== workload) return false;
+      if (status === "preview" && i.status !== "preview") return false;
+      if (status === "ga" && i.status !== "ga") return false;
+      if (status === "went" && !i.went_ga) return false;
+      if (needle && !(`${i.title} ${i.summary} ${i.workload}`.toLowerCase().includes(needle))) return false;
+      return true;
+    });
+  }
+
+  function dropsView() {
+    if (!state.drops) return `<h1>Fabric <em>drops</em></h1><div class="empty">Drops couldn't be loaded. Try again shortly.</div>`;
+    const { workloads } = state.drops, f = state.filters;
+    const pill = (id, label) => `<button class="pill" data-status="${id}" aria-pressed="${f.status === id}">${label}</button>`;
+    return `
+    <h1>Fabric <em>drops</em></h1>
+    <p class="lead">Compiled from Microsoft's What's new page. Items marked <em>Now GA</em> were previews when we first saw them.</p>
+    <div class="toolbar">
+      <input type="search" id="q" placeholder="Search drops…" aria-label="Search drops" value="${esc(f.q)}">
+      <select id="workload" aria-label="Filter by workload"><option value="">All workloads</option>${workloads.map((w) => `<option${w === f.workload ? " selected" : ""}>${esc(w)}</option>`).join("")}</select>
+      <div class="pills" role="group" aria-label="Filter by status">${pill("all", "All")}${pill("preview", "Preview")}${pill("ga", "GA")}${pill("went", "Went GA")}</div>
+    </div>
+    <div id="results"></div>`;
+  }
+
+  function renderResults() {
+    const box = $("#results");
+    if (!box) return;
+    const list = filterDrops();
+    const slice = list.slice(0, state.shown);
+    let html = `<div class="count">${list.length} drop${list.length === 1 ? "" : "s"}</div>`;
+    if (!list.length) html += `<div class="empty">Nothing matches those filters.</div>`;
+    let current = null;
+    for (const d of slice) {
+      const label = d.date ? fmtMonth(d.date) : "Undated";
+      if (label !== current) {
+        if (current !== null) html += `</div>`;
+        current = label;
+        const note = d.date ? "" : `<small>Microsoft doesn't publish a date for these preview features</small>`;
+        html += `<h2 class="month">${esc(label)}${note}</h2><div class="tl grid">`;
+      }
+      html += dropCard(d);
+    }
+    if (current !== null) html += `</div>`;
+    if (list.length > slice.length) html += `<button class="btn ghost more" id="more">Show ${Math.min(60, list.length - slice.length)} more</button>`;
+    box.innerHTML = html;
+    $("#more")?.addEventListener("click", () => { state.shown += 60; renderResults(); });
+  }
+
+  const videosView = () => `<h1>Latest <em>videos</em></h1><p class="lead">Straight from the Hey Fabricators! channel.</p>
+    ${state.videos?.videos?.length ? `<div class="grid">${state.videos.videos.map(videoCard).join("")}</div>` : emptyVideos()}`;
+  const reposView = () => `<h1>Hey Fabs <em>repos</em></h1><p class="lead">Open-source Fabric goodies from the <a href="${safeUrl(state.repos?.org_url || "https://github.com/hey-fabricators")}" target="_blank" rel="noopener">hey-fabricators</a> org.</p>
+    ${state.repos?.repos?.length ? `<div class="grid">${state.repos.repos.map(repoCard).join("")}</div>` : emptyRepos()}`;
+
+  /* ---------- router ---------- */
+  const routes = { home, drops: dropsView, repos: reposView, videos: videosView };
+  function render() {
+    const route = (location.hash.slice(1) || "home").split("?")[0];
+    const name = routes[route] ? route : "home";
+    main.innerHTML = routes[name]();
+    document.querySelectorAll(".nav a").forEach((a) => (a.dataset.route === name ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
+    if (name === "drops") { bindDrops(); renderResults(); }
+    window.scrollTo({ top: 0 });
+  }
+  function bindDrops() {
+    let t;
+    $("#q").addEventListener("input", (e) => { clearTimeout(t); t = setTimeout(() => { state.filters.q = e.target.value; state.shown = 60; renderResults(); }, 120); });
+    $("#workload").addEventListener("change", (e) => { state.filters.workload = e.target.value; state.shown = 60; renderResults(); });
+    document.querySelectorAll(".pill").forEach((p) => p.addEventListener("click", () => {
+      state.filters.status = p.dataset.status; state.shown = 60;
+      document.querySelectorAll(".pill").forEach((x) => x.setAttribute("aria-pressed", String(x === p)));
+      renderResults();
+    }));
+  }
+
+  /* ---------- dialog ---------- */
+  function showDialog(title, html) {
+    $("#dlg-title").textContent = title;
+    $("#dlg-content").innerHTML = html;
+    $("#dlg").showModal();
+  }
+
+  /* ---------- install as app ---------- */
+  let deferred = null;
+  const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  function setupInstall() {
+    const btn = $("#btn-install");
+    if (standalone) return;
+    window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); deferred = e; btn.hidden = false; });
+    window.addEventListener("appinstalled", () => { btn.hidden = true; deferred = null; });
+    if (isIOS) btn.hidden = false;
+    btn.addEventListener("click", async () => {
+      if (deferred) { deferred.prompt(); await deferred.userChoice; deferred = null; btn.hidden = true; }
+      else if (isIOS) showDialog("Install on iPhone or iPad", `<p>Tap the <b>Share</b> button in Safari, then <b>Add to Home Screen</b>.</p><p>Installing is also what lets iOS deliver push alerts, so do this before turning on alerts.</p>`);
+    });
+  }
+
+  /* ---------- push notifications (OneSignal, optional) ---------- */
+  function setupNotify() {
+    const appId = state.config.onesignalAppId;
+    if (!appId) return;
+    const btn = $("#btn-notify");
+    btn.hidden = false;
+    const topics = [["drops", "New Fabric drops and GA announcements"], ["videos", "New Hey Fabricators! videos"], ["repos", "New Hey Fabs repos"]];
+    const s = document.createElement("script");
+    s.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js"; s.defer = true; document.head.append(s);
+    window.OneSignalDeferred = window.OneSignalDeferred || [];
+    OneSignalDeferred.push(async (OneSignal) => {
+      await OneSignal.init({ appId, serviceWorkerPath: "sw.js", serviceWorkerParam: { scope: "./" }, notifyButton: { enable: false } });
+    });
+    btn.addEventListener("click", () => {
+      if (isIOS && !standalone) return showDialog("Add to Home Screen first", `<p>iPhone and iPad only allow push alerts for installed apps. Tap <b>Share → Add to Home Screen</b>, open Hey Fabs HQ from your home screen, then come back here.</p>`);
+      showDialog("Alerts", `<p>Choose what you want to hear about.</p>${topics.map(([k, l]) => `<label class="toggle"><input type="checkbox" data-topic="${k}" checked> ${esc(l)}</label>`).join("")}
+        <button type="button" class="btn teal" id="subscribe">Turn on alerts</button>`);
+      $("#subscribe").addEventListener("click", () => OneSignalDeferred.push(async (OneSignal) => {
+        const tags = {}; document.querySelectorAll("[data-topic]").forEach((c) => (tags[c.dataset.topic] = c.checked ? "1" : "0"));
+        await OneSignal.Notifications.requestPermission();
+        await OneSignal.User.addTags(tags);
+        $("#dlg").close();
+      }));
+    });
+  }
+
+  /* ---------- boot ---------- */
+  function showError(e) { main.innerHTML = `<div class="empty"><b>Something went wrong loading the app.</b><br><code>${esc(e && (e.stack || e.message || e))}</code></div>`; }
+  window.addEventListener("error", (ev) => showError(ev.error || ev.message));
+  window.addEventListener("unhandledrejection", (ev) => showError(ev.reason));
+
+  async function boot() {
+    [state.drops, state.repos, state.videos, state.config] = await Promise.all([load("drops"), load("repos"), load("videos"), fetch("config.json").then((r) => r.json()).catch(() => ({}))]);
+    const stamp = [state.drops, state.repos, state.videos].map((d) => d?.generated_at).filter(Boolean).sort().pop();
+    if (stamp) $("#updated").textContent = `Updated ${new Date(stamp).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })}`;
+    window.addEventListener("hashchange", render);
+    render(); setupInstall(); setupNotify();
+    if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+      navigator.serviceWorker.register(`sw.js${state.config.onesignalAppId ? "?onesignal=1" : ""}`).catch(() => {});
+    }
+  }
+  boot();
+})();

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hey Fabs HQ — Fabric drops, repos and videos</title>
+<meta name="description" content="What's new in Microsoft Fabric, the Hey Fabricators! repos and the latest videos, in one place.">
+<meta name="theme-color" content="#060F20">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Hey Fabs HQ">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#home" aria-label="Hey Fabs HQ home">
+      <picture class="brand-logo-wrap">
+        <source media="(prefers-color-scheme: light)" srcset="assets/brand/logo-navy.png">
+        <img class="brand-logo" src="assets/brand/logo-white.png" alt="" width="112" height="44" onerror="this.closest('picture').remove()">
+      </picture>
+      <span class="brand-word">HEY FABS <b>HQ</b></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#home" data-route="home">Home</a>
+      <a href="#drops" data-route="drops">Drops</a>
+      <a href="#repos" data-route="repos">Repos</a>
+      <a href="#videos" data-route="videos">Videos</a>
+    </nav>
+    <div class="actions">
+      <button class="btn ghost" id="btn-notify" hidden>🔔 Alerts</button>
+      <button class="btn" id="btn-install" hidden>Install app</button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="foot">
+  <p>Drops are compiled from Microsoft's public <a href="https://learn.microsoft.com/fabric/fundamentals/whats-new" rel="noopener">What's new in Microsoft Fabric</a> page. Hey Fabs HQ is an independent community project and is not affiliated with or endorsed by Microsoft.</p>
+  <p><span id="updated"></span> · <a href="https://www.youtube.com/@Hey-Fabricators" rel="noopener">YouTube</a> · <a href="https://github.com/hey-fabricators" rel="noopener">GitHub</a></p>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <form method="dialog" class="dlg-body">
+    <h2 id="dlg-title"></h2>
+    <div id="dlg-content"></div>
+    <button class="btn" value="close">Done</button>
+  </form>
+</dialog>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>

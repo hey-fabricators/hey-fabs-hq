@@ -1,0 +1,62 @@
+[
+ {
+  "name": "other-thing",
+  "html_url": "https://github.com/hey-fabricators/other-thing",
+  "description": "Some other repo",
+  "stargazers_count": 3,
+  "forks_count": 1,
+  "language": "Python",
+  "topics": [
+   "fabric"
+  ],
+  "homepage": "",
+  "pushed_at": "2026-11-30T10:00:00Z",
+  "fork": false,
+  "archived": false
+ },
+ {
+  "name": "fabric-best-practices",
+  "html_url": "https://github.com/hey-fabricators/fabric-best-practices",
+  "description": null,
+  "stargazers_count": 42,
+  "forks_count": 1,
+  "language": "Python",
+  "topics": [
+   "fabric"
+  ],
+  "homepage": "",
+  "pushed_at": "2026-12-01T08:00:00Z",
+  "fork": false,
+  "archived": false
+ },
+ {
+  "name": "old-fork",
+  "html_url": "https://github.com/hey-fabricators/old-fork",
+  "description": "fork",
+  "stargazers_count": 0,
+  "forks_count": 1,
+  "language": "Python",
+  "topics": [
+   "fabric"
+  ],
+  "homepage": "",
+  "pushed_at": "2025-01-01T00:00:00Z",
+  "fork": true,
+  "archived": false
+ },
+ {
+  "name": "dead",
+  "html_url": "https://github.com/hey-fabricators/dead",
+  "description": "archived",
+  "stargazers_count": 0,
+  "forks_count": 1,
+  "language": "Python",
+  "topics": [
+   "fabric"
+  ],
+  "homepage": "",
+  "pushed_at": "2024-01-01T00:00:00Z",
+  "fork": false,
+  "archived": true
+ }
+]

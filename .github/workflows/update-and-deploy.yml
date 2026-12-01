@@ -1,0 +1,109 @@
+name: Update data and deploy
+
+# Runs every 3 hours, on demand, and whenever the site code changes.
+# Data lives on its own `data` branch so the main branch history stays clean.
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: "One-off: replay this many commits of Microsoft's docs history to date old preview features (0 = off)"
+        default: "0"
+  push:
+    branches: [main]
+    paths: ["site/**", "scripts/**", "config/**", ".github/workflows/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: hq-pipeline
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check out the data branch (create it on first run)
+        run: |
+          REMOTE="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git ls-remote --exit-code --heads "$REMOTE" data >/dev/null 2>&1; then
+            git clone --branch data --depth 1 "$REMOTE" data-branch
+          else
+            mkdir data-branch && git -C data-branch init -b data && git -C data-branch remote add origin "$REMOTE"
+          fi
+          printf 'changes/\n' > data-branch/.gitignore
+          rm -rf data-branch/changes   # change logs are per-run only
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update Drops (Microsoft Fabric What's new)
+        continue-on-error: true
+        env:
+          HQ_DATA_DIR: ${{ github.workspace }}/data-branch
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          BACKFILL="${{ github.event.inputs.backfill || '0' }}"
+          if [ "$BACKFILL" != "0" ]; then python scripts/update_drops.py --backfill "$BACKFILL"; else python scripts/update_drops.py; fi
+
+      - name: Update Repos (hey-fabricators org)
+        continue-on-error: true
+        env:
+          HQ_DATA_DIR: ${{ github.workspace }}/data-branch
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/update_repos.py
+
+      - name: Update Videos (YouTube RSS)
+        continue-on-error: true
+        env:
+          HQ_DATA_DIR: ${{ github.workspace }}/data-branch
+        run: python scripts/update_videos.py
+
+      - name: Save data branch
+        run: |
+          cd data-branch
+          git config user.name "hey-fabs-bot"
+          git config user.email "hey-fabs-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "No data changes"; else
+            git commit -m "data: update $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push origin data
+          fi
+
+      - name: Send push notifications (only after data is safely saved)
+        continue-on-error: true
+        env:
+          HQ_DATA_DIR: ${{ github.workspace }}/data-branch
+          HQ_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+        run: python scripts/notify.py
+
+      - name: Assemble site
+        run: |
+          mkdir -p _site/data
+          cp -r site/. _site/
+          cp data-branch/drops.json data-branch/repos.json data-branch/videos.json _site/data/ 2>/dev/null || true
+          touch _site/.nojekyll
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

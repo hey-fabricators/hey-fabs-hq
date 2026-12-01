@@ -1,0 +1,11 @@
+{
+  "_comment": "Featured repos appear first, in this order, with the blurb shown on the site. Anything else public in the org is listed after them. Add a repo by adding a line.",
+  "featured": [
+    {
+      "name": "fabric-best-practices",
+      "title": "Fabric Best Practices",
+      "blurb": "Opinionated, battle-tested guidance for building on Microsoft Fabric."
+    }
+  ],
+  "hidden": []
+}

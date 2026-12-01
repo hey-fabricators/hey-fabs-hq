@@ -165,10 +165,11 @@
     if (primary) {
       const go = document.createElement("button");
       go.type = "button"; go.className = "btn teal"; go.textContent = primary.label;
-      go.addEventListener("click", async () => {
-        go.disabled = true;
-        try { await primary.run(); } catch (e) { /* the browser's own prompt reports denials */ }
+      go.addEventListener("click", () => {
+        // close straight away; the subscribe work carries on in the background
+        const job = primary.run();
         dlg.close();
+        Promise.resolve(job).catch(() => { /* the browser's own prompt reports denials */ });
       });
       row.append(go);
     }
@@ -212,14 +213,13 @@
       if (isIOS && !standalone) return showDialog("Add to Home Screen first", `<p>iPhone and iPad only allow push alerts for installed apps. Tap <b>Share → Add to Home Screen</b>, open Hey Fabs HQ from your home screen, then come back here.</p>`);
       showDialog("Alerts", `<p>Choose what you want to hear about.</p>${topics.map(([k, l]) => `<label class="toggle"><input type="checkbox" data-topic="${k}" checked> ${esc(l)}</label>`).join("")}`, {
         label: "Turn on alerts",
-        run: () => new Promise((resolve, reject) => OneSignalDeferred.push(async (OneSignal) => {
-          try {
-            const tags = {}; document.querySelectorAll("[data-topic]").forEach((c) => (tags[c.dataset.topic] = c.checked ? "1" : "0"));
-            await OneSignal.Notifications.requestPermission();
-            await OneSignal.User.addTags(tags);
-            resolve();
-          } catch (e) { reject(e); }
-        })),
+        run: () => {
+          // read the ticks now, before the dialog closes
+          const tags = {}; document.querySelectorAll("[data-topic]").forEach((c) => (tags[c.dataset.topic] = c.checked ? "1" : "0"));
+          return new Promise((resolve, reject) => OneSignalDeferred.push(async (OneSignal) => {
+            try { await OneSignal.Notifications.requestPermission(); await OneSignal.User.addTags(tags); resolve(); } catch (e) { reject(e); }
+          }));
+        },
       });
     });
   }

@@ -3,7 +3,7 @@ if (new URL(self.location.href).searchParams.get("onesignal") === "1") {
   try { importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js"); } catch (e) { /* push disabled */ }
 }
 
-const VERSION = "hq-v1";
+const VERSION = "hq-v2";
 const SHELL = ["./", "index.html", "css/style.css", "js/app.js", "manifest.webmanifest", "config.json"];
 
 self.addEventListener("install", (e) => {

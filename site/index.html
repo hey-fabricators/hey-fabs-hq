@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hey Fabs HQ — Fabric drops, repos and videos</title>
 <meta name="description" content="What's new in Microsoft Fabric, the Hey Fabricators! repos and the latest videos, in one place.">
-<meta name="theme-color" content="#060F20">
+<meta name="theme-color" content="#060F20" id="meta-theme">
+<script>try{var t=localStorage.getItem("hq-theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme="dark"}</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
@@ -22,10 +23,7 @@
 <header class="top">
   <div class="top-inner">
     <a class="brand" href="#home" aria-label="Hey Fabs HQ home">
-      <picture class="brand-logo-wrap">
-        <source media="(prefers-color-scheme: light)" srcset="assets/brand/logo-navy.png">
-        <img class="brand-logo" src="assets/brand/logo-white.png" alt="" width="112" height="44" onerror="this.closest('picture').remove()">
-      </picture>
+      <span class="brand-logo-wrap"><img class="brand-logo logo-dark" src="assets/brand/logo-white.png" alt="" width="112" height="44" onerror="this.remove()"><img class="brand-logo logo-light" src="assets/brand/logo-navy.png" alt="" width="112" height="44" onerror="this.remove()"></span>
       <span class="brand-word">HEY FABS <b>HQ</b></span>
     </a>
     <nav class="nav" aria-label="Sections">
@@ -35,6 +33,7 @@
       <a href="#videos" data-route="videos">Videos</a>
     </nav>
     <div class="actions">
+      <button class="btn ghost icon" id="btn-theme" type="button" aria-label="Switch to light mode"></button>
       <button class="btn ghost" id="btn-notify" hidden>🔔 Alerts</button>
       <button class="btn" id="btn-install" hidden>Install app</button>
     </div>

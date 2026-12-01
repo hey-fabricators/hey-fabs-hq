@@ -203,6 +203,25 @@
     });
   }
 
+  /* ---------- light / dark toggle ---------- */
+  function setupTheme() {
+    const btn = $("#btn-theme"), root = document.documentElement, meta = $("#meta-theme");
+    const apply = (t, save) => {
+      root.dataset.theme = t;
+      btn.textContent = t === "dark" ? "☀️" : "🌙";
+      btn.setAttribute("aria-label", t === "dark" ? "Switch to light mode" : "Switch to dark mode");
+      if (meta) meta.content = t === "dark" ? "#060F20" : "#f5f8fc";
+      if (save) { try { localStorage.setItem("hq-theme", t); } catch (e) { /* private mode */ } }
+    };
+    apply(root.dataset.theme === "light" ? "light" : "dark", false);
+    btn.addEventListener("click", () => apply(root.dataset.theme === "dark" ? "light" : "dark", true));
+    // follow the device setting until the visitor picks one themselves
+    matchMedia("(prefers-color-scheme: light)").addEventListener?.("change", (e) => {
+      let saved = null; try { saved = localStorage.getItem("hq-theme"); } catch (err) { /* ignore */ }
+      if (!saved) apply(e.matches ? "light" : "dark", false);
+    });
+  }
+
   /* ---------- boot ---------- */
   function showError(e) { main.innerHTML = `<div class="empty"><b>Something went wrong loading the app.</b><br><code>${esc(e && (e.stack || e.message || e))}</code></div>`; }
   window.addEventListener("error", (ev) => showError(ev.error || ev.message));
@@ -213,7 +232,7 @@
     const stamp = [state.drops, state.repos, state.videos].map((d) => d?.generated_at).filter(Boolean).sort().pop();
     if (stamp) $("#updated").textContent = `Updated ${new Date(stamp).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })}`;
     window.addEventListener("hashchange", render);
-    render(); setupInstall(); setupNotify();
+    render(); setupTheme(); setupInstall(); setupNotify();
     if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
       navigator.serviceWorker.register(`sw.js${state.config.onesignalAppId ? "?onesignal=1" : ""}`).catch(() => {});
     }

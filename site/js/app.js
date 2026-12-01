@@ -180,6 +180,25 @@
     dlg.showModal();
   }
 
+  // Temporary diagnostic: ask the browser's push service directly and report exactly what happens.
+  async function pushDiagnosis() {
+    const lines = ["Permission granted, but OneSignal got no subscription."];
+    try {
+      const reg = await navigator.serviceWorker.getRegistration();
+      lines.push(`Service worker: ${reg ? (reg.active ? "active" : "not active") + ", scope " + new URL(reg.scope).pathname : "none registered"}`);
+      if (reg && reg.pushManager) {
+        const b64 = "BM34AVsBCwEy2fugPQbgaiKHg7P_oz5Um4pYiNbGYyPoHjxoxdyxMgp_0ROpLafwSqlhC52nh4hmIQXE_vChxM4";
+        const key = Uint8Array.from(atob(b64.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
+        try {
+          const sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: key });
+          lines.push(`Browser push subscribe: OK (${new URL(sub.endpoint).host}), so the browser side works.`);
+        } catch (e) { lines.push(`Browser push subscribe FAILED: ${e.name}: ${e.message}`); }
+      } else lines.push("No pushManager on the registration.");
+    } catch (e) { lines.push(`Diagnosis error: ${e.message}`); }
+    lines.push("(Tap to dismiss. Screenshot this for Johnny.)");
+    return lines.join("\n");
+  }
+
   let toastTimer;
   function toast(msg, ms = 9000) {
     let t = $("#toast");
@@ -236,7 +255,7 @@
               await OneSignal.User.PushSubscription.optIn();
               for (let i = 0; i < 20 && !OneSignal.User.PushSubscription.id; i++) await sleep(500);
               const sub = OneSignal.User.PushSubscription;
-              if (!sub.id) { toast("Permission granted, but the push service didn't register this device (no subscription id after 10 s). Try Chrome rather than another browser, or tell Johnny."); return resolve(); }
+              if (!sub.id) { toast(await pushDiagnosis(), 120000); return resolve(); }
               step = "saving topics";
               await OneSignal.User.addTags(tags);
               toast("Alerts are on ✓ You'll hear about the topics you ticked."); resolve();

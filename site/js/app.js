@@ -155,10 +155,28 @@
   }
 
   /* ---------- dialog ---------- */
-  function showDialog(title, html) {
+  // One row of buttons: an optional primary action (closes the dialog once it finishes) plus Cancel/Close.
+  function showDialog(title, html, primary) {
     $("#dlg-title").textContent = title;
     $("#dlg-content").innerHTML = html;
-    $("#dlg").showModal();
+    const row = $("#dlg-actions");
+    row.innerHTML = "";
+    const dlg = $("#dlg");
+    if (primary) {
+      const go = document.createElement("button");
+      go.type = "button"; go.className = "btn teal"; go.textContent = primary.label;
+      go.addEventListener("click", async () => {
+        go.disabled = true;
+        try { await primary.run(); } catch (e) { /* the browser's own prompt reports denials */ }
+        dlg.close();
+      });
+      row.append(go);
+    }
+    const close = document.createElement("button");
+    close.type = "button"; close.className = primary ? "btn ghost" : "btn"; close.textContent = primary ? "Cancel" : "Close";
+    close.addEventListener("click", () => dlg.close());
+    row.append(close);
+    dlg.showModal();
   }
 
   /* ---------- install as app ---------- */
@@ -192,14 +210,17 @@
     });
     btn.addEventListener("click", () => {
       if (isIOS && !standalone) return showDialog("Add to Home Screen first", `<p>iPhone and iPad only allow push alerts for installed apps. Tap <b>Share → Add to Home Screen</b>, open Hey Fabs HQ from your home screen, then come back here.</p>`);
-      showDialog("Alerts", `<p>Choose what you want to hear about.</p>${topics.map(([k, l]) => `<label class="toggle"><input type="checkbox" data-topic="${k}" checked> ${esc(l)}</label>`).join("")}
-        <button type="button" class="btn teal" id="subscribe">Turn on alerts</button>`);
-      $("#subscribe").addEventListener("click", () => OneSignalDeferred.push(async (OneSignal) => {
-        const tags = {}; document.querySelectorAll("[data-topic]").forEach((c) => (tags[c.dataset.topic] = c.checked ? "1" : "0"));
-        await OneSignal.Notifications.requestPermission();
-        await OneSignal.User.addTags(tags);
-        $("#dlg").close();
-      }));
+      showDialog("Alerts", `<p>Choose what you want to hear about.</p>${topics.map(([k, l]) => `<label class="toggle"><input type="checkbox" data-topic="${k}" checked> ${esc(l)}</label>`).join("")}`, {
+        label: "Turn on alerts",
+        run: () => new Promise((resolve, reject) => OneSignalDeferred.push(async (OneSignal) => {
+          try {
+            const tags = {}; document.querySelectorAll("[data-topic]").forEach((c) => (tags[c.dataset.topic] = c.checked ? "1" : "0"));
+            await OneSignal.Notifications.requestPermission();
+            await OneSignal.User.addTags(tags);
+            resolve();
+          } catch (e) { reject(e); }
+        })),
+      });
     });
   }
 

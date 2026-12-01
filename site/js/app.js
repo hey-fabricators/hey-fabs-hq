@@ -180,6 +180,14 @@
     dlg.showModal();
   }
 
+  // Temporary: keep OneSignal's own log lines so a failed subscribe can show why.
+  const osLog = [];
+  ["log", "info", "warn", "error", "debug"].forEach((m) => {
+    const orig = console[m].bind(console);
+    console[m] = (...a) => { try { const t = a.map((x) => (x && x.message) || (typeof x === "object" ? JSON.stringify(x) : String(x))).join(" "); if (/onesignal|push|service ?worker|subscri/i.test(t)) { osLog.push(`${m}: ${t}`.slice(0, 170)); if (osLog.length > 60) osLog.shift(); } } catch (e) { /* ignore */ } orig(...a); };
+  });
+  window.addEventListener("unhandledrejection", (e) => osLog.push(`rejection: ${String((e.reason && e.reason.message) || e.reason)}`.slice(0, 170)));
+
   // Temporary diagnostic: ask the browser's push service directly and report exactly what happens.
   async function pushDiagnosis() {
     const lines = ["Permission granted, but OneSignal got no subscription."];
@@ -195,6 +203,7 @@
         } catch (e) { lines.push(`Browser push subscribe FAILED: ${e.name}: ${e.message}`); }
       } else lines.push("No pushManager on the registration.");
     } catch (e) { lines.push(`Diagnosis error: ${e.message}`); }
+    lines.push("OneSignal log (last lines):", ...osLog.slice(-9));
     lines.push("(Tap to dismiss. Screenshot this for Johnny.)");
     return lines.join("\n");
   }
@@ -235,6 +244,7 @@
     s.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js"; s.defer = true; document.head.append(s);
     window.OneSignalDeferred = window.OneSignalDeferred || [];
     OneSignalDeferred.push(async (OneSignal) => {
+      try { OneSignal.Debug.setLogLevel("trace"); } catch (e) { /* ignore */ }
       await OneSignal.init({ appId, serviceWorkerPath: "sw.js", serviceWorkerParam: { scope: "./" }, notifyButton: { enable: false } });
     });
     btn.addEventListener("click", () => {

@@ -265,11 +265,11 @@
               if (perm !== "granted") { toast(`Alerts are off: the browser permission is "${perm}". Allow notifications for this site in your browser settings, then try again.`); return resolve(); }
               step = "subscribing";
               await OneSignal.User.PushSubscription.optIn();
-              for (let i = 0; i < 20 && !OneSignal.User.PushSubscription.id; i++) await sleep(500);
-              const sub = OneSignal.User.PushSubscription;
-              if (!sub.id) { toast(await pushDiagnosis(), 120000); return resolve(); }
               step = "saving topics";
               await OneSignal.User.addTags(tags);
+              step = "confirming the subscription";
+              for (let i = 0; i < 60 && !OneSignal.User.PushSubscription.id; i++) await sleep(500);
+              if (!OneSignal.User.PushSubscription.id) { toast(await pushDiagnosis(), 120000); return resolve(); }
               toast("Alerts are on ✓ You'll hear about the topics you ticked."); resolve();
             } catch (e) {
               toast(`Alerts failed while ${step}: ${e && e.message ? e.message : e}`); resolve();

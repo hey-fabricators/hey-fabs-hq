@@ -2,7 +2,7 @@
 // Always load OneSignal's worker code: OneSignal re-registers this file under its own query string, so a URL flag can't be relied on.
 try { importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js"); } catch (e) { /* push disabled */ }
 
-const VERSION = "hq-v7";
+const VERSION = "hq-v8";
 const SHELL = ["./", "index.html", "css/style.css", "js/app.js", "manifest.webmanifest", "config.json"];
 
 self.addEventListener("install", (e) => {

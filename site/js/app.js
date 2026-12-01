@@ -237,6 +237,8 @@
   function setupNotify() {
     const appId = state.config.onesignalAppId;
     if (!appId) return;
+    // OneSignal wants paths from the site root, e.g. "/hey-fabs-hq/" on a project Pages site
+    const base = location.pathname.replace(/[^/]*$/, "");
     const btn = $("#btn-notify");
     btn.hidden = false;
     const topics = [["drops", "New Fabric drops and GA announcements"], ["videos", "New Hey Fabricators! videos"], ["repos", "New Hey Fabs repos"]];
@@ -245,7 +247,7 @@
     window.OneSignalDeferred = window.OneSignalDeferred || [];
     OneSignalDeferred.push(async (OneSignal) => {
       try { OneSignal.Debug.setLogLevel("trace"); } catch (e) { /* ignore */ }
-      await OneSignal.init({ appId, serviceWorkerPath: "sw.js", serviceWorkerParam: { scope: "./" }, notifyButton: { enable: false } });
+      await OneSignal.init({ appId, serviceWorkerPath: base.slice(1) + "sw.js", serviceWorkerParam: { scope: base }, notifyButton: { enable: false } });
     });
     btn.addEventListener("click", () => {
       if (isIOS && !standalone) return showDialog("Add to Home Screen first", `<p>iPhone and iPad only allow push alerts for installed apps. Tap <b>Share → Add to Home Screen</b>, open Hey Fabs HQ from your home screen, then come back here.</p>`);

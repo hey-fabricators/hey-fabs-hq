@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:47:41+00:00",
+  "generated_at": "2026-12-02T13:07:26+00:00",
   "channel_id": "UCjsYKYnqkgN-t0ThciAfzyw",
   "channel_url": "https://www.youtube.com/@Hey-Fabricators",
   "videos": [
@@ -40,7 +40,7 @@
       "url": "https://www.youtube.com/watch?v=gnfBK_R9vGY",
       "thumbnail": "https://i.ytimg.com/vi/gnfBK_R9vGY/hqdefault.jpg",
       "description": "Join Craig and Johnny for the Fab Five News Round-Up for June 2026. They'll be picking their top 5 items from the June Fabric release summary. #data #analytics #microsoftfabric #fabric #news #fabfive 0:00 Intro 1:07 GA all the things 2:57 Storage Tiers and lifecycle management 5:",
-      "views": 61,
+      "views": 62,
       "is_short": false
     },
     {
@@ -90,7 +90,7 @@
       "url": "https://www.youtube.com/watch?v=ULgch40JgbE",
       "thumbnail": "https://i.ytimg.com/vi/ULgch40JgbE/hqdefault.jpg",
       "description": "Join Craig and Johnny as they discuss workspace strategies for Microsoft Fabric. How many workspaces do you actually need? What considerations should you take into account when planning your workspaces? Craig and Johnny discuss their thoughts and share a couple of example strateg",
-      "views": 254,
+      "views": 255,
       "is_short": false
     },
     {

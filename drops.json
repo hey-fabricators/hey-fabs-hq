@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:55:44+00:00",
+  "generated_at": "2026-12-05T12:00:27+00:00",
   "source": "https://github.com/MicrosoftDocs/fabric-docs/blob/main/docs/fundamentals/whats-new.md",
   "learn_url": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
   "workloads": [
@@ -18,11 +18,11 @@
     "Platform"
   ],
   "counts": {
-    "total": 299,
-    "preview": 189,
+    "total": 298,
+    "preview": 188,
     "ga": 110,
     "went_ga": 0,
-    "undated": 121
+    "undated": 120
   },
   "items": [
     {
@@ -5397,31 +5397,6 @@
         {
           "label": "Enhancing Data Transformation Flexibility with Multiple-Schema Inferencing in Eventstream ",
           "url": "https://blog.fabric.microsoft.com/blog/enhancing-data-transformation-flexibility-with-multiple-schema-inferencing-in-eventstream-preview?ft=All"
-        }
-      ]
-    },
-    {
-      "id": "native-execution-engine-json-acceleration",
-      "title": "Native Execution Engine JSON acceleration",
-      "summary": "Native Execution Engine JSON acceleration (Preview) reads and parses JSON through the vectorized native path so supported Spark transformations can stay columnar without code changes. For more information, see Native execution engine for Fabric Data Engineering and Apache Spark runtime in Fabric.",
-      "status": "preview",
-      "workload": "Data Engineering",
-      "date": null,
-      "date_precision": null,
-      "date_basis": null,
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Native Execution Engine JSON acceleration (Preview)",
-          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Accelerate-JSON-workloads-with-the-Native-Execution-Engine-in/ba-p/5364366"
-        },
-        {
-          "label": "Native execution engine for Fabric Data Engineering",
-          "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/native-execution-engine-overview"
-        },
-        {
-          "label": "Apache Spark runtime in Fabric",
-          "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/runtime"
         }
       ]
     },

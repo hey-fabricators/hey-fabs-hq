@@ -61,3 +61,11 @@ Tests use saved samples: `python scripts/update_drops.py --source tests/fixtures
 ## Not affiliated with Microsoft
 
 Independent community project. Data is compiled from Microsoft's public documentation.
+
+## Roadmap page
+
+`scripts/update_roadmap.py` reads Microsoft's Fabric roadmap (`roadmap.fabric.microsoft.com/fabric-json/?productId=…`, one JSON file per product area; the product list is read from the site's front page). It writes `roadmap.json` to the `data` branch each run. If a product area fails to download, its previous items are kept. When a planned item's target date changes between runs, the card shows "moved from …".
+
+## Exact dates from announcement posts
+
+`scripts/post_dates.py` opens the Fabric blog/community posts linked from What's new and reads their publish date, so previews get a day instead of a month or nothing. Results are cached in `drops-state.json` (up to 120 page fetches per run, failed pages retried after 7 days). The Action log prints a `post_dates:` summary line, and for pages it can't parse it prints a few date-like snippets so the parser can be tuned.

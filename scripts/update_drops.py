@@ -11,6 +11,7 @@ So dates are built up like this, best evidence first:
   2. A month/year inside a linked blog URL (e.g. "Fabric-September-2026-Feature-Summary").
   3. The first time *this pipeline* saw the item (stored in drops-state.json).
   4. Optional --backfill N: replay the docs file's git history to find real first-seen dates.
+  5. The publish day of a linked Fabric blog/community post (scripts/post_dates.py), when readable.
 Items with none of these stay undated until the pipeline has seen them.
 
 Usage:
@@ -29,6 +30,7 @@ from datetime import date
 
 sys.path.insert(0, os.path.dirname(__file__))
 from common import DATA_DIR, http_get, now_iso, read_json, record_changes, slugify, today, write_json  # noqa: E402
+import post_dates  # noqa: E402
 
 REPO = "MicrosoftDocs/fabric-docs"
 DOC_PATH = "docs/fundamentals/whats-new.md"
@@ -193,8 +195,11 @@ def build(rows: list[dict], state: dict, first_seen_default: str | None) -> tupl
         ga_date = month_to_date(r["month_label"]) if status == "ga" else None
         if status == "ga":
             ga_seen = st.get("ga_seen")
+            post = st.get("post_date")
             if ga_seen and (not ga_date or ga_seen[:7] == ga_date[:7]):
                 date_val, precision, basis = ga_seen, "day", "added-to-docs"
+            elif post and ga_date and post[:7] == ga_date[:7]:  # only trust a post from the GA month itself
+                date_val, precision, basis = post, "day", "linked-post"
             elif ga_date:
                 date_val, precision, basis = ga_date, "month", "ga-month"
             else:
@@ -202,6 +207,8 @@ def build(rows: list[dict], state: dict, first_seen_default: str | None) -> tupl
         else:
             if st.get("first_seen") and st.get("first_seen_basis") == "history":
                 date_val, precision, basis = st["first_seen"], "day", "git-history"
+            elif st.get("post_date"):
+                date_val, precision, basis = st["post_date"], "day", "linked-post"
             elif link_date:
                 date_val, precision, basis = link_date, "month", "linked-post"
             elif st.get("first_seen") and st.get("first_seen_basis") == "run":
@@ -251,6 +258,8 @@ def run(markdown: str, backfill_markdowns: list[tuple[str, str]] | None = None) 
             # shipped today; only items first seen on later runs get a first-seen date.
             state[key] = {"first_seen": None if bootstrap else run_date,
                           "first_seen_basis": None if bootstrap else "run", "seen_as": [], "_new": not bootstrap}
+    post_stats = post_dates.enrich(rows, state, key_for)
+    print("post_dates:", json.dumps(post_stats))
     items, new_items = build(rows, state, None)
     for st in state.values():
         st.pop("_new", None)

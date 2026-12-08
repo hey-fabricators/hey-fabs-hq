@@ -3,7 +3,7 @@
   "use strict";
   const $ = (s, el = document) => el.querySelector(s);
   const main = $("#main");
-  const state = { drops: null, repos: null, videos: null, config: {}, filters: { q: "", workload: "", status: "all" }, shown: 60 };
+  const state = { drops: null, roadmap: null, repos: null, videos: null, config: {}, filters: { q: "", workload: "", status: "all" }, rm: { q: "", product: "", status: "planned", type: "all" }, shown: 60 };
 
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const safeUrl = (u) => (/^https?:\/\//i.test(u) ? esc(u) : "#");
@@ -24,7 +24,7 @@
   function dropCard(d) {
     const badge = d.went_ga ? `<span class="badge went">Now GA</span>` : `<span class="badge ${d.status}">${d.status === "ga" ? "GA" : "Preview"}</span>`;
     const when = d.date ? (d.date_precision === "month" ? fmtMonth(d.date) : fmtDay(d.date)) : "";
-    const whyDate = { "ga-month": "Microsoft only publishes the month for this one", "added-to-docs": "Day this was added to Microsoft's What's new page", "git-history": "Day this was first listed on Microsoft's What's new page", "first-seen": "Day Hey Fabs HQ first spotted it", "linked-post": "Month of the linked announcement post" }[d.date_basis] || "";
+    const whyDate = { "ga-month": "Microsoft only publishes the month for this one", "added-to-docs": "Day this was added to Microsoft's What's new page", "git-history": "Day this was first listed on Microsoft's What's new page", "first-seen": "Day Hey Fabs HQ first spotted it", "linked-post": d.date_precision === "day" ? "Day the linked announcement post was published" : "Month of the linked announcement post" }[d.date_basis] || "";
     const links = (d.links || []).slice(0, 2).map((l, i) => `<a href="${safeUrl(l.url)}" rel="noopener" target="_blank">${i ? esc(l.label || "More") : "Read more"} ↗</a>`).join("");
     return `<article class="card">
       <div class="meta">${badge}<span class="tag">${esc(d.workload)}</span>${when ? `<span title="${esc(whyDate)}">${esc(when)}</span>` : ""}</div>
@@ -128,19 +128,93 @@
     $("#more")?.addEventListener("click", () => { state.shown += 60; renderResults(); });
   }
 
+
+  /* ---------- roadmap ---------- */
+  function roadmapCard(r) {
+    const type = r.type === "ga" ? `<span class="badge ga">GA</span>` : r.type === "preview" ? `<span class="badge preview">Preview</span>` : "";
+    const stat = r.status === "shipped" ? `<span class="badge shipped">Shipped</span>` : r.status === "planned" ? `<span class="badge planned">Planned</span>` : `<span class="badge">${esc(r.status)}</span>`;
+    const moved = r.moved_from && r.status === "planned" ? `<span class="moved" title="The date changed since we last looked">moved from ${esc(r.moved_from)}</span>` : "";
+    return `<article class="card ${esc(r.status)}">
+      <div class="meta">${stat}${type}<span class="tag">${esc(r.product)}</span><span>${esc(r.when)}</span>${moved}</div>
+      <h3>${esc(r.title)}</h3>
+      ${r.description ? `<p class="clamp">${esc(r.description)}</p>` : ""}
+      <div class="links"><a href="${safeUrl(r.url)}" rel="noopener" target="_blank">On the Fabric roadmap ↗</a></div>
+    </article>`;
+  }
+
+  function filterRoadmap() {
+    const { q, product, status, type } = state.rm, needle = q.trim().toLowerCase();
+    return (state.roadmap?.items || []).filter((i) => {
+      if (product && i.product !== product) return false;
+      if (status !== "all" && i.status !== status) return false;
+      if (type !== "all" && i.type !== type) return false;
+      if (needle && !(`${i.title} ${i.description} ${i.product}`.toLowerCase().includes(needle))) return false;
+      return true;
+    });
+  }
+
+  function roadmapView() {
+    if (!state.roadmap) return `<h1>Fabric <em>roadmap</em></h1><div class="empty">The roadmap isn't loaded yet. It appears after the next scheduled update. Meanwhile it's on <a href="https://roadmap.fabric.microsoft.com" target="_blank" rel="noopener">Microsoft's roadmap site</a>.</div>`;
+    const f = state.rm, products = [...new Set(state.roadmap.items.map((i) => i.product))].sort();
+    const pill = (group, id, label) => `<button class="pill" data-rm="${group}" data-val="${id}" aria-pressed="${f[group] === id}">${label}</button>`;
+    return `
+    <h1>Fabric <em>roadmap</em></h1>
+    <p class="lead">What Microsoft says is coming next, from the official Fabric roadmap. Dates are targets, not promises, and they do move.</p>
+    <div class="toolbar">
+      <input type="search" id="rq" placeholder="Search the roadmap…" aria-label="Search the roadmap" value="${esc(f.q)}">
+      <select id="rproduct" aria-label="Filter by product area"><option value="">All product areas</option>${products.map((w) => `<option${w === f.product ? " selected" : ""}>${esc(w)}</option>`).join("")}</select>
+      <div class="pills" role="group" aria-label="Filter by status">${pill("status", "planned", "Planned")}${pill("status", "shipped", "Shipped")}${pill("status", "all", "All")}</div>
+      <div class="pills" role="group" aria-label="Filter by release type">${pill("type", "all", "Any")}${pill("type", "preview", "Preview")}${pill("type", "ga", "GA")}</div>
+    </div>
+    <div id="rresults"></div>`;
+  }
+
+  function renderRoadmap() {
+    const box = $("#rresults");
+    if (!box) return;
+    const list = filterRoadmap(), slice = list.slice(0, state.shown);
+    let html = `<div class="count">${list.length} item${list.length === 1 ? "" : "s"}</div>`;
+    if (!list.length) html += `<div class="empty">Nothing matches those filters.</div>`;
+    let current = null;
+    for (const r of slice) {
+      if (r.when !== current) {
+        if (current !== null) html += `</div>`;
+        current = r.when;
+        html += `<h2 class="month">${esc(r.when)}</h2><div class="tl grid">`;
+      }
+      html += roadmapCard(r);
+    }
+    if (current !== null) html += `</div>`;
+    if (list.length > slice.length) html += `<button class="btn ghost more" id="rmore">Show ${Math.min(60, list.length - slice.length)} more</button>`;
+    box.innerHTML = html;
+    $("#rmore")?.addEventListener("click", () => { state.shown += 60; renderRoadmap(); });
+  }
+
+  function bindRoadmap() {
+    let t;
+    $("#rq").addEventListener("input", (e) => { clearTimeout(t); t = setTimeout(() => { state.rm.q = e.target.value; state.shown = 60; renderRoadmap(); }, 120); });
+    $("#rproduct").addEventListener("change", (e) => { state.rm.product = e.target.value; state.shown = 60; renderRoadmap(); });
+    document.querySelectorAll("[data-rm]").forEach((p) => p.addEventListener("click", () => {
+      state.rm[p.dataset.rm] = p.dataset.val; state.shown = 60;
+      document.querySelectorAll(`[data-rm="${p.dataset.rm}"]`).forEach((x) => x.setAttribute("aria-pressed", String(x === p)));
+      renderRoadmap();
+    }));
+  }
+
   const videosView = () => `<h1>Latest <em>videos</em></h1><p class="lead">Straight from the Hey Fabricators! channel.</p>
     ${state.videos?.videos?.length ? `<div class="grid">${state.videos.videos.map(videoCard).join("")}</div>` : emptyVideos()}`;
   const reposView = () => `<h1>Hey Fabs <em>repos</em></h1><p class="lead">Open-source Fabric goodies from the <a href="${safeUrl(state.repos?.org_url || "https://github.com/hey-fabricators")}" target="_blank" rel="noopener">hey-fabricators</a> org.</p>
     ${state.repos?.repos?.length ? `<div class="grid">${state.repos.repos.map(repoCard).join("")}</div>` : emptyRepos()}`;
 
   /* ---------- router ---------- */
-  const routes = { home, drops: dropsView, repos: reposView, videos: videosView };
+  const routes = { home, drops: dropsView, roadmap: roadmapView, repos: reposView, videos: videosView };
   function render() {
     const route = (location.hash.slice(1) || "home").split("?")[0];
     const name = routes[route] ? route : "home";
     main.innerHTML = routes[name]();
     document.querySelectorAll(".nav a").forEach((a) => (a.dataset.route === name ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
     if (name === "drops") { bindDrops(); renderResults(); }
+    if (name === "roadmap" && state.roadmap) { bindRoadmap(); renderRoadmap(); }
     window.scrollTo({ top: 0 });
   }
   function bindDrops() {
@@ -305,8 +379,8 @@
   window.addEventListener("unhandledrejection", (ev) => showError(ev.reason));
 
   async function boot() {
-    [state.drops, state.repos, state.videos, state.config] = await Promise.all([load("drops"), load("repos"), load("videos"), fetch("config.json").then((r) => r.json()).catch(() => ({}))]);
-    const stamp = [state.drops, state.repos, state.videos].map((d) => d?.generated_at).filter(Boolean).sort().pop();
+    [state.drops, state.roadmap, state.repos, state.videos, state.config] = await Promise.all([load("drops"), load("roadmap"), load("repos"), load("videos"), fetch("config.json").then((r) => r.json()).catch(() => ({}))]);
+    const stamp = [state.drops, state.roadmap, state.repos, state.videos].map((d) => d?.generated_at).filter(Boolean).sort().pop();
     if (stamp) $("#updated").textContent = `Updated ${new Date(stamp).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })}`;
     window.addEventListener("hashchange", render);
     render(); setupTheme(); setupInstall(); setupNotify();

@@ -66,6 +66,12 @@ jobs:
           HQ_DATA_DIR: ${{ github.workspace }}/data-branch
         run: python scripts/update_videos.py
 
+      - name: Update Roadmap (Fabric roadmap site)
+        continue-on-error: true
+        env:
+          HQ_DATA_DIR: ${{ github.workspace }}/data-branch
+        run: python scripts/update_roadmap.py
+
       - name: Save data branch
         run: |
           cd data-branch
@@ -90,7 +96,7 @@ jobs:
         run: |
           mkdir -p _site/data
           cp -r site/. _site/
-          cp data-branch/drops.json data-branch/repos.json data-branch/videos.json _site/data/ 2>/dev/null || true
+          cp data-branch/drops.json data-branch/roadmap.json data-branch/repos.json data-branch/videos.json _site/data/ 2>/dev/null || true
           touch _site/.nojekyll
 
       - uses: actions/configure-pages@v5

@@ -84,7 +84,7 @@ h1 em, h2 em { font-style: normal; color: var(--orange-t); }
 .card a.title { color: var(--text); text-decoration: none; } .card a.title:hover { color: var(--orange-t); }
 .meta { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; font-size: .8rem; color: var(--muted); }
 .badge { font: 700 .72rem var(--body); letter-spacing: .06em; text-transform: uppercase; padding: .15rem .55rem; border-radius: 999px; border: 1px solid currentColor; }
-.badge.preview { color: var(--purple-t); } .badge.ga { color: var(--teal-t); } .badge.went { background: var(--teal); color: #06222a; border-color: var(--teal); }
+.badge.preview { color: var(--purple-t); } .badge.ga { color: var(--teal-t); } .badge.planned { color: var(--orange-t, var(--orange)); } .badge.shipped { color: var(--teal-t); } .badge.went { background: var(--teal); color: #06222a; border-color: var(--teal); }
 .tag { background: var(--surface-2); padding: .15rem .55rem; border-radius: 999px; }
 .links { display: flex; flex-wrap: wrap; gap: .3rem .9rem; font-size: .85rem; margin-top: auto; }
 .clamp { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
@@ -124,3 +124,6 @@ dialog::backdrop { background: rgba(0,0,0,.6); }
 
 #toast { position: fixed; left: 50%; bottom: 1.2rem; transform: translateX(-50%); width: min(92vw, 460px); background: var(--surface); color: var(--text); border: 1px solid var(--teal); border-radius: var(--radius); padding: .8rem 1rem; box-shadow: 0 8px 30px rgba(0,0,0,.45); z-index: 50; font-size: .78rem; cursor: pointer; white-space: pre-line; max-height: 70vh; overflow: auto; overflow-wrap: anywhere; }
 #toast[hidden] { display: none; }
+
+.moved { font-size: .78rem; color: var(--orange-t, var(--orange)); }
+.card.shipped { opacity: .82; }

@@ -1796,7 +1796,13 @@
     "seen_as": [
       "preview"
     ],
-    "posts": {}
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Get-ready-for-table-discovery-in-OneLake-Catalog-search-Preview/ba-p/5365764": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "onelake-table-read-api": {
     "first_seen": null,
@@ -1900,7 +1906,13 @@
     "seen_as": [
       "preview"
     ],
-    "posts": {}
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/fabric-july-2025-feature-summary/#post-25898-_Toc204701244": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "pipeline-level-dependencies": {
     "first_seen": null,

@@ -163,3 +163,9 @@ dialog::backdrop { background: rgba(0,0,0,.6); }
 .subform { display: flex; gap: .5rem; flex-wrap: wrap; justify-content: center; margin-bottom: .4rem; }
 .subform input { flex: 1 1 14rem; min-width: 0; padding: .55rem .8rem; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); color: var(--text); font: inherit; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* "Fabricators!" picks out the logo's coloured letters */
+.hero h1 span i { font-style: normal; }
+.hero h1 .l-i { color: var(--orange-t); }
+.hero h1 .l-o { color: var(--purple-t); }
+.hero h1 .l-x { color: var(--text); } /* white on dark; navy on light, like the logo's light-mode lettering */

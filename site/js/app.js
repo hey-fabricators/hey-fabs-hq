@@ -61,7 +61,7 @@
     const repos = (state.repos?.repos || []).slice(0, 3);
     return `
     <section class="hero">
-      <h1>Hey <span>Fabricators!</span><br>What's <em>new</em> in Fabric?</h1>
+      <h1>Hey <span aria-label="Fabricators!">Fabr<i class="l-i">i</i>cat<i class="l-o">o</i>rs<i class="l-x">!</i></span><br>What's <em>new</em> in Fabric?</h1>
       <p class="lead">Every Fabric feature drop, the Hey Fabs repos and the latest videos, kept up to date automatically.</p>
       ${d ? `<div class="stats">
         <div class="stat"><b>${esc(c.preview)}</b><span>features in preview</span></div>

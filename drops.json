@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:13:09+00:00",
+  "generated_at": "2026-12-08T23:16:40+00:00",
   "source": "https://github.com/MicrosoftDocs/fabric-docs/blob/main/docs/fundamentals/whats-new.md",
   "learn_url": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
   "workloads": [
@@ -18,8 +18,8 @@
     "Platform"
   ],
   "counts": {
-    "total": 298,
-    "preview": 188,
+    "total": 294,
+    "preview": 184,
     "ga": 110,
     "went_ga": 0,
     "undated": 0
@@ -3248,27 +3248,6 @@
       ]
     },
     {
-      "id": "google-lakehouse-runtime-catalog-mirroring",
-      "title": "Google Lakehouse Runtime Catalog mirroring",
-      "summary": "Google Lakehouse Runtime Catalog mirroring (Preview) brings Google-managed Iceberg catalog metadata into OneLake without copying data, so you can use the tables across Fabric workloads. For more information, see Google Lakehouse Runtime Catalog mirroring.",
-      "status": "preview",
-      "workload": "OneLake",
-      "date": "2026-08-25",
-      "date_precision": "day",
-      "date_basis": "git-history",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Google Lakehouse Runtime Catalog mirroring (Preview)",
-          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-your-Google-Lakehouse-Runtime-Catalog-data-to-OneLake/ba-p/5360492"
-        },
-        {
-          "label": "Google Lakehouse Runtime Catalog mirroring",
-          "url": "https://learn.microsoft.com/en-us/fabric/mirroring/catalog-mirroring/google-lakehouse-runtime"
-        }
-      ]
-    },
-    {
       "id": "powertable-billing-personas",
       "title": "PowerTable billing personas",
       "summary": "Billing personas for PowerTable in Fabric Planning are generally available, with role-based billing for Planners, Stakeholders, and Viewers. For more information, see Billing and usage for planning in Fabric.",
@@ -3520,27 +3499,6 @@
       ]
     },
     {
-      "id": "aws-glue-mirroring",
-      "title": "AWS Glue mirroring",
-      "summary": "A mirrored AWS Glue catalog brings AWS Glue Iceberg tables into OneLake for Fabric analysis without duplicating data. For more information, see Mirrored AWS Glue catalog.",
-      "status": "preview",
-      "workload": "OneLake",
-      "date": "2026-08-04",
-      "date_precision": "day",
-      "date_basis": "git-history",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "mirrored AWS Glue catalog",
-          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-Azure-Monitor-and-AWS-Glue-data-to-OneLake-Preview/ba-p/5326474"
-        },
-        {
-          "label": "Mirrored AWS Glue catalog",
-          "url": "https://aka.ms/OneLakeMirroredCatalogDocs/AWSGlue"
-        }
-      ]
-    },
-    {
       "id": "azure-event-hubs-source-workspace-identity-authentication",
       "title": "Azure Event Hubs source workspace identity authentication",
       "summary": "Azure Event Hubs source workspace identity authentication lets an Eventstream Azure Event Hubs source use workspace identity instead of shared access keys for Microsoft Entra ID-based access. For more information, see Add an Azure Event Hubs source to an eventstream.",
@@ -3558,27 +3516,6 @@
         {
           "label": "Add an Azure Event Hubs source to an eventstream",
           "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/event-streams/add-source-azure-event-hubs.md?pivots=extended-features"
-        }
-      ]
-    },
-    {
-      "id": "azure-monitor-mirroring",
-      "title": "Azure Monitor mirroring",
-      "summary": "Azure Monitor Logs mirroring (Preview) brings Log Analytics workspace tables into OneLake for Fabric analysis without duplicating data. For more information, see Mirror Azure Monitor in Microsoft Fabric.",
-      "status": "preview",
-      "workload": "OneLake",
-      "date": "2026-08-04",
-      "date_precision": "day",
-      "date_basis": "git-history",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Azure Monitor Logs mirroring (Preview)",
-          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Cross-domain-intelligence-with-Azure-Monitor-data-in-Microsoft/ba-p/5279352"
-        },
-        {
-          "label": "Mirror Azure Monitor in Microsoft Fabric",
-          "url": "https://aka.ms/OneLakeMirroredCatalogDocs/AzMon"
         }
       ]
     },
@@ -4961,27 +4898,6 @@
         {
           "label": "Extended capabilities in mirroring for Fabric",
           "url": "https://learn.microsoft.com/en-us/fabric/mirroring/extended-capabilities"
-        }
-      ]
-    },
-    {
-      "id": "mirrored-dremio-catalog-in-onelake",
-      "title": "Mirrored Dremio catalog in OneLake",
-      "summary": "Fabric can mirror Dremio Iceberg REST Catalog metadata to enable zero-copy access to Dremio-managed Iceberg tables in OneLake via shortcuts. Tables appear in OneLake within seconds after selection, with optional auto-include of newly added tables and SQL analytics endpoint querying across Fabric workloads. For more information, see Bring your Dremio data into OneLake (Preview) and Mirrored Dremio catalog.",
-      "status": "preview",
-      "workload": "OneLake",
-      "date": "2026-04-28",
-      "date_precision": "day",
-      "date_basis": "git-history",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Bring your Dremio data into OneLake (Preview)",
-          "url": "https://blog.fabric.microsoft.com/blog/bring-your-dremio-data-into-onelake-preview/"
-        },
-        {
-          "label": "Mirrored Dremio catalog",
-          "url": "https://learn.microsoft.com/en-us/fabric/mirroring/catalog-mirroring/dremio"
         }
       ]
     },

@@ -1887,7 +1887,13 @@
     "seen_as": [
       "preview"
     ],
-    "posts": {}
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Trusted-AI-starts-with-Microsoft-Fabric-Real-Time-Intelligence/ba-p/5369528": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "optimal-refresh-for-materialized-lake-view-updates-and-deletes": {
     "first_seen": "2026-09-29",
@@ -2043,7 +2049,13 @@
     "seen_as": [
       "preview"
     ],
-    "posts": {}
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/announcing-the-availability-of-rest-apis-for-connections-and-gateways-in-microsoft-fabric?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "scalar-user-defined-functions-udfs": {
     "first_seen": "2025-05-28",

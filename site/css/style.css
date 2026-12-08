@@ -154,3 +154,12 @@ dialog::backdrop { background: rgba(0,0,0,.6); }
 .note { font-size: .85rem; opacity: .8; max-width: 62ch; margin-top: 1.5rem; }
 #charttip { position: absolute; z-index: 60; max-width: 260px; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: .45rem .65rem; font-size: .82rem; box-shadow: 0 6px 20px rgba(0,0,0,.35); pointer-events: none; }
 #charttip[hidden] { display: none; }
+
+/* weekly email signup (hidden until configured) */
+.subscribe { max-width: 34rem; margin: 0 auto 1.8rem; padding: 1rem 1.2rem; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); text-align: center; }
+.subscribe[hidden] { display: none; }
+.subscribe h2 { font-size: 1.15rem; margin: 0 0 .3rem; }
+.subscribe p { margin: 0 0 .7rem; }
+.subform { display: flex; gap: .5rem; flex-wrap: wrap; justify-content: center; margin-bottom: .4rem; }
+.subform input { flex: 1 1 14rem; min-width: 0; padding: .55rem .8rem; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); color: var(--text); font: inherit; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

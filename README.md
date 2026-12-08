@@ -69,3 +69,21 @@ Independent community project. Data is compiled from Microsoft's public document
 ## Exact dates from announcement posts
 
 `scripts/post_dates.py` opens the Fabric blog/community posts linked from What's new and reads their publish date, so previews get a day instead of a month or nothing. Results are cached in `drops-state.json` (up to 120 page fetches per run, failed pages retried after 7 days). The Action log prints a `post_dates:` summary line, and for pages it can't parse it prints a few date-like snippets so the parser can be tuned.
+
+## Weekly email digest (Buttondown) - built, switched off
+
+A weekly "what's new in Fabric" email, sent through [Buttondown](https://buttondown.com). Nothing happens, and the
+site shows no signup form, until you do the three steps below.
+
+1. Create a Buttondown account (free for up to 100 subscribers). Note your username.
+2. In Buttondown go to Settings > API, create a key, and add it as the repo secret `BUTTONDOWN_API_KEY`.
+3. Switch it on:
+   - add `"buttondownUsername": "<your-username>"` to `site/config.json` (this reveals the signup form in the footer), and
+   - add the repo variable `DIGEST_ENABLED` = `true` (Settings > Secrets and variables > Actions > Variables).
+
+By default it creates a **draft** in Buttondown each Monday for you to review and send. When you trust it, add the
+variable `DIGEST_MODE` = `send` to send automatically (Buttondown asks for a one-time live-send confirmation on the key).
+
+It skips any week where nothing changed. The first run only records a baseline (no email). To see what it would send
+without sending: run the workflow with `digest` = `preview`, or locally `python scripts/digest.py --dry-run`.
+Subscribers, unsubscribe and consent are handled by Buttondown.

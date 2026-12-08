@@ -10,6 +10,9 @@ on:
       backfill:
         description: "One-off: replay this many commits of Microsoft's docs history to date old preview features (0 = off)"
         default: "0"
+      digest:
+        description: "Weekly email digest: 'off' (normal), 'preview' (print the email in the log, send nothing), 'now' (build it now regardless of weekday; needs it enabled)"
+        default: "off"
   push:
     branches: [main]
     paths: ["site/**", "scripts/**", "config/**", ".github/workflows/**"]
@@ -71,6 +74,23 @@ jobs:
         env:
           HQ_DATA_DIR: ${{ github.workspace }}/data-branch
         run: python scripts/update_roadmap.py
+
+      # Weekly email digest via Buttondown. Does nothing until the BUTTONDOWN_API_KEY secret is set AND the
+      # repo variable DIGEST_ENABLED is "true". DIGEST_MODE = "draft" (default, you review it) or "send".
+      - name: Weekly email digest (Buttondown)
+        continue-on-error: true
+        env:
+          HQ_DATA_DIR: ${{ github.workspace }}/data-branch
+          HQ_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          DIGEST_ENABLED: ${{ vars.DIGEST_ENABLED }}
+          DIGEST_MODE: ${{ vars.DIGEST_MODE }}
+        run: |
+          case "${{ github.event.inputs.digest || 'off' }}" in
+            preview) python scripts/digest.py --dry-run ;;
+            now) python scripts/digest.py --force ;;
+            *) python scripts/digest.py ;;
+          esac
 
       - name: Save data branch
         run: |

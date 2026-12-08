@@ -129,6 +129,23 @@
   }
 
 
+  /* ---------- weekly email signup (Buttondown). Stays hidden until config.json has "buttondownUsername" ---------- */
+  function setupSubscribe() {
+    const user = String(state.config?.buttondownUsername || "").trim();
+    const box = $("#subscribe");
+    if (!box || !/^[A-Za-z0-9_-]+$/.test(user)) return;
+    box.innerHTML = `<h2 id="sub-title">Get the weekly Fabric roundup</h2>
+      <p>One email a week with what's new and what moved on the roadmap. Nothing changed? Nothing sent.</p>
+      <form action="https://buttondown.com/api/emails/embed-subscribe/${user}" method="post" target="popupwindow" class="subform">
+        <label class="sr" for="sub-email">Email address</label>
+        <input type="email" name="email" id="sub-email" placeholder="you@example.com" required autocomplete="email">
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+      <small>Powered by <a href="https://buttondown.com" rel="noopener">Buttondown</a>. Unsubscribe any time.</small>`;
+    box.querySelector("form").addEventListener("submit", () => window.open(`https://buttondown.com/${user}`, "popupwindow"));
+    box.hidden = false;
+  }
+
   /* ---------- roadmap ---------- */
   const nowYM = () => new Date().getFullYear() * 100 + new Date().getMonth() + 1;
   // A planned item is "overdue" once the period it was targeted for has ended and Microsoft still lists it as planned.
@@ -465,6 +482,7 @@
 
   async function boot() {
     [state.drops, state.roadmap, state.repos, state.videos, state.config] = await Promise.all([load("drops"), load("roadmap"), load("repos"), load("videos"), fetch("config.json").then((r) => r.json()).catch(() => ({}))]);
+    setupSubscribe();
     const stamp = [state.drops, state.roadmap, state.repos, state.videos].map((d) => d?.generated_at).filter(Boolean).sort().pop();
     if (stamp) $("#updated").textContent = `Updated ${new Date(stamp).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })}`;
     window.addEventListener("hashchange", render);

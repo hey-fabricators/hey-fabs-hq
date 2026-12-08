@@ -247,6 +247,10 @@ def run(markdown: str, backfill_markdowns: list[tuple[str, str]] | None = None) 
                 s = "preview" if r["section"] == "preview" else "ga"
                 if s not in state[key]["seen_as"]:
                     state[key]["seen_as"].append(s)
+                # Items already known from an earlier run (cold start, or first seen live) get their real
+                # first-listed date from history. Oldest commit comes first, so the first write wins.
+                if state[key].get("first_seen_basis") != "history":
+                    state[key]["first_seen"], state[key]["first_seen_basis"] = commit_date, "history"
             if r["section"] == "ga" and not state[key].get("ga_seen"):
                 state[key]["ga_seen"] = commit_date  # first day the GA row existed on Microsoft's page
         bootstrap = False

@@ -3,7 +3,7 @@
   "use strict";
   const $ = (s, el = document) => el.querySelector(s);
   const main = $("#main");
-  const state = { drops: null, roadmap: null, repos: null, videos: null, config: {}, filters: { q: "", workload: "", status: "all" }, rm: { q: "", product: "", status: "planned", type: "all" }, shown: 60 };
+  const state = { drops: null, roadmap: null, repos: null, videos: null, config: {}, filters: { q: "", workload: "", status: "all" }, rm: { q: "", product: "", status: "upcoming", type: "all", view: "list" }, shown: 60 };
 
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const safeUrl = (u) => (/^https?:\/\//i.test(u) ? esc(u) : "#");
@@ -130,13 +130,17 @@
 
 
   /* ---------- roadmap ---------- */
+  const nowYM = () => new Date().getFullYear() * 100 + new Date().getMonth() + 1;
+  // A planned item is "overdue" once the period it was targeted for has ended and Microsoft still lists it as planned.
+  const phase = (r) => (r.status === "shipped" ? "shipped" : r.status === "planned" ? (r.sort < nowYM() ? "overdue" : "upcoming") : "other");
+
   function roadmapCard(r) {
-    const type = r.type === "ga" ? `<span class="badge ga">GA</span>` : r.type === "preview" ? `<span class="badge preview">Preview</span>` : "";
-    const stat = r.status === "shipped" ? `<span class="badge shipped">Shipped</span>` : r.status === "planned" ? `<span class="badge planned">Planned</span>` : `<span class="badge">${esc(r.status)}</span>`;
-    const nowYM = new Date().getFullYear() * 100 + new Date().getMonth() + 1;
-    const late = r.status === "planned" && r.sort < nowYM ? `<span class="moved" title="This was planned for an earlier period and Microsoft still lists it as planned">target passed</span>` : "";
-    const moved = r.moved_from && r.status === "planned" ? `<span class="moved" title="The date changed since we last looked">moved from ${esc(r.moved_from)}</span>` : "";
-    return `<article class="card ${esc(r.status)}">
+    const ph = phase(r), planned = r.status === "planned";
+    const type = r.type === "ga" ? `<span class="badge ga">${planned ? "Going GA" : "GA"}</span>` : r.type === "preview" ? `<span class="badge preview">${planned ? "Going to preview" : "Preview"}</span>` : "";
+    const stat = ph === "shipped" ? `<span class="badge shipped">Shipped</span>` : ph === "overdue" ? `<span class="badge planned">Overdue</span>` : ph === "upcoming" ? `<span class="badge planned">Planned</span>` : `<span class="badge">${esc(r.status)}</span>`;
+    const moved = r.moved_from && planned ? `<span class="moved" title="The target changed since we started watching">moved from ${esc(r.moved_from)}</span>` : "";
+    const late = ph === "overdue" ? `<span class="moved" title="Planned for a period that has ended, and Microsoft still lists it as planned">target passed</span>` : "";
+    return `<article class="card ${esc(ph)}">
       <div class="meta">${stat}${type}<span class="tag">${esc(r.product)}</span><span>${esc(r.when)}</span>${moved}${late}</div>
       <h3>${esc(r.title)}</h3>
       ${r.description ? `<p class="clamp">${esc(r.description)}</p>` : ""}
@@ -147,25 +151,89 @@
   function filterRoadmap() {
     const { q, product, status, type } = state.rm, needle = q.trim().toLowerCase();
     return (state.roadmap?.items || []).filter((i) => {
+      const ph = phase(i);
       if (product && i.product !== product) return false;
-      if (status !== "all" && i.status !== status) return false;
+      if (status !== "all" && ph !== status) return false;
       if (type !== "all" && i.type !== type) return false;
       if (needle && !(`${i.title} ${i.description} ${i.product}`.toLowerCase().includes(needle))) return false;
       return true;
     });
   }
 
+  /* delivery record: how much of what was promised has shipped? */
+  const qLabel = (sort) => `Q${(sort % 100) / 3} ${String(Math.floor(sort / 100)).slice(2)}`;
+  function deliveryStats() {
+    const items = state.roadmap.items, now = nowYM(), byQ = new Map(), byP = new Map();
+    for (const r of items) {
+      const ph = phase(r);
+      if (ph === "other" || r.sort === 999999 || (r.sort % 100) % 3 !== 0) continue;
+      const q = byQ.get(r.sort) || { sort: r.sort, shipped: 0, overdue: 0, upcoming: 0 };
+      q[ph]++; byQ.set(r.sort, q);
+      if (ph !== "upcoming") { const p = byP.get(r.product) || { product: r.product, shipped: 0, overdue: 0 }; p[ph]++; byP.set(r.product, p); }
+    }
+    const quarters = [...byQ.values()].filter((q) => q.sort >= 202403).sort((a, b) => a.sort - b.sort);
+    const due = items.filter((r) => r.sort < now && (r.status === "shipped" || r.status === "planned"));
+    const shipped = due.filter((r) => r.status === "shipped").length;
+    const products = [...byP.values()].map((p) => ({ ...p, n: p.shipped + p.overdue, rate: p.shipped / (p.shipped + p.overdue) })).filter((p) => p.n >= 8).sort((a, b) => b.rate - a.rate);
+    return { quarters, products, due: due.length, shipped, overdue: due.length - shipped, moved: items.filter((r) => r.moved_from && r.status === "planned").length };
+  }
+
+  function quarterChart(quarters) {
+    const W = 720, H = 270, L = 38, B = 28, T = 14, R = 8, bw = Math.min(34, (W - L - R) / quarters.length - 8);
+    const max = Math.max(...quarters.map((q) => q.shipped + q.overdue + q.upcoming)), nice = Math.ceil(max / 50) * 50;
+    const y = (v) => T + (H - T - B) * (1 - v / nice), step = (W - L - R) / quarters.length;
+    const grid = [0, 0.25, 0.5, 0.75, 1].map((f) => { const v = Math.round(nice * f); return `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" class="grid"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end" class="axis">${v}</text>`; }).join("");
+    const bars = quarters.map((q, i) => {
+      const x = L + i * step + (step - bw) / 2; let top = H - B;
+      const seg = ["shipped", "overdue", "upcoming"].map((k) => {
+        if (!q[k]) return "";
+        const h = (H - T - B) * (q[k] / nice), yy = top - h; top = yy - 2; // 2px gap between segments
+        return `<rect x="${x}" y="${yy}" width="${bw}" height="${Math.max(h, 1)}" rx="3" class="seg ${k}"/>`;
+      }).join("");
+      const tip = `${qLabel(q.sort)} target: ${q.shipped} shipped, ${q.overdue} still planned (overdue), ${q.upcoming} upcoming`;
+      return `<g data-tip="${esc(tip)}" tabindex="0" aria-label="${esc(tip)}">${seg}<rect x="${L + i * step}" y="${T}" width="${step}" height="${H - T - B}" fill="transparent"/><text x="${x + bw / 2}" y="${H - 8}" text-anchor="middle" class="axis">${qLabel(q.sort)}</text></g>`;
+    }).join("");
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Roadmap items by target quarter: shipped, overdue and upcoming" class="chart">${grid}${bars}</svg>`;
+  }
+
+  function productBars(products) {
+    return `<div class="hbars">${products.map((p) => {
+      const pct = Math.round(p.rate * 100), tip = `${p.product}: ${p.shipped} of ${p.n} due items shipped (${pct}%)`;
+      return `<div class="hrow" data-tip="${esc(tip)}" tabindex="0" aria-label="${esc(tip)}"><span class="hname">${esc(p.product)}</span>
+        <span class="htrack"><span class="hfill" style="width:${Math.max(pct, 1)}%"></span></span><span class="hval">${pct}% <small>${p.shipped}/${p.n}</small></span></div>`;
+    }).join("")}</div>`;
+  }
+
+  function deliveryView() {
+    const d = deliveryStats(), pct = d.due ? Math.round((d.shipped / d.due) * 100) : 0;
+    const legend = `<div class="legend"><span><i class="sw shipped"></i>Shipped</span><span><i class="sw overdue"></i>Target passed, still planned</span><span><i class="sw upcoming"></i>Upcoming</span></div>`;
+    const table = `<details class="tableview"><summary>Show as a table</summary><table><thead><tr><th>Target</th><th>Shipped</th><th>Overdue</th><th>Upcoming</th></tr></thead><tbody>${d.quarters.map((q) => `<tr><td>${qLabel(q.sort)}</td><td>${q.shipped}</td><td>${q.overdue}</td><td>${q.upcoming}</td></tr>`).join("")}</tbody></table></details>`;
+    return `
+    <div class="stats">
+      <div class="stat"><b>${pct}%</b><span>of items whose target date has passed are shipped (${d.shipped} of ${d.due})</span></div>
+      <div class="stat"><b>${d.overdue}</b><span>items past their target and still listed as planned</span></div>
+      ${d.moved ? `<div class="stat"><b>${d.moved}</b><span>planned items whose target has moved since we started watching</span></div>` : ""}
+    </div>
+    <h2 class="month">Items by target quarter</h2>
+    ${legend}<div class="chartbox">${quarterChart(d.quarters)}</div>${table}
+    <h2 class="month">Delivery by product area<small>Share of due items that have shipped. Areas with fewer than 8 due items are left out.</small></h2>
+    ${productBars(d.products)}
+    <p class="note">How to read this: Microsoft's roadmap lists a target quarter for each item. "Shipped" and "planned" are Microsoft's own status labels. Items Microsoft quietly removes or re-dates disappear from the feed, so these numbers are probably kinder than the full story. From now on Hey Fabs HQ records when a planned item's target moves, and those moves appear here. The roadmap doesn't say <em>when</em> something shipped, only whether it did.</p>`;
+  }
+
   function roadmapView() {
     if (!state.roadmap) return `<h1>Fabric <em>roadmap</em></h1><div class="empty">The roadmap isn't loaded yet. It appears after the next scheduled update. Meanwhile it's on <a href="https://roadmap.fabric.microsoft.com" target="_blank" rel="noopener">Microsoft's roadmap site</a>.</div>`;
     const f = state.rm, products = [...new Set(state.roadmap.items.map((i) => i.product))].sort();
     const pill = (group, id, label) => `<button class="pill" data-rm="${group}" data-val="${id}" aria-pressed="${f[group] === id}">${label}</button>`;
-    return `
-    <h1>Fabric <em>roadmap</em></h1>
-    <p class="lead">What Microsoft says is coming next, from the official Fabric roadmap. Dates are targets, not promises, and they do move.</p>
+    const tabs = `<div class="pills" role="group" aria-label="Roadmap view">${pill("view", "list", "What's coming")}${pill("view", "delivery", "Delivery record")}</div>`;
+    const head = `<h1>Fabric <em>roadmap</em></h1>
+    <p class="lead">${f.view === "delivery" ? "How well Microsoft is hitting the dates on its own roadmap." : "What Microsoft says is coming next, from the official Fabric roadmap. Dates are targets, not promises, and they do move."}</p>${tabs}`;
+    if (f.view === "delivery") return `${head}<div id="rresults" class="delivery">${deliveryView()}</div>`;
+    return `${head}
     <div class="toolbar">
       <input type="search" id="rq" placeholder="Search the roadmap…" aria-label="Search the roadmap" value="${esc(f.q)}">
       <select id="rproduct" aria-label="Filter by product area"><option value="">All product areas</option>${products.map((w) => `<option${w === f.product ? " selected" : ""}>${esc(w)}</option>`).join("")}</select>
-      <div class="pills" role="group" aria-label="Filter by status">${pill("status", "planned", "Planned")}${pill("status", "shipped", "Shipped")}${pill("status", "all", "All")}</div>
+      <div class="pills" role="group" aria-label="Filter by status">${pill("status", "upcoming", "Upcoming")}${pill("status", "overdue", "Overdue")}${pill("status", "shipped", "Shipped")}${pill("status", "all", "All")}</div>
       <div class="pills" role="group" aria-label="Filter by release type">${pill("type", "all", "Any")}${pill("type", "preview", "Preview")}${pill("type", "ga", "GA")}</div>
     </div>
     <div id="rresults"></div>`;
@@ -173,7 +241,7 @@
 
   function renderRoadmap() {
     const box = $("#rresults");
-    if (!box) return;
+    if (!box || state.rm.view === "delivery") return;
     const list = filterRoadmap(), slice = list.slice(0, state.shown);
     let html = `<div class="count">${list.length} item${list.length === 1 ? "" : "s"}</div>`;
     if (!list.length) html += `<div class="empty">Nothing matches those filters.</div>`;
@@ -194,13 +262,28 @@
 
   function bindRoadmap() {
     let t;
-    $("#rq").addEventListener("input", (e) => { clearTimeout(t); t = setTimeout(() => { state.rm.q = e.target.value; state.shown = 60; renderRoadmap(); }, 120); });
-    $("#rproduct").addEventListener("change", (e) => { state.rm.product = e.target.value; state.shown = 60; renderRoadmap(); });
+    $("#rq")?.addEventListener("input", (e) => { clearTimeout(t); t = setTimeout(() => { state.rm.q = e.target.value; state.shown = 60; renderRoadmap(); }, 120); });
+    $("#rproduct")?.addEventListener("change", (e) => { state.rm.product = e.target.value; state.shown = 60; renderRoadmap(); });
     document.querySelectorAll("[data-rm]").forEach((p) => p.addEventListener("click", () => {
       state.rm[p.dataset.rm] = p.dataset.val; state.shown = 60;
+      if (p.dataset.rm === "view") { render(); return; }
       document.querySelectorAll(`[data-rm="${p.dataset.rm}"]`).forEach((x) => x.setAttribute("aria-pressed", String(x === p)));
       renderRoadmap();
     }));
+    bindTips();
+  }
+
+  // hover / focus tooltips for chart marks
+  function bindTips() {
+    let tip = $("#charttip");
+    if (!tip) { tip = document.createElement("div"); tip.id = "charttip"; tip.hidden = true; document.body.append(tip); }
+    const show = (el, x, y) => { tip.textContent = el.dataset.tip; tip.hidden = false; tip.style.left = Math.min(x + 12, innerWidth - 280) + "px"; tip.style.top = y + 14 + scrollY + "px"; };
+    document.querySelectorAll("[data-tip]").forEach((el) => {
+      el.addEventListener("mousemove", (e) => show(el, e.clientX, e.clientY));
+      el.addEventListener("mouseleave", () => { tip.hidden = true; });
+      el.addEventListener("focus", () => { const r = el.getBoundingClientRect(); show(el, r.left, r.bottom); });
+      el.addEventListener("blur", () => { tip.hidden = true; });
+    });
   }
 
   const videosView = () => `<h1>Latest <em>videos</em></h1><p class="lead">Straight from the Hey Fabricators! channel.</p>

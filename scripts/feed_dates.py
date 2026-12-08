@@ -3,7 +3,8 @@
 Opening each announcement page gets refused (HTTP 403) from GitHub's runners, but feeds are meant to be read
 by software, so we use those instead:
 
-  * Fabric blog (WordPress):  https://blog.fabric.microsoft.com/en-us/blog/feed/?paged=N
+  * Fabric blog:              https://blog.fabric.microsoft.com/en-us/blog/feed/?paged=N
+                            (currently redirects to the community board feed below, ~20 newest posts)
   * Fabric community blog:    https://community.fabric.microsoft.com/t5/s/rss/board?board.id=fbc_fabricupdatesblogs
 
 Posts are matched by their slug (blog) or numeric id (community, e.g. .../ba-p/5363136). The index is kept in
@@ -170,11 +171,14 @@ def refresh() -> FeedIndex:
             if n > MAX_PAGE:
                 d["blog_done"] = True
                 break
+            before = idx.stats["new_dates"]
             got = read_blog_page(n)
             if got is None:
                 break
-            if got == 0:
-                d["blog_done"] = True  # ran off the end of the archive
+            # An empty page is the end of the archive. A page that adds nothing new means the feed isn't
+            # really paged (the blog feed currently redirects to the community board feed), so stop wasting requests.
+            if got == 0 or idx.stats["new_dates"] == before:
+                d["blog_done"] = True
                 break
             n += 1
         d["blog_next_page"] = n

@@ -81,6 +81,38 @@ def norm_status(raw: str) -> str:
     return "planned" if not t else t
 
 
+KEYS = ["ReleaseItemID", "FeatureName", "ReleaseDate", "ReleaseType", "ReleaseTypeValue", "ReleaseStatus",
+        "ReleaseStatusValue", "ReleaseSemester", "ProductID", "ProductName", "isPublishExternally", "FeatureDescription"]
+
+
+def parse_results(raw: str) -> list[dict]:
+    """Parse the feed. Falls back to field-by-field extraction when the JSON is malformed (the feed sometimes
+    has unescaped double quotes inside a description, which no strict parser accepts)."""
+    raw = raw.lstrip("\ufeff")
+    try:
+        return json.loads(raw, strict=False).get("results", [])
+    except json.JSONDecodeError:
+        pass
+    out = []
+    for chunk in raw.split('"ReleaseItemID"')[1:]:
+        chunk = '"ReleaseItemID"' + chunk
+        marks = sorted((m.start(), m.end(), m.group(1)) for m in re.finditer(r'"(' + "|".join(KEYS) + r')"\s*:\s*"', chunk))
+        rec = {}
+        for n, (start, end, key) in enumerate(marks):
+            stop = marks[n + 1][0] if n + 1 < len(marks) else len(chunk)
+            val = chunk[end:stop].rstrip()
+            val = val.rstrip("{}], \t\r\n")  # trailing separators and the next object's opening brace
+            if val.endswith('"'):
+                val = val[:-1]
+            rec[key] = val.replace('\\"', '"').replace("\\n", " ").replace("\\r", " ").replace("\\t", " ")
+        if rec.get("ReleaseItemID"):
+            out.append(rec)
+    if not out:
+        raise ValueError("feed is not valid JSON and nothing could be recovered")
+    print(f"roadmap: feed was malformed JSON; recovered {len(out)} items field by field")
+    return out
+
+
 def load_products(previous: dict) -> list[dict]:
     products = []
     try:
@@ -120,8 +152,7 @@ def main() -> int:
                 raw = fetch(f"/fabric-json/?productId={p['id']}", f"product-{p['id']}.json")
                 if raw is None:
                     raise RuntimeError("no data")
-                # strict=False: descriptions can contain raw line breaks/tabs, which strict JSON rejects
-                results = json.loads(raw.lstrip("\ufeff"), strict=False).get("results", [])
+                results = parse_results(raw)
                 break
             except Exception as e:
                 err = e

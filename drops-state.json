@@ -1908,7 +1908,13 @@
     "seen_as": [
       "preview"
     ],
-    "posts": {}
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Stream-Oracle-database-changes-into-Microsoft-Fabric-Eventstream/ba-p/5277839": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "pagination-support-for-eventstream-http-connector": {
     "first_seen": "2026-06-03",
@@ -2063,7 +2069,13 @@
     "seen_as": [
       "preview"
     ],
-    "posts": {}
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/inline-scalar-user-defined-functions-udfs-in-microsoft-fabric-warehouse-preview?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "scheduled-user-data-functions": {
     "first_seen": "2026-08-12",

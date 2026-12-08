@@ -11,21 +11,42 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_52": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "activator-rules-from-catalog-and-workspace": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_71": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "advanced-dax-generation-for-semantic-models": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Advanced-DAX-generation-for-semantic-models-in-Fabric-data/ba-p/5363136": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "advanced-edit-for-data-destination-queries-in-dataflow-gen2": {
     "first_seen": null,
@@ -39,7 +60,14 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/AI-assisted-Synapse-Spark-and-pipeline-migration-to-Microsoft/ba-p/5234478": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "ai-functions-multimodal-support": {
     "first_seen": null,
@@ -53,7 +81,14 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Simplify-Schema-Changes-in-Fabric-Data-Warehouse-with-ALTER/ba-p/5177593": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "alter-database-set-options-in-sql-database": {
     "first_seen": null,
@@ -67,28 +102,61 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/ai-powered-real-time-intelligence-with-anomaly-detection-preview?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      "https://blog.fabric.microsoft.com/blog/billing-for-anomaly-detector-in-real-time-intelligence?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "anonymous-data-access-for-fabric-apps": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Introducing-anonymous-data-access-for-Fabric-Apps-Preview/ba-p/5361116": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "approval-activity-in-data-factory-pipelines": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Pipelines-are-evolving-beyond-ETL/ba-p/5177527": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "associate-an-identity-for-items": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/associated-identities-for-items-preview?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "automatic-index-compaction-in-sql-database": {
     "first_seen": null,
@@ -102,84 +170,168 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/VNET-Data-Gateway-Autoscaling-Preview/ba-p/5281553": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "aws-glue-mirroring": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-Azure-Monitor-and-AWS-Glue-data-to-OneLake-Preview/ba-p/5326474": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "azure-event-hubs-source-workspace-identity-authentication": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Secure-Azure-Event-Hubs-Connections-in-Eventstream-with/ba-p/5359945": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "azure-monitor-mirroring": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Cross-domain-intelligence-with-Azure-Monitor-data-in-Microsoft/ba-p/5279352": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "azure-monitor-to-fabric-eventhouse": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/azure-monitor-to-fabric-eventhouse-preview": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "back-up-dataflow-query-results": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_162": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "branch-workspace-admin-profile": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_10": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "build-agent-with-ai": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Build-agent-with-AI-for-Data-Agent-Preview/ba-p/5351116": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "bulk-copy-api-for-faster-ingestion": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Using-Bulk-Copy-API-for-faster-ingestion-in-Fabric-Data/ba-p/5195627": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "business-actions-activity": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_126": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "capacity-operation-events-in-real-time-hub": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Capacity-Operation-Events-in-Real-Time-Hub-Preview/ba-p/5364092": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "centralized-data-governance-in-the-onelake-catalog": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/fabric-february-2025-feature-summary?ft=All#post-19077-_Toc250850506": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "change-event-streaming-in-sql-database-in-fabric": {
     "first_seen": null,
@@ -193,119 +345,238 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-July-2026-Feature-Summary/ba-p/5325823#toc-hId-628579680": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "ci-cd-support-for-sql-analytics-endpoint": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-June-2026-Feature-Summary/ba-p/5190690#toc-hId--1208717068": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "conditional-activity-retries-in-data-factory-pipelines": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-June-2026-Feature-Summary/ba-p/5190690#toc-hId-1620137838": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "configurable-data-retention-in-fabric-data-warehouse": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Configurable-Data-Retention-in-Microsoft-Fabric-Warehouse/ba-p/5181211": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "continuous-ingestion-from-azure-storage-to-eventhouse": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/continuous-ingestion-from-azure-storage-to-eventhouse-preview?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "copilot-in-fabric-is-available-worldwide": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/copilot-in-fabric-preview-is-available-worldwide": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "copy-and-share-warehouse-sql-queries-with-context": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Advancing-the-Microsoft-Fabric-SQL-Query-Editor/ba-p/5364033": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "copy-job-and-eventstream-integration": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_136": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "create-ai-auto-description-for-semantic-models": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-April-2026-Feature-Summary/ba-p/5176490": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "custom-authorization-for-api-for-graphql": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Custom-authorization-for-API-for-GraphQL-in-Microsoft-Fabric/ba-p/5182352": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "custom-sort-in-dataflow-gen2": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_149": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "data-agent-feedback-in-microsoft-365-copilot": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_98": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "data-agent-runtime-model-upgrade": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_95": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "data-agents-return-up-to-1-000-rows": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_97": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "data-agent-support-for-eventhouse-functions-materialized-views-and-shortcuts": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Data-Agent-Now-Supports-Eventhouse-Functions-Materialized-Views/ba-p/5181801": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "data-agent-topics": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_94": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "database-agent": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_116": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "data-factory-adaptive-performance-tuning": {
     "first_seen": null,
@@ -319,84 +590,168 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/connection-recency-for-improved-audit-and-management-preview?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "data-factory-mcp": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/fabric-march-2026-feature-summary/#post-34196-_Toc224559684": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "data-factory-on-premises-data-gateway-manual-update-option": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/on-premises-data-gateway-december-2025-release": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "data-factory-sharepoint-data-source-site-picker": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/sharepoint-site-picker-for-easily-connecting-sharepoint-data-in-microsoft-fabric-preview?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "dataflow-data-visuals": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_151": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "dataflow-destination-expressions": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_155": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "dataflow-dynamic-warehouse-schema": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_161": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "dataflow-offset-transformation": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_148": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "dataflow-refresh-details-in-monitoring-hub": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_160": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "dataflow-shared-queries": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_153": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "data-protection-dspm-for-ai-for-fabric-copilots-and-data-agents": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/new-data-protection-capabilities-in-microsoft-fabric-native-security-for-the-modern-data-estate?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "data-replication-from-lakehouse-with-delta-change-feed": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/september-2025-fabric-feature-summary?ft=All#post-28106-_Toc208595416": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "data-warehouse-migration-assistant-for-teradata": {
     "first_seen": null,
@@ -410,21 +765,42 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_23": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "delegated-onelake-shortcuts": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Simplifying-secure-data-access-with-Delegated-OneLake-Shortcuts/ba-p/5254632": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "delta-column-mapping-in-the-sql-analytics-endpoint": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/fabric-september-2024-monthly-update?ft=All#post-14247-_Toc177485830": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "deltaflow-transformation-in-fabric-real-time-intelligence-s-eventstream": {
     "first_seen": null,
@@ -438,133 +814,271 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_3": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "digital-twin-builder": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/digital-twin-builder-in-microsoft-fabric-real-time-intelligence-revolutionizing-digital-twin-creation-and-management?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      "https://blog.fabric.microsoft.com/blog/elevate-how-your-organization-operates-using-real-time-intelligence-now-enhanced-with-digital-twin-builder?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "efficient-scaledown-for-spark-jobs": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/More-resilient-Spark-jobs-with-Efficient-Scaledown-Preview/ba-p/5212071": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "evaluate-power-query-programmatically": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/execute-power-query-programmatically-in-microsoft-fabric?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "eventhouse-workspace-monitoring-logs": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_81": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "eventstream-custom-connector": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_61": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "eventstream-processing-logs": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_64": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "eventstream-workspace-monitoring": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/monitor-your-eventstreams-with-workspace-monitoring-%E2%80%94-now-with-per-eventstream-c/5331185": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "eventstream-workspace-private-link": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_63": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "excel-to-delta-tables-with-shortcut-transformations": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/From-Excel-to-Delta-Tables-Simplifying-Excel-Data-Ingestion-with/ba-p/5185370": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "extended-auto-partition-support-in-copy-job-for-oracle-fabric-lakehouse-and-sap-hana": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Simplify-data-movement-with-Copy-job-more-control-more/ba-p/5184219": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "fabric-actions-activity": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_125": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "fabric-activator-integration-with-warehouse-sql-queries": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Advancing-the-Microsoft-Fabric-SQL-Query-Editor/ba-p/5364033": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "fabric-admin-apis": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/microsoft-fabric-december-2023-update/#post-6543-_Toc153457404": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "fabric-apps-backend-with-the-rayfin-sdk": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Introducing-Rayfin-A-new-AI-first-way-to-build-deploy-and-govern/ba-p/5191676": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "fabric-apps-functions-and-connectors": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/From-prompt-to-production-What-s-new-in-Fabric-Apps/ba-p/5369134": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "fabric-cicd-tool-v1-2-0-new-bulk-publish-mode": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-July-2026-Feature-Summary/ba-p/5325823#toc-hId--1858933153": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "fabric-cli-in-azure-devops": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/fabric-cli-in-azure-devops-automation-without-friction-preview?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "fabric-connection-inside-notebook": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/32822?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "fabric-data-agent-integration-with-azure-ai-agent-service": {
     "first_seen": null,
@@ -578,7 +1092,14 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/evaluate-your-fabric-data-agents-programmatically-with-the-python-sdk?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "fabric-data-engineering-agent-project-osmos": {
     "first_seen": null,
@@ -592,21 +1113,42 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/on-premises-data-gateway-june-2025-release?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "fabric-data-warehouse-gpu-query-acceleration": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/A-new-analytics-frontier-GPU-accelerated-Fabric-Data-Warehouse/ba-p/5191598": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "fabric-data-warehouse-mcp-server": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bringing-agentic-warehouse-development-to-Fabric-Data-Warehouse/ba-p/5360190": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "fabric-horizondb": {
     "first_seen": null,
@@ -620,7 +1162,14 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_92": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "fabric-iq-workload": {
     "first_seen": null,
@@ -634,63 +1183,131 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Lineage-aware-AI-with-the-Fabric-item-relations-API-Preview/ba-p/5366064": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "fabric-maps-in-real-time-dashboards": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-Fabric-Maps-into-Real-Time-Dashboards-Preview/ba-p/5360916": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "fabric-migration-assessment-for-data-factory": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/new-migration-experience-from-azure-data-factory-to-fabric-preview?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "fabric-observability-insights": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Trusted-AI-starts-with-Microsoft-Fabric-Real-Time-Intelligence/ba-p/5369528": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "fabric-sku-estimator": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/empowering-businesses-with-smart-capacity-planning-introducing-the-microsoft-fabric-sku-estimator?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      "https://blog.fabric.microsoft.com/blog/mastering-sku-estimations-with-the-microsoft-fabric-sku-estimator?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "file-level-git-commit": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_12": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "folder-rest-api": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/announcing-the-public-preview-of-folder-rest-api?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "git-integration-workspace-relation-api": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-August-2026-Feature-Summary/ba-p/5325824#community-5325824-mcetoc_1k0t9rh2l_3": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "google-lakehouse-runtime-catalog-mirroring": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-your-Google-Lakehouse-Runtime-Catalog-data-to-OneLake/ba-p/5360492": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "improved-nl2sql-engine-for-fabric-data-agent": {
     "first_seen": null,
@@ -704,91 +1321,182 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Trusted-AI-starts-with-Microsoft-Fabric-Real-Time-Intelligence/ba-p/5369528": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "invoke-ssis-package-activity-in-data-factory-pipelines": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/invoke-ssis-package-activity-in-microsoft-fabric-preview?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "item-history-in-fabric-capacity-metrics-app": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/26307?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "item-soft-delete-and-recovery-events": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_57": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "jobinsight-diagnostics-library": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/gain-deeper-insights-into-spark-jobs-with-jobinsight-in-microsoft-fabric?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "lakehouse-auto-binding-in-git": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/fabric-notebooks-support-lakehouse-auto-binding-in-git-preview?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "lakehouse-support-for-git-integration-and-deployment-pipelines": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/microsoft-fabric-november-2023-update/#post-5122-_Toc1381410242": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "large-eventstream-and-eventhouse-messages": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_77": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "load-fabric-onelake-data-in-excel": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/easily-load-fabric-onelake-data-into-excel-onelake-catalog-and-modern-get-data-are-integrated-into-excel-for-windows-preview?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "manage-failure-notifications-from-the-monitoring-hub-in-fabric": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Manage-failure-notifications-from-the-monitoring-hub-in-Fabric/ba-p/5160381": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "maps-external-feature-services": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_86": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "materialized-lake-view-refresh-features": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-July-2026-Feature-Summary/ba-p/5325823#toc-hId--281200875": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "maven-support-in-fabric-environment": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-April-2026-Feature-Summary/ba-p/5176490": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "maxrolloverfiles-in-extended-event-sessions-using-azure-storage-blobs": {
     "first_seen": null,
@@ -802,7 +1510,14 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/compute-auto-scaling-choices-to-better-optimize-price-performance-for-sql-databases-in-microsoft-fabric-preview?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "mcp-remote-servers-for-activator-and-eventhouse-in-real-time-intelligence": {
     "first_seen": null,
@@ -816,21 +1531,42 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/FabCon-and-SQLCon-Barcelona-2026-What-s-new-in-Microsoft-OneLake/ba-p/5369146": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "microsoft-ado-net-driver-for-fabric-data-engineering": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/microsoft-ado-net-driver-for-microsoft-fabric-data-engineering-preview?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "microsoft-fabric-embed": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-Real-Time-Dashboards-into-your-apps-with-Microsoft-Fabric/ba-p/5323626": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "microsoft-fabric-policies": {
     "first_seen": null,
@@ -844,14 +1580,28 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/microsoft-odbc-driver-for-microsoft-fabric-data-engineering-preview": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "mirrored-dremio-catalog-in-onelake": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/bring-your-dremio-data-into-onelake-preview/": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "mirroring-for-azure-database-for-mysql": {
     "first_seen": null,
@@ -865,42 +1615,84 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_34": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "modern-evaluation-engine-for-vnet-data-gateways": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Evaluate-Fabric-workload-performance-with-the-modern-evaluation/ba-p/5330293": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "modern-get-data-azure-browsing": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_163": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "monitor-for-fabric-data-warehouse": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Data-Warehouse-Monitor-A-Unified-Monitoring-Experience-for/ba-p/5180024": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "mssql-extension-for-vs-code-fabric-integration": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/mssql-extension-for-vs-code-fabric-integration-public-preview": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "multiple-schema-inferencing-in-eventstream": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/enhancing-data-transformation-flexibility-with-multiple-schema-inferencing-in-eventstream-preview?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "native-execution-engine-json-acceleration": {
     "first_seen": null,
@@ -914,49 +1706,92 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Planning-in-Microsoft-Fabric-From-insight-to-action/ba-p/5369552": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "notebook-copilot-inline-code-completion": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/fabric-june-2025-feature-summary?ft=All#post-24333-_Toc1711112236": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "notebook-debug-within-vscode-dev": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/fabric-september-2024-monthly-update?ft=All#post-14247-_Toc177485843": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "notebook-toolkit-for-agentic-development": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_24": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "observability-for-fabric-data-agent-in-microsoft-foundry": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-June-2026-Feature-Summary/ba-p/5190690#toc-hId--1012203563": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "onelake-catalog-search-api-mcp-and-cli-tools": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/fabric-march-2026-feature-summary/#post-34196-_Toc224559579": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "onelake-catalog-table-discovery": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "onelake-table-read-api": {
     "first_seen": null,
@@ -970,21 +1805,24 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "ontology-as-data-agent-context": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "ontology-as-real-time-dashboard-source": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "ontology-item": {
     "first_seen": null,
@@ -998,7 +1836,8 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "operations-agent-for-pipelines": {
     "first_seen": null,
@@ -1012,7 +1851,8 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "optimal-refresh-for-materialized-lake-view-updates-and-deletes": {
     "first_seen": null,
@@ -1026,7 +1866,8 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "pagination-support-for-eventstream-http-connector": {
     "first_seen": null,
@@ -1047,21 +1888,24 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "pipeline-level-dependencies": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "prebuilt-foundry-tools-in-fabric-preview": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "public-api-capabilities-for-dataflow-gen2-dataflows-in-fabric-data-factory": {
     "first_seen": null,
@@ -1075,14 +1919,16 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "real-time-dashboard-ai-custom-visual-builder": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "real-time-dashboards-time-series-visualization": {
     "first_seen": null,
@@ -1096,21 +1942,24 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "reference-data-enrichment-in-eventstream": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "refreshed-monitor-hub": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "refresh-sql-analytics-endpoint-activity": {
     "first_seen": null,
@@ -1126,49 +1975,56 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "rest-apis-for-connections-and-gateways": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "scalar-user-defined-functions-udfs": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "scheduled-user-data-functions": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "send-email-from-dataflow-gen2": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "service-principal-support-for-fabric-data-agents": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "snowflake-security-role-mirroring": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "sql-database-data-virtualization": {
     "first_seen": null,
@@ -1182,7 +2038,8 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "sql-database-support-for-private-links": {
     "first_seen": null,
@@ -1196,7 +2053,8 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "time-travel-using-sql-analytics-endpoint": {
     "first_seen": null,
@@ -1210,14 +2068,16 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "upgrade-dataflow-gen1-to-dataflow-gen2-with-the-upgrade-wizard": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "upsert-to-delta-table-with-lakehouse-connector": {
     "first_seen": null,
@@ -1238,14 +2098,16 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "warehouse-ci-cd-2-0": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "warehouse-data-clustering": {
     "first_seen": null,
@@ -1259,28 +2121,32 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "warehouse-source-control": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "warehouse-t-sql-enhancements": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "warehouse-user-data-function-integration": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "workspace-monitoring": {
     "first_seen": null,
@@ -1296,35 +2162,40 @@
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "workspace-outbound-access-protection-for-fabric-maps": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "workspace-outbound-access-protection-for-operations-agent": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "workspace-outbound-access-protection-for-real-time-intelligence": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "zero-copy-access-to-onelake-data-in-azure-databricks": {
     "first_seen": null,
     "first_seen_basis": null,
     "seen_as": [
       "preview"
-    ]
+    ],
+    "posts": {}
   },
   "sql-analytics-endpoint-metadata-sync": {
     "first_seen": null,
@@ -1375,7 +2246,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "sql-cdc-custom-capture-names": {
     "first_seen": null,
@@ -1383,7 +2255,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "copy-job-workspace-monitoring": {
     "first_seen": null,
@@ -1391,7 +2264,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "custom-copy-job-staging": {
     "first_seen": null,
@@ -1399,7 +2273,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "snowflake-read-only-cdc": {
     "first_seen": null,
@@ -1407,7 +2282,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "oracle-cdc-initial-load-improvements": {
     "first_seen": null,
@@ -1415,7 +2291,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "postgresql-connector-for-copy-job": {
     "first_seen": null,
@@ -1423,7 +2300,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "multi-folder-copy-job": {
     "first_seen": null,
@@ -1431,7 +2309,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "sharepoint-folders-in-copy-job": {
     "first_seen": null,
@@ -1439,7 +2318,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "optimized-dataflow-copy-to-lakehouse": {
     "first_seen": null,
@@ -1447,7 +2327,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "my-queries-in-dataflow-gen2": {
     "first_seen": null,
@@ -1456,7 +2337,8 @@
       "ga",
       "preview"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "new-dataflow-destinations": {
     "first_seen": null,
@@ -1464,7 +2346,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "dataflow-diagnostics-download": {
     "first_seen": null,
@@ -1472,7 +2355,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "connection-authentication-allowlist": {
     "first_seen": null,
@@ -1480,7 +2364,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "connection-tenant-allowlist": {
     "first_seen": null,
@@ -1488,7 +2373,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "cloud-connection-admin-apis": {
     "first_seen": null,
@@ -1496,7 +2382,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "atlan-connector-for-fabric": {
     "first_seen": null,
@@ -1504,7 +2391,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "arcgis-maps-for-fabric": {
     "first_seen": null,
@@ -1512,7 +2400,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "telmai-data-reliability": {
     "first_seen": null,
@@ -1520,7 +2409,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "celonis-process-intelligence": {
     "first_seen": null,
@@ -1528,7 +2418,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "spectral-core-fabric-migration": {
     "first_seen": null,
@@ -1536,7 +2427,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "financial-fabric-datahub": {
     "first_seen": null,
@@ -1544,7 +2436,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "intuigenceai-for-fabric": {
     "first_seen": null,
@@ -1552,7 +2445,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "capacity-metrics-app-enhancements": {
     "first_seen": null,
@@ -1560,7 +2454,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "onelake-catalog-govern-experience": {
     "first_seen": null,
@@ -1568,7 +2463,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "materialized-lake-views": {
     "first_seen": null,
@@ -1577,7 +2473,8 @@
       "ga",
       "preview"
     ],
-    "ga_seen": "2026-04-22"
+    "ga_seen": "2026-04-22",
+    "posts": {}
   },
   "capacity-alert-templates": {
     "first_seen": null,
@@ -1585,7 +2482,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "event-schema-registry": {
     "first_seen": null,
@@ -1593,7 +2491,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "new-eventstream-connectors": {
     "first_seen": null,
@@ -1601,7 +2500,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "activator-query-visibility": {
     "first_seen": null,
@@ -1609,7 +2509,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "activator-fabric-item-actions": {
     "first_seen": null,
@@ -1617,7 +2518,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "activator-stateful-conditions": {
     "first_seen": null,
@@ -1625,7 +2527,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "granular-shortcut-database-sharing": {
     "first_seen": null,
@@ -1633,7 +2536,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "eventhouse-entity-diagram": {
     "first_seen": null,
@@ -1641,7 +2545,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "eventhouse-outbound-access-protection": {
     "first_seen": null,
@@ -1649,7 +2554,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "eventhouse-workspace-private-link": {
     "first_seen": null,
@@ -1657,7 +2563,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "eventhouse-customer-managed-keys": {
     "first_seen": null,
@@ -1665,7 +2572,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "fabric-iq-mcp-server": {
     "first_seen": null,
@@ -1673,7 +2581,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "fabric-data-agent-visualizations": {
     "first_seen": null,
@@ -1681,7 +2590,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "data-agent-mcp-tasks": {
     "first_seen": null,
@@ -1689,7 +2599,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "lakehouse-maintenance-activity": {
     "first_seen": null,
@@ -1697,7 +2608,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "pipeline-retry-backoff": {
     "first_seen": null,
@@ -1705,7 +2617,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "extended-mirroring-capabilities": {
     "first_seen": null,
@@ -1713,7 +2626,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "copy-job-cdc": {
     "first_seen": null,
@@ -1721,7 +2635,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "copy-job-scd-type-2": {
     "first_seen": null,
@@ -1729,7 +2644,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "copy-job-audit-columns": {
     "first_seen": null,
@@ -1737,7 +2653,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "dlp-restrict-access": {
     "first_seen": null,
@@ -1745,7 +2662,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "fabric-core-mcp-server": {
     "first_seen": null,
@@ -1754,7 +2672,8 @@
       "ga",
       "preview"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "branch-workspaces-and-selective-branching": {
     "first_seen": null,
@@ -1762,7 +2681,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "compare-and-commit-git-changes": {
     "first_seen": null,
@@ -1770,7 +2690,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "bulk-item-definition-apis": {
     "first_seen": null,
@@ -1778,7 +2699,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "onelake-outbound-access-protection": {
     "first_seen": null,
@@ -1786,7 +2708,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "onelake-security-members-and-data-ux": {
     "first_seen": null,
@@ -1794,7 +2717,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "custom-live-pools": {
     "first_seen": null,
@@ -1802,7 +2726,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "spark-connector-for-sql-databases": {
     "first_seen": null,
@@ -1811,7 +2736,8 @@
       "ga",
       "preview"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "fabric-livy-api-high-concurrency": {
     "first_seen": null,
@@ -1819,7 +2745,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "ado-net-driver-high-concurrency": {
     "first_seen": null,
@@ -1827,7 +2754,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "jdbc-driver-high-concurrency": {
     "first_seen": null,
@@ -1835,7 +2763,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "odbc-driver-high-concurrency": {
     "first_seen": null,
@@ -1843,7 +2772,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "lakehouse-explorer-resizable-columns": {
     "first_seen": null,
@@ -1851,7 +2781,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "warehouse-custom-sql-pools-and-the-sql-pool-statement-classifier": {
     "first_seen": null,
@@ -1859,7 +2790,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-11-17"
+    "ga_seen": "2026-11-17",
+    "posts": {}
   },
   "distributed-bitmap-filters": {
     "first_seen": null,
@@ -1867,7 +2799,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "business-events": {
     "first_seen": null,
@@ -1875,7 +2808,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "richer-real-time-dashboard-visuals": {
     "first_seen": null,
@@ -1883,7 +2817,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "guided-streaming-data-monitoring": {
     "first_seen": null,
@@ -1891,7 +2826,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "warehouse-operations-skill-sqldw-cli": {
     "first_seen": null,
@@ -1899,7 +2835,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-10-02"
+    "ga_seen": "2026-10-02",
+    "posts": {}
   },
   "capacity-overage": {
     "first_seen": null,
@@ -1942,7 +2879,8 @@
       "ga",
       "preview"
     ],
-    "ga_seen": "2026-09-23"
+    "ga_seen": "2026-09-23",
+    "posts": {}
   },
   "sql-query-editor-enhancements": {
     "first_seen": null,
@@ -1950,7 +2888,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-09-09"
+    "ga_seen": "2026-09-09",
+    "posts": {}
   },
   "fabric-networking-communication-policies-admin-api": {
     "first_seen": null,
@@ -1958,7 +2897,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-09-09"
+    "ga_seen": "2026-09-09",
+    "posts": {}
   },
   "odbc-to-adbc-driver-transition": {
     "first_seen": null,
@@ -1966,7 +2906,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-09-09"
+    "ga_seen": "2026-09-09",
+    "posts": {}
   },
   "activator-rules-in-eventstream": {
     "first_seen": null,
@@ -1975,7 +2916,8 @@
       "ga",
       "preview"
     ],
-    "ga_seen": "2026-09-09"
+    "ga_seen": "2026-09-09",
+    "posts": {}
   },
   "copy-into-with-workspace-identity": {
     "first_seen": null,
@@ -1983,7 +2925,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-09-09"
+    "ga_seen": "2026-09-09",
+    "posts": {}
   },
   "data-driven-styling-and-map-improvements": {
     "first_seen": null,
@@ -1991,7 +2934,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-09-09"
+    "ga_seen": "2026-09-09",
+    "posts": {}
   },
   "eventstream-mqtt-connector": {
     "first_seen": null,
@@ -1999,7 +2943,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-09-09"
+    "ga_seen": "2026-09-09",
+    "posts": {}
   },
   "fabric-data-agent-integration-with-microsoft-copilot-studio": {
     "first_seen": null,
@@ -2008,7 +2953,8 @@
       "ga",
       "preview"
     ],
-    "ga_seen": "2026-09-09"
+    "ga_seen": "2026-09-09",
+    "posts": {}
   },
   "metadata-sync-support-for-delta-checkpoint-v2": {
     "first_seen": null,
@@ -2016,7 +2962,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-09-09"
+    "ga_seen": "2026-09-09",
+    "posts": {}
   },
   "set-alerts-from-anomaly-detector": {
     "first_seen": null,
@@ -2024,7 +2971,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-09-09"
+    "ga_seen": "2026-09-09",
+    "posts": {}
   },
   "mirroring-for-google-bigquery": {
     "first_seen": null,
@@ -2042,7 +2990,8 @@
       "ga",
       "preview"
     ],
-    "ga_seen": "2026-08-26"
+    "ga_seen": "2026-08-26",
+    "posts": {}
   },
   "warehouse-identity-columns": {
     "first_seen": null,
@@ -2051,7 +3000,8 @@
       "ga",
       "preview"
     ],
-    "ga_seen": "2026-08-26"
+    "ga_seen": "2026-08-26",
+    "posts": {}
   },
   "real-time-dashboard-kpi-visualization": {
     "first_seen": null,
@@ -2059,7 +3009,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-08-25"
+    "ga_seen": "2026-08-25",
+    "posts": {}
   },
   "powertable-billing-personas": {
     "first_seen": null,
@@ -2067,7 +3018,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-08-25"
+    "ga_seen": "2026-08-25",
+    "posts": {}
   },
   "workspace-customer-managed-key-apis": {
     "first_seen": null,
@@ -2075,7 +3027,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-08-25"
+    "ga_seen": "2026-08-25",
+    "posts": {}
   },
   "data-source-routing-in-fabric-data-agents": {
     "first_seen": null,
@@ -2083,7 +3036,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-08-18"
+    "ga_seen": "2026-08-18",
+    "posts": {}
   },
   "capacity-overview-events-in-real-time-hub": {
     "first_seen": null,
@@ -2091,7 +3045,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-08-12"
+    "ga_seen": "2026-08-12",
+    "posts": {}
   },
   "fabric-runtime-2-0": {
     "first_seen": null,
@@ -2100,7 +3055,8 @@
       "ga",
       "preview"
     ],
-    "ga_seen": "2026-08-12"
+    "ga_seen": "2026-08-12",
+    "posts": {}
   },
   "custom-ca-and-mtls-in-eventstream-connectors": {
     "first_seen": null,
@@ -2108,7 +3064,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-08-04"
+    "ga_seen": "2026-08-04",
+    "posts": {}
   },
   "native-execution-engine-udfs-and-complex-types": {
     "first_seen": null,
@@ -2116,7 +3073,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-08-04"
+    "ga_seen": "2026-08-04",
+    "posts": {}
   },
   "materialized-lake-views-analytics-and-insights": {
     "first_seen": null,
@@ -2124,7 +3082,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-08-04"
+    "ga_seen": "2026-08-04",
+    "posts": {}
   },
   "usage-based-resource-estimations": {
     "first_seen": null,
@@ -2132,7 +3091,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-08-04"
+    "ga_seen": "2026-08-04",
+    "posts": {}
   },
   "folders-in-eventhouse-tree": {
     "first_seen": null,
@@ -2140,7 +3100,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-08-04"
+    "ga_seen": "2026-08-04",
+    "posts": {}
   },
   "eventhouse-update-policies-with-accelerated-shortcuts": {
     "first_seen": null,
@@ -2148,7 +3109,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-08-04"
+    "ga_seen": "2026-08-04",
+    "posts": {}
   },
   "fabric-maps-tilesets": {
     "first_seen": null,
@@ -2156,7 +3118,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-08-04"
+    "ga_seen": "2026-08-04",
+    "posts": {}
   },
   "real-time-dashboard": {
     "first_seen": null,
@@ -2164,7 +3127,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-08-04"
+    "ga_seen": "2026-08-04",
+    "posts": {}
   },
   "spark-job-monitoring": {
     "first_seen": null,
@@ -2172,7 +3136,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-08-04"
+    "ga_seen": "2026-08-04",
+    "posts": {}
   },
   "resource-instance-rules-for-onelake-network-security-for-azure-services": {
     "first_seen": null,
@@ -2180,7 +3145,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-08-04"
+    "ga_seen": "2026-08-04",
+    "posts": {}
   },
   "lakehouse-query-explorer": {
     "first_seen": null,
@@ -2188,7 +3154,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-08-04"
+    "ga_seen": "2026-08-04",
+    "posts": {}
   },
   "onelake-item-size-reporting": {
     "first_seen": null,
@@ -2197,7 +3164,8 @@
       "ga",
       "preview"
     ],
-    "ga_seen": "2026-08-04"
+    "ga_seen": "2026-08-04",
+    "posts": {}
   },
   "onelake-storage-tiers-and-lifecycle-management": {
     "first_seen": null,
@@ -2206,7 +3174,8 @@
       "ga",
       "preview"
     ],
-    "ga_seen": "2026-08-04"
+    "ga_seen": "2026-08-04",
+    "posts": {}
   },
   "plan": {
     "first_seen": null,
@@ -2214,7 +3183,8 @@
     "seen_as": [
       "ga"
     ],
-    "ga_seen": "2026-07-30"
+    "ga_seen": "2026-07-30",
+    "posts": {}
   },
   "dropped-warehouse-recovery": {
     "first_seen": null,
@@ -2223,7 +3193,8 @@
       "ga",
       "preview"
     ],
-    "ga_seen": "2026-08-31"
+    "ga_seen": "2026-08-31",
+    "posts": {}
   },
   "access-your-delta-lake-tables-as-apache-iceberg-in-onelake": {
     "first_seen": "2026-03-19",

@@ -20,7 +20,8 @@ from common import http_get, slugify, today
 
 BLOG_HOSTS = ("community.fabric.microsoft.com", "blog.fabric.microsoft.com", "techcommunity.microsoft.com")
 MAX_FETCHES_PER_RUN = int(os.environ.get("HQ_MAX_POST_FETCHES", "120"))
-RETRY_AFTER_DAYS = 7  # re-try a page that gave no date after this long
+RETRY_AFTER_DAYS = 7  # re-try a page that was readable but gave no date after this long
+RETRY_ERROR_AFTER_DAYS = 1  # re-try a page that errored (blocked, timeout) after this long
 MIN_DATE = date(2023, 5, 1)  # Fabric went GA in Nov 2023; nothing sensible predates its announcement
 
 META_NAMES = ("article:published_time", "og:published_time", "datepublished", "date", "publish_date",
@@ -131,8 +132,9 @@ def _fetch(url: str) -> str | None:
 
 def enrich(rows: list[dict], state: dict, key_for) -> dict:
     """Fill state[key]['post_date'] (earliest valid publish date among the row's blog links)."""
-    stats = {"candidates": 0, "fetched": 0, "dated": 0, "failed": 0, "cached": 0, "skipped_budget": 0}
+    stats = {"candidates": 0, "fetched": 0, "dated": 0, "failed": 0, "cached": 0, "skipped_budget": 0, "blocked_hosts": []}
     budget = MAX_FETCHES_PER_RUN
+    blocked: set[str] = set()  # hosts that refused us this run (403/429): stop asking them
     hinted = 0
     for r in rows:
         urls = [l["url"] for l in r["links"] if is_blog_url(l["url"])]
@@ -148,8 +150,11 @@ def enrich(rows: list[dict], state: dict, key_for) -> dict:
                 if hit.get("date"):
                     found.append(hit["date"]); stats["cached"] += 1; continue
                 age = (date.fromisoformat(today()) - date.fromisoformat(hit.get("checked", "2000-01-01"))).days
-                if age < RETRY_AFTER_DAYS:
+                if age < (RETRY_ERROR_AFTER_DAYS if hit.get("error") else RETRY_AFTER_DAYS):
                     continue
+            host = urlparse(url).netloc.lower()
+            if host in blocked:
+                continue
             if budget <= 0:
                 stats["skipped_budget"] += 1
                 continue
@@ -169,6 +174,11 @@ def enrich(rows: list[dict], state: dict, key_for) -> dict:
             except Exception as e:  # network, 403, timeout...: remember so we don't retry every run
                 cache[url] = {"date": None, "checked": today(), "error": str(e)[:80]}
                 stats["failed"] += 1
+                if any(code in str(e) for code in ("403", "429")):
+                    # The site is refusing automated requests. Respect that: no more requests to it this run.
+                    blocked.add(host)
+                    if host not in stats["blocked_hosts"]:
+                        stats["blocked_hosts"].append(host)
             if not os.environ.get("HQ_POSTS_DIR"):
                 time.sleep(0.3)
         if found:

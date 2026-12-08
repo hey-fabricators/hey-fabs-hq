@@ -112,18 +112,29 @@ def main() -> int:
 
     items: list[dict] = []
     ok = failed = 0
+    failed_names: list[str] = []
     for p in products:
-        try:
-            raw = fetch(f"/fabric-json/?productId={p['id']}", f"product-{p['id']}.json")
-            if raw is None:
-                raise RuntimeError("no data")
-            results = json.loads(raw).get("results", [])
-        except Exception as e:
+        results, err = None, None
+        for attempt in (1, 2):  # one retry: the big product files occasionally time out
+            try:
+                raw = fetch(f"/fabric-json/?productId={p['id']}", f"product-{p['id']}.json")
+                if raw is None:
+                    raise RuntimeError("no data")
+                # strict=False: descriptions can contain raw line breaks/tabs, which strict JSON rejects
+                results = json.loads(raw.lstrip("\ufeff"), strict=False).get("results", [])
+                break
+            except Exception as e:
+                err = e
+        if results is None:
+            e = err
             failed += 1
+            failed_names.append(p["name"])
             print(f"roadmap: {p['name']} failed ({e}); keeping its previous {len(prev_by_product.get(p['id'], []))} items")
             items += prev_by_product.get(p["id"], [])
             continue
         ok += 1
+        if not results:
+            print(f"roadmap: {p['name']} returned no items")
         for r in results:
             if str(r.get("isPublishExternally", "true")).lower() == "false":
                 continue
@@ -155,7 +166,7 @@ def main() -> int:
     # planned first (soonest first), then shipped (most recent first)
     items.sort(key=lambda i: (i["status"] != "planned", i["sort"] if i["status"] == "planned" else -i["sort"], i["title"].lower()))
     payload = {
-        "generated_at": now_iso(), "source": BASE, "products": products,
+        "generated_at": now_iso(), "source": BASE, "products": products, "failed_products": failed_names,
         "counts": {"total": len(items), "planned": sum(i["status"] == "planned" for i in items),
                    "shipped": sum(i["status"] == "shipped" for i in items), "products": len(products)},
         "items": items,

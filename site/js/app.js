@@ -133,9 +133,11 @@
   function roadmapCard(r) {
     const type = r.type === "ga" ? `<span class="badge ga">GA</span>` : r.type === "preview" ? `<span class="badge preview">Preview</span>` : "";
     const stat = r.status === "shipped" ? `<span class="badge shipped">Shipped</span>` : r.status === "planned" ? `<span class="badge planned">Planned</span>` : `<span class="badge">${esc(r.status)}</span>`;
+    const nowYM = new Date().getFullYear() * 100 + new Date().getMonth() + 1;
+    const late = r.status === "planned" && r.sort < nowYM ? `<span class="moved" title="This was planned for an earlier period and Microsoft still lists it as planned">target passed</span>` : "";
     const moved = r.moved_from && r.status === "planned" ? `<span class="moved" title="The date changed since we last looked">moved from ${esc(r.moved_from)}</span>` : "";
     return `<article class="card ${esc(r.status)}">
-      <div class="meta">${stat}${type}<span class="tag">${esc(r.product)}</span><span>${esc(r.when)}</span>${moved}</div>
+      <div class="meta">${stat}${type}<span class="tag">${esc(r.product)}</span><span>${esc(r.when)}</span>${moved}${late}</div>
       <h3>${esc(r.title)}</h3>
       ${r.description ? `<p class="clamp">${esc(r.description)}</p>` : ""}
       <div class="links"><a href="${safeUrl(r.url)}" rel="noopener" target="_blank">On the Fabric roadmap ↗</a></div>

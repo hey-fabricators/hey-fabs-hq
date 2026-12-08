@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:25:34+00:00",
+  "generated_at": "2026-12-08T18:32:36+00:00",
   "channel_id": "UCjsYKYnqkgN-t0ThciAfzyw",
   "channel_url": "https://www.youtube.com/@Hey-Fabricators",
   "videos": [
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/watch?v=UotSFGMGG1E",
       "thumbnail": "https://i.ytimg.com/vi/UotSFGMGG1E/hqdefault.jpg",
       "description": "AI is writing more of our Fabric code every week. Is anyone checking it? We use AI for our development every day, and this got us both thinking about how we use Claude to build, why experience matters more now and not less, and what happens to the junior developer pipeline when s",
-      "views": 126,
+      "views": 127,
       "is_short": false
     },
     {
@@ -30,7 +30,7 @@
       "url": "https://www.youtube.com/watch?v=pya_Cs30H88",
       "thumbnail": "https://i.ytimg.com/vi/pya_Cs30H88/hqdefault.jpg",
       "description": "In this video Craig explores what Fabric Jumpstart is, building a demo and a monitoring accelerator, all in a few minutes! References: Fabric Jumpstart Site https://jumpstart.fabric.microsoft.com/ Credits: background music - Psychedelic Therapy by StreamBeats https://streambeats.",
-      "views": 48,
+      "views": 50,
       "is_short": false
     },
     {

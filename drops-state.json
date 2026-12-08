@@ -1782,6 +1782,11 @@
         "date": null,
         "checked": "2026-12-08",
         "error": "HTTP Error 403: Forbidden"
+      },
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Discover-items-across-workspaces-with-the-OneLake-Catalog-Search/ba-p/5176768": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
       }
     }
   },
@@ -1837,7 +1842,13 @@
     "seen_as": [
       "preview"
     ],
-    "posts": {}
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/introducing-new-openai-plugins-for-eventhouse-preview?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "operations-agent-for-pipelines": {
     "first_seen": null,

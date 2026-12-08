@@ -1831,7 +1831,13 @@
     "seen_as": [
       "preview"
     ],
-    "posts": {}
+    "posts": {
+      "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_96": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "ontology-as-real-time-dashboard-source": {
     "first_seen": null,
@@ -1955,7 +1961,13 @@
     "seen_as": [
       "preview"
     ],
-    "posts": {}
+    "posts": {
+      "https://blog.fabric.microsoft.com/blog/passing-parameter-values-to-refresh-a-dataflow-gen2-preview?ft=All": {
+        "date": null,
+        "checked": "2026-12-08",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
   },
   "real-time-dashboard-ai-custom-visual-builder": {
     "first_seen": null,

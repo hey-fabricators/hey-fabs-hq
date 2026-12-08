@@ -130,9 +130,9 @@ def _fetch(url: str) -> str | None:
     return http_get(url, timeout=20).decode("utf-8", "replace")
 
 
-def enrich(rows: list[dict], state: dict, key_for) -> dict:
+def enrich(rows: list[dict], state: dict, key_for, lookup=None) -> dict:
     """Fill state[key]['post_date'] (earliest valid publish date among the row's blog links)."""
-    stats = {"candidates": 0, "fetched": 0, "dated": 0, "failed": 0, "cached": 0, "skipped_budget": 0, "blocked_hosts": []}
+    stats = {"candidates": 0, "fetched": 0, "dated": 0, "failed": 0, "cached": 0, "skipped_budget": 0, "from_feeds": 0, "blocked_hosts": []}
     budget = MAX_FETCHES_PER_RUN
     blocked: set[str] = set()  # hosts that refused us this run (403/429): stop asking them
     hinted = 0
@@ -145,6 +145,11 @@ def enrich(rows: list[dict], state: dict, key_for) -> dict:
         cache = st.setdefault("posts", {})
         found: list[str] = []
         for url in urls:
+            via_feed = lookup(url) if lookup else None  # RSS feeds first: cheap, and not blocked like page fetches
+            if via_feed:
+                found.append(via_feed); stats["from_feeds"] += 1
+                cache[url] = {"date": via_feed, "checked": today(), "via": "feed"}
+                continue
             hit = cache.get(url)
             if hit is not None:
                 if hit.get("date"):

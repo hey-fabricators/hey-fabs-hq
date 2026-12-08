@@ -11,7 +11,8 @@ So dates are built up like this, best evidence first:
   2. A month/year inside a linked blog URL (e.g. "Fabric-September-2026-Feature-Summary").
   3. The first time *this pipeline* saw the item (stored in drops-state.json).
   4. Optional --backfill N: replay the docs file's git history to find real first-seen dates.
-  5. The publish day of a linked Fabric blog/community post (scripts/post_dates.py), when readable.
+  5. The publish day of a linked Fabric blog/community post: from the blogs' RSS feeds (scripts/feed_dates.py),
+     else by reading the page (scripts/post_dates.py), when allowed.
 Items with none of these stay undated until the pipeline has seen them.
 
 Usage:
@@ -30,6 +31,7 @@ from datetime import date
 
 sys.path.insert(0, os.path.dirname(__file__))
 from common import DATA_DIR, http_get, now_iso, read_json, record_changes, slugify, today, write_json  # noqa: E402
+import feed_dates  # noqa: E402
 import post_dates  # noqa: E402
 
 REPO = "MicrosoftDocs/fabric-docs"
@@ -258,7 +260,8 @@ def run(markdown: str, backfill_markdowns: list[tuple[str, str]] | None = None) 
             # shipped today; only items first seen on later runs get a first-seen date.
             state[key] = {"first_seen": None if bootstrap else run_date,
                           "first_seen_basis": None if bootstrap else "run", "seen_as": [], "_new": not bootstrap}
-    post_stats = post_dates.enrich(rows, state, key_for)
+    feeds = feed_dates.refresh()
+    post_stats = post_dates.enrich(rows, state, key_for, lookup=feeds.lookup)
     print("post_dates:", json.dumps(post_stats))
     items, new_items = build(rows, state, None)
     for st in state.values():

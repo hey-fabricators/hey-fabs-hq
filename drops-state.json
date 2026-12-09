@@ -29,7 +29,7 @@
     "posts": {
       "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_71": {
         "date": null,
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "error": "HTTP Error 403: Forbidden"
       }
     }
@@ -111,7 +111,7 @@
       },
       "https://blog.fabric.microsoft.com/blog/billing-for-anomaly-detector-in-real-time-intelligence?ft=All": {
         "date": null,
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "error": "HTTP Error 403: Forbidden"
       }
     }

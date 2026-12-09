@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:51:36+00:00",
+  "generated_at": "2026-12-09T17:07:30+00:00",
   "source": "https://roadmap.fabric.microsoft.com",
   "products": [
     {
@@ -86,8 +86,8 @@
   "failed_products": [],
   "counts": {
     "total": 1151,
-    "planned": 140,
-    "shipped": 1011,
+    "planned": 139,
+    "shipped": 1012,
     "products": 16
   },
   "items": [
@@ -760,22 +760,6 @@
       "wave": "2025 Wave 1 (Bromine) (Public)",
       "description": "Production-ready support for Azure Databricks to store data in OneLake with OneLake Security enabled",
       "url": "https://roadmap.fabric.microsoft.com/?product=onelake",
-      "first_seen": "2026-12-08",
-      "moved_from": null
-    },
-    {
-      "id": "7a722b30-6dc2-f111-aaad-70a8a5b194d8",
-      "title": "Dataflows - New Destination: PostgreSQL",
-      "product_id": "a821f83f-dbd6-ee11-9079-000d3a310f67",
-      "product": "Data Factory",
-      "type": "ga",
-      "type_label": "General availability",
-      "status": "planned",
-      "when": "Q4 2026",
-      "sort": 202612,
-      "wave": "2026 Wave 1 (Rubidium) (Public)",
-      "description": "The PostgreSQL data destination in Dataflow Gen2 will become generally available, enabling customers to prepare and transform data in Microsoft Fabric and publish the results directly into PostgreSQL tables using the low-code Power Query experience. This release helps customers connect their Fabric data preparation workflows with existing PostgreSQL investments, making transformed data available for reporting, analytics, and downstream applications.Key…",
-      "url": "https://roadmap.fabric.microsoft.com/?product=datafactory",
       "first_seen": "2026-12-08",
       "moved_from": null
     },
@@ -2535,6 +2519,22 @@
       "sort": 202612,
       "wave": "2026 Wave 1 (Rubidium) (Public)",
       "description": "We plan to introduce HTML Document as a new data destination for Dataflow Gen2, enabling customers to turn data prepared in Microsoft Fabric into shareable, browser-friendly documents using the low-code Power Query experience. Designed for citizen users, this destination meets business teams where they are today—with content they can open, read, and share in familiar tools. It bridges the gap between preparing data and communicating results, without…",
+      "url": "https://roadmap.fabric.microsoft.com/?product=datafactory",
+      "first_seen": "2026-12-08",
+      "moved_from": null
+    },
+    {
+      "id": "7a722b30-6dc2-f111-aaad-70a8a5b194d8",
+      "title": "Dataflows - New Destination: PostgreSQL",
+      "product_id": "a821f83f-dbd6-ee11-9079-000d3a310f67",
+      "product": "Data Factory",
+      "type": "ga",
+      "type_label": "General availability",
+      "status": "shipped",
+      "when": "Q4 2026",
+      "sort": 202612,
+      "wave": "2026 Wave 1 (Rubidium) (Public)",
+      "description": "The PostgreSQL data destination in Dataflow Gen2 will become generally available, enabling customers to prepare and transform data in Microsoft Fabric and publish the results directly into PostgreSQL tables using the low-code Power Query experience. This release helps customers connect their Fabric data preparation workflows with existing PostgreSQL investments, making transformed data available for reporting, analytics, and downstream applications.Key…",
       "url": "https://roadmap.fabric.microsoft.com/?product=datafactory",
       "first_seen": "2026-12-08",
       "moved_from": null

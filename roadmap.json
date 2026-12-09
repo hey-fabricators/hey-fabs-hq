@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:34:29+00:00",
+  "generated_at": "2026-12-09T05:51:36+00:00",
   "source": "https://roadmap.fabric.microsoft.com",
   "products": [
     {
@@ -668,22 +668,6 @@
       "moved_from": null
     },
     {
-      "id": "f4f6862a-e001-f111-8406-6045bd00f798",
-      "title": "CI/CD: notebook resources in git and deployment pipeline and support for API",
-      "product_id": "a731518f-36ca-ee11-9079-000d3a341a60",
-      "product": "Data Engineering",
-      "type": "preview",
-      "type_label": "Public preview",
-      "status": "planned",
-      "when": "Q4 2026",
-      "sort": 202612,
-      "wave": "2025 Wave 2 (Krypton) (Public)",
-      "description": "Modules and files stored in the Notebook Resource folder can now be committed to Git and published through Deployment Pipelines.",
-      "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering",
-      "first_seen": "2026-12-08",
-      "moved_from": null
-    },
-    {
       "id": "dfb17dba-0d22-f011-998a-0022480939f0",
       "title": "Configurable Retention between 1-120 days",
       "product_id": "fa3a73cd-dcd6-ee11-9079-000d3a310f67",
@@ -1306,6 +1290,22 @@
       "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
       "first_seen": "2026-12-08",
       "moved_from": null
+    },
+    {
+      "id": "f4f6862a-e001-f111-8406-6045bd00f798",
+      "title": "CI/CD: notebook resources in git and deployment pipeline and support for API",
+      "product_id": "a731518f-36ca-ee11-9079-000d3a341a60",
+      "product": "Data Engineering",
+      "type": "preview",
+      "type_label": "Public preview",
+      "status": "planned",
+      "when": "Q1 2027",
+      "sort": 202703,
+      "wave": "2025 Wave 2 (Krypton) (Public)",
+      "description": "Modules and files stored in the Notebook Resource folder can now be committed to Git and published through Deployment Pipelines.",
+      "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering",
+      "first_seen": "2026-12-08",
+      "moved_from": "Q4 2026"
     },
     {
       "id": "512eea0a-39bf-f011-bbd3-00224808fcf0",

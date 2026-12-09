@@ -1,0 +1,4905 @@
+{
+  "last_digest": "2026-12-09T17:12:33+00:00",
+  "drops": {
+    "sql-analytics-endpoint-metadata-sync": "ga",
+    "publish-and-consume-business-events-from-eventstream": "ga",
+    "database-hub": "ga",
+    "fabric-horizondb": "preview",
+    "mapping-data-flow-transforms-in-dataflow-gen2": "ga",
+    "workspace-level-surge-protection": "ga",
+    "activator-rule-management": "preview",
+    "activator-rules-from-catalog-and-workspace": "preview",
+    "back-up-dataflow-query-results": "preview",
+    "branch-workspace-admin-profile": "preview",
+    "business-actions-activity": "preview",
+    "copy-job-and-eventstream-integration": "preview",
+    "custom-sort-in-dataflow-gen2": "preview",
+    "data-agent-feedback-in-microsoft-365-copilot": "preview",
+    "data-agent-runtime-model-upgrade": "preview",
+    "data-agent-topics": "preview",
+    "data-agents-return-up-to-1-000-rows": "preview",
+    "database-agent": "preview",
+    "dataflow-data-visuals": "preview",
+    "dataflow-destination-expressions": "preview",
+    "dataflow-dynamic-warehouse-schema": "preview",
+    "dataflow-offset-transformation": "preview",
+    "dataflow-refresh-details-in-monitoring-hub": "preview",
+    "dataflow-shared-queries": "preview",
+    "delegated-custom-live-pool-management": "preview",
+    "deployment-plans": "preview",
+    "eventhouse-workspace-monitoring-logs": "preview",
+    "eventstream-custom-connector": "preview",
+    "eventstream-processing-logs": "preview",
+    "eventstream-workspace-private-link": "preview",
+    "fabric-actions-activity": "preview",
+    "fabric-apps-functions-and-connectors": "preview",
+    "fabric-iq-data-agent-and-ontology-answers": "preview",
+    "fabric-item-relations-api": "preview",
+    "fabric-observability-insights": "preview",
+    "file-level-git-commit": "preview",
+    "item-soft-delete-and-recovery-events": "preview",
+    "large-eventstream-and-eventhouse-messages": "preview",
+    "maps-external-feature-services": "preview",
+    "metropolis-voicelake": "preview",
+    "ml-endpoint-runtime-and-tensor-support": "preview",
+    "modern-get-data-azure-browsing": "preview",
+    "native-planning-engine": "preview",
+    "notebook-toolkit-for-agentic-development": "preview",
+    "on-premises-data-gateway-soft-delete": "preview",
+    "onelake-catalog-table-discovery": "preview",
+    "ontology-as-data-agent-context": "preview",
+    "ontology-as-real-time-dashboard-source": "preview",
+    "operations-agent-performance-view": "preview",
+    "pipeline-level-dependencies": "preview",
+    "real-time-dashboard-ai-custom-visual-builder": "preview",
+    "refreshed-monitor-hub": "preview",
+    "send-email-from-dataflow-gen2": "preview",
+    "snowflake-security-role-mirroring": "preview",
+    "sql-database-support-for-private-links": "preview",
+    "update-policies-on-accelerated-shortcuts": "preview",
+    "warehouse-analytical-functions": "preview",
+    "warehouse-pre-post-deployment-support": "preview",
+    "warehouse-t-sql-enhancements": "preview",
+    "warehouse-user-data-function-integration": "preview",
+    "capacity-overage": "ga",
+    "data-warehouse-migration-assistant-for-teradata": "preview",
+    "dbt-job-in-fabric-data-factory": "ga",
+    "fabric-data-engineering-agent-project-osmos": "preview",
+    "microsoft-fabric-policies": "preview",
+    "onelake-table-read-api": "preview",
+    "optimal-refresh-for-materialized-lake-view-updates-and-deletes": "preview",
+    "sharepoint-list-mirroring": "ga",
+    "vector-indexes-and-vector-search-in-sql-database-in-fabric": "ga",
+    "result-set-caching": "ga",
+    "capacity-operation-events-in-real-time-hub": "preview",
+    "copy-and-share-warehouse-sql-queries-with-context": "preview",
+    "fabric-activator-integration-with-warehouse-sql-queries": "preview",
+    "fabric-networking-communication-policies-admin-api": "ga",
+    "git-integration-workspace-relation-api": "preview",
+    "monitor-for-fabric-data-warehouse": "preview",
+    "odbc-to-adbc-driver-transition": "ga",
+    "reference-data-enrichment-in-eventstream": "preview",
+    "sql-query-editor-enhancements": "ga",
+    "upgrade-dataflow-gen1-to-dataflow-gen2-with-the-upgrade-wizard": "preview",
+    "warehouse-ai-functions": "preview",
+    "warehouse-ci-cd-2-0": "preview",
+    "workspace-outbound-access-protection-for-fabric-maps": "preview",
+    "workspace-outbound-access-protection-for-operations-agent": "preview",
+    "activator-fabric-item-actions": "ga",
+    "activator-query-visibility": "ga",
+    "activator-stateful-conditions": "ga",
+    "ado-net-driver-high-concurrency": "ga",
+    "advanced-dax-generation-for-semantic-models": "preview",
+    "arcgis-maps-for-fabric": "ga",
+    "atlan-connector-for-fabric": "ga",
+    "branch-workspaces-and-selective-branching": "ga",
+    "bulk-item-definition-apis": "ga",
+    "business-events": "ga",
+    "capacity-alert-templates": "ga",
+    "capacity-metrics-app-enhancements": "ga",
+    "celonis-process-intelligence": "ga",
+    "cloud-connection-admin-apis": "ga",
+    "compare-and-commit-git-changes": "ga",
+    "connection-authentication-allowlist": "ga",
+    "connection-tenant-allowlist": "ga",
+    "copy-job-audit-columns": "ga",
+    "copy-job-cdc": "ga",
+    "copy-job-scd-type-2": "ga",
+    "copy-job-workspace-monitoring": "ga",
+    "custom-copy-job-staging": "ga",
+    "custom-live-pools": "ga",
+    "data-agent-mcp-tasks": "ga",
+    "dataflow-diagnostics-download": "ga",
+    "distributed-bitmap-filters": "ga",
+    "dlp-restrict-access": "ga",
+    "event-schema-registry": "ga",
+    "eventhouse-customer-managed-keys": "ga",
+    "eventhouse-entity-diagram": "ga",
+    "eventhouse-outbound-access-protection": "ga",
+    "eventhouse-workspace-private-link": "ga",
+    "extended-mirroring-capabilities": "ga",
+    "fabric-core-mcp-server": "ga",
+    "fabric-data-agent-visualizations": "ga",
+    "fabric-iq-in-microsoft-365-copilot": "ga",
+    "fabric-iq-mcp-server": "ga",
+    "fabric-livy-api-high-concurrency": "ga",
+    "fabric-maps-in-real-time-dashboards": "preview",
+    "financial-fabric-datahub": "ga",
+    "granular-shortcut-database-sharing": "ga",
+    "guided-streaming-data-monitoring": "ga",
+    "intuigenceai-for-fabric": "ga",
+    "jdbc-driver-high-concurrency": "ga",
+    "lakehouse-explorer-resizable-columns": "ga",
+    "lakehouse-maintenance-activity": "ga",
+    "materialized-lake-views": "ga",
+    "multi-folder-copy-job": "ga",
+    "my-queries-in-dataflow-gen2": "ga",
+    "new-dataflow-destinations": "ga",
+    "new-eventstream-connectors": "ga",
+    "odbc-driver-high-concurrency": "ga",
+    "onelake-catalog-govern-experience": "ga",
+    "onelake-outbound-access-protection": "ga",
+    "onelake-security-members-and-data-ux": "ga",
+    "optimized-dataflow-copy-to-lakehouse": "ga",
+    "oracle-cdc-initial-load-improvements": "ga",
+    "pipeline-retry-backoff": "ga",
+    "postgresql-connector-for-copy-job": "ga",
+    "richer-real-time-dashboard-visuals": "ga",
+    "sharepoint-folders-in-copy-job": "ga",
+    "snowflake-read-only-cdc": "ga",
+    "spark-connector-for-sql-databases": "ga",
+    "spectral-core-fabric-migration": "ga",
+    "sql-cdc-custom-capture-names": "ga",
+    "telmai-data-reliability": "ga",
+    "warehouse-custom-sql-pools-and-the-sql-pool-statement-classifier": "ga",
+    "warehouse-operations-skill-sqldw-cli": "ga",
+    "mirroring-for-google-bigquery": "ga",
+    "migration-assistant-to-sql-database": "ga",
+    "warehouse-identity-columns": "ga",
+    "anonymous-data-access-for-fabric-apps": "preview",
+    "fabric-data-agents-evaluation-with-the-python-sdk": "preview",
+    "fabric-data-warehouse-mcp-server": "preview",
+    "powertable-billing-personas": "ga",
+    "real-time-dashboard-kpi-visualization": "ga",
+    "workspace-customer-managed-key-apis": "ga",
+    "data-source-routing-in-fabric-data-agents": "ga",
+    "sql-database-skills": "preview",
+    "build-agent-with-ai": "preview",
+    "capacity-overview-events-in-real-time-hub": "ga",
+    "fabric-runtime-2-0": "ga",
+    "modern-evaluation-engine-for-vnet-data-gateways": "preview",
+    "scheduled-user-data-functions": "preview",
+    "fabric-data-warehouse-gpu-query-acceleration": "preview",
+    "azure-event-hubs-source-workspace-identity-authentication": "preview",
+    "change-git-branch-with-contributor-role": "preview",
+    "fabric-cicd-tool-v1-2-0-new-bulk-publish-mode": "preview",
+    "investigator-insights-in-operations-agent": "preview",
+    "materialized-lake-view-refresh-features": "preview",
+    "microsoft-fabric-embed": "preview",
+    "real-time-dashboards-time-series-visualization": "preview",
+    "activator-rules-in-eventstream": "ga",
+    "copy-into-with-workspace-identity": "ga",
+    "data-driven-styling-and-map-improvements": "ga",
+    "eventstream-mqtt-connector": "ga",
+    "fabric-data-agent-integration-with-microsoft-copilot-studio": "ga",
+    "metadata-sync-support-for-delta-checkpoint-v2": "ga",
+    "set-alerts-from-anomaly-detector": "ga",
+    "change-event-streaming-in-sql-database-in-fabric": "preview",
+    "plan": "ga",
+    "ai-functions-multimodal-support": "preview",
+    "autoscaling-for-virtual-network-data-gateway": "preview",
+    "fabric-admin-apis": "preview",
+    "fabric-sku-estimator": "preview",
+    "oracle-database-cdc-source-connector-for-fabric-eventstream": "preview",
+    "refresh-sql-analytics-endpoint-activity": "preview",
+    "operations-agent-for-pipelines": "preview",
+    "ai-assisted-synapse-to-fabric-migration-skills": "preview",
+    "delegated-onelake-shortcuts": "preview",
+    "workspace-outbound-access-protection-for-azure-and-fabric-events": "preview",
+    "workspace-outbound-access-protection-for-real-time-intelligence": "preview",
+    "custom-ca-and-mtls-in-eventstream-connectors": "ga",
+    "dropped-warehouse-recovery": "ga",
+    "eventhouse-update-policies-with-accelerated-shortcuts": "ga",
+    "fabric-maps-tilesets": "ga",
+    "folders-in-eventhouse-tree": "ga",
+    "lakehouse-query-explorer": "ga",
+    "materialized-lake-views-analytics-and-insights": "ga",
+    "native-execution-engine-udfs-and-complex-types": "ga",
+    "onelake-item-size-reporting": "ga",
+    "onelake-storage-tiers-and-lifecycle-management": "ga",
+    "real-time-dashboard": "ga",
+    "resource-instance-rules-for-onelake-network-security-for-azure-services": "ga",
+    "spark-job-monitoring": "ga",
+    "usage-based-resource-estimations": "ga",
+    "bulk-copy-api-for-faster-ingestion": "preview",
+    "efficient-scaledown-for-spark-jobs": "preview",
+    "ci-cd-support-for-sql-analytics-endpoint": "preview",
+    "conditional-activity-retries-in-data-factory-pipelines": "preview",
+    "excel-to-delta-tables-with-shortcut-transformations": "preview",
+    "extended-auto-partition-support-in-copy-job-for-oracle-fabric-lakehouse-and-sap-hana": "preview",
+    "fabric-apps-backend-with-the-rayfin-sdk": "preview",
+    "improved-nl2sql-engine-for-fabric-data-agent": "preview",
+    "observability-for-fabric-data-agent-in-microsoft-foundry": "preview",
+    "pagination-support-for-eventstream-http-connector": "preview",
+    "time-travel-using-sql-analytics-endpoint": "preview",
+    "activator-as-business-events-publisher": "preview",
+    "alter-column-for-fabric-data-warehouse": "preview",
+    "approval-activity-in-data-factory-pipelines": "preview",
+    "configurable-data-retention-in-fabric-data-warehouse": "preview",
+    "create-ai-auto-description-for-semantic-models": "preview",
+    "custom-authorization-for-api-for-graphql": "preview",
+    "data-agent-support-for-eventhouse-functions-materialized-views-and-shortcuts": "preview",
+    "eventstream-workspace-monitoring": "preview",
+    "manage-failure-notifications-from-the-monitoring-hub-in-fabric": "preview",
+    "maven-support-in-fabric-environment": "preview",
+    "maxrolloverfiles-in-extended-event-sessions-using-azure-storage-blobs": "preview",
+    "onelake-catalog-search-api-mcp-and-cli-tools": "preview",
+    "resource-profiles-in-fabric-data-engineering": "preview",
+    "service-principal-support-for-fabric-data-agents": "preview",
+    "stream-mirrored-database-change-feeds-into-eventstreams": "preview",
+    "associate-an-identity-for-items": "preview",
+    "data-factory-in-fabric-connection-recency": "preview",
+    "data-factory-sharepoint-data-source-site-picker": "preview",
+    "data-protection-dspm-for-ai-for-fabric-copilots-and-data-agents": "preview",
+    "fabric-cli-in-azure-devops": "preview",
+    "fabric-migration-assessment-for-data-factory": "preview",
+    "lakehouse-auto-binding-in-git": "preview",
+    "max-vcores-limit-option-in-sql-databases": "preview",
+    "microsoft-ado-net-driver-for-fabric-data-engineering": "preview",
+    "automatic-index-compaction-in-sql-database": "preview",
+    "deltaflow-transformation-in-fabric-real-time-intelligence-s-eventstream": "preview",
+    "mcp-remote-servers-for-activator-and-eventhouse-in-real-time-intelligence": "preview",
+    "data-factory-mcp": "preview",
+    "advanced-edit-for-data-destination-queries-in-dataflow-gen2": "preview",
+    "alter-database-set-options-in-sql-database": "preview",
+    "data-factory-adaptive-performance-tuning": "preview",
+    "evaluate-power-query-programmatically": "preview",
+    "invoke-ssis-package-activity-in-data-factory-pipelines": "preview",
+    "fabric-iq-workload": "preview",
+    "ontology-item": "preview",
+    "mirroring-for-azure-database-for-mysql": "preview",
+    "recent-data-in-dataflow-gen2": "preview",
+    "zero-copy-access-to-onelake-data-in-azure-databricks": "preview",
+    "microsoft-odbc-driver": "preview",
+    "prebuilt-foundry-tools-in-fabric-preview": "preview",
+    "fabric-connection-inside-notebook": "preview",
+    "data-factory-on-premises-data-gateway-manual-update-option": "preview",
+    "azure-monitor-to-fabric-eventhouse": "preview",
+    "warehouse-data-clustering": "preview",
+    "sql-database-data-virtualization": "preview",
+    "mssql-extension-for-vs-code-fabric-integration": "preview",
+    "public-api-capabilities-for-dataflow-gen2-dataflows-in-fabric-data-factory": "preview",
+    "anomaly-detection": "preview",
+    "data-replication-from-lakehouse-with-delta-change-feed": "preview",
+    "upsert-to-delta-table-with-lakehouse-connector": "preview",
+    "item-history-in-fabric-capacity-metrics-app": "preview",
+    "jobinsight-diagnostics-library": "preview",
+    "partitioned-compute-for-dataflow-gen2": "preview",
+    "multiple-schema-inferencing-in-eventstream": "preview",
+    "pass-parameter-values-to-fabric-items": "preview",
+    "fabric-data-factory-upsert-table-action-in-the-lakehouse-connector": "preview",
+    "notebook-copilot-inline-code-completion": "preview",
+    "scalar-user-defined-functions-udfs": "preview",
+    "continuous-ingestion-from-azure-storage-to-eventhouse": "preview",
+    "openai-plugins-for-eventhouse": "preview",
+    "digital-twin-builder": "preview",
+    "public-parameter-values-to-refresh-a-dataflow-gen2": "preview",
+    "fabric-data-agent-integration-with-azure-ai-agent-service": "preview",
+    "folder-rest-api": "preview",
+    "load-fabric-onelake-data-in-excel": "preview",
+    "centralized-data-governance-in-the-onelake-catalog": "preview",
+    "copilot-in-fabric-is-available-worldwide": "preview",
+    "delta-column-mapping-in-the-sql-analytics-endpoint": "preview",
+    "lakehouse-support-for-git-integration-and-deployment-pipelines": "preview",
+    "notebook-debug-within-vscode-dev": "preview",
+    "rest-apis-for-connections-and-gateways": "preview",
+    "warehouse-source-control": "preview",
+    "workspace-monitoring": "preview"
+  },
+  "roadmap": {
+    "bfd0bc17-7dba-f011-bbd2-0022480a2ecf": {
+      "status": "planned",
+      "when": "Q2 2026"
+    },
+    "11fd2c23-e28c-ef11-ac21-00224804e9b4": {
+      "status": "planned",
+      "when": "Q2 2026"
+    },
+    "b99d1d6c-103f-f111-88b5-6045bd00f798": {
+      "status": "planned",
+      "when": "Q2 2026"
+    },
+    "be5a72e9-3c53-f111-bec7-6045bd00fc61": {
+      "status": "planned",
+      "when": "Q2 2026"
+    },
+    "39e50387-3c53-f111-bec7-6045bd00fc61": {
+      "status": "planned",
+      "when": "Q2 2026"
+    },
+    "92a6448b-20c5-f011-bbd3-6045bd00f9db": {
+      "status": "planned",
+      "when": "Q2 2026"
+    },
+    "ce1e0ca7-2070-f111-ab0d-6045bd0a886d": {
+      "status": "planned",
+      "when": "Q2 2026"
+    },
+    "bc53aecb-f0ba-f011-bbd3-000d3a3740cc": {
+      "status": "planned",
+      "when": "Q2 2026"
+    },
+    "bd4e72ca-f2ba-f011-bbd3-000d3a3740cc": {
+      "status": "planned",
+      "when": "Q2 2026"
+    },
+    "4b2b2d21-2eba-f011-bbd3-000d3a3740cc": {
+      "status": "planned",
+      "when": "Q2 2026"
+    },
+    "138f1e38-7d63-f111-a826-000d3a376137": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "46139b5a-c49d-f011-b41c-6045bd00f9db": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "e31334da-267e-f111-ab0f-6045bd00f798": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "34a3246d-5921-f011-9989-000d3a329ecb": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "34eb80a4-c49a-f011-b4cc-000d3a30273e": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "4d357606-ef9d-f011-b41c-000d3a30273e": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "6d0c6c98-1b32-f111-88b4-000d3a376137": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "b918794e-059e-f011-b41c-00224808fcf0": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "794f705f-21c5-f011-bbd3-6045bd00f9db": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "1a98d2aa-7bba-f011-bbd2-0022480a2ecf": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "b3262a41-1a40-f111-88b4-000d3a376c0f": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "6776491d-2170-f111-ab0d-6045bd0a886d": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "70f85dde-1a40-f111-88b4-000d3a376c0f": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "072d08ee-fd7e-f111-ab0f-6045bd00f798": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "6c71cf1a-007f-f111-ab0f-6045bd00f798": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "754bc857-509d-f011-b41c-6045bd00f9db": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "f8636911-7191-ef11-ac21-002248098a98": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "99108f89-076f-f011-bec2-00224804b6c3": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "24b8f3c2-c39d-f011-b41c-6045bd00f9db": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "96ce85f7-2101-f111-8406-000d3a36696c": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "57c0f1aa-2358-f111-bec7-6045bd00f798": {
+      "status": "planned",
+      "when": "Q3 2026"
+    },
+    "e326538e-d31f-f111-8341-6045bd0a8ec1": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "bd066fe5-adac-f111-aaab-7ced8d70ff57": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "74c64750-0a4f-f111-bec7-000d3a376137": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "df9398eb-fb68-f111-a826-6045bd0066ad": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "894a1ab7-bbcf-f111-a059-0022480a4ef9": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "dfb17dba-0d22-f011-998a-0022480939f0": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "cdc7d144-f9d6-ee11-9079-000d3a310f67": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "f3579085-8c20-f011-998a-0022480939f0": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "51ca432f-f39f-f111-b8db-000d3a5c7513": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "5db8bce1-2b43-f111-88b5-6045bd00fc61": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "7d974ea6-c7c3-f111-aaaf-70a8a5b194a9": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "11c809b6-6563-f111-a826-6045bd0a8ec1": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "b5227d15-874d-f111-bec7-002248085b3f": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "2aaf1457-96b0-f111-aaab-70a8a59cbbb7": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "4ffd1a22-b7bb-f111-aaad-000d3a373559": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "f151890c-74ed-f011-8544-000d3a33bffb": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "409987af-d649-f111-bec7-6045bd00f506": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "a9abe16a-7faf-f011-bbd3-000d3a3740cc": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "ba851f2d-d21f-f111-8341-6045bd0a8ec1": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "6cda5cd3-d31f-f111-8341-6045bd0a8ec1": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "e7abebd0-9aa5-f111-b8dd-6045bd0194ef": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "4b58794a-1de5-f111-84e8-6045bd0187f7": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "04b9f8e4-acac-f111-aaab-7ced8d70ff57": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "a037d13b-a84d-f111-bec6-000d3a376c0f": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "b0dea050-a0af-f111-aaab-70a8a59cb884": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "61963fc1-c6f0-f011-8407-000d3a3ac4a5": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "009295f2-84b6-f111-aaab-7ced8d70bb60": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "f0f360ab-3350-f111-bec7-6045bd00fc61": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "58e4e1b5-83c5-f011-bbd3-00224808fcf0": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "b3544bc9-afb7-f111-aaab-7ced8d70b853": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "49ca9d78-7cd1-f111-a059-0022480a4051": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "cde82016-24a6-f011-bbd3-000d3a5b0efa": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "be34d186-0cb9-f011-bbd3-6045bd05dd14": {
+      "status": "planned",
+      "when": "Q4 2026"
+    },
+    "add43c89-3350-f111-bec7-6045bd00fc61": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "fe489766-3350-f111-bec7-6045bd00fc61": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "c287226c-6ec2-f111-aaad-70a8a5b19412": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "02b2d2a5-ecc0-f011-bbd3-6045bd05dd14": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "34fee3ee-8e3f-f111-88b5-6045bd00f798": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "05972e72-b8bb-f111-aaad-000d3a373559": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "a1de82b7-b8bb-f111-aaad-000d3a373559": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "bb7de14c-ebb8-f011-bbd3-6045bd05dd14": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "54678565-fb68-f111-a826-6045bd0066ad": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "766d62fa-d63d-f111-88b5-6045bd0a8ec1": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "f4f6862a-e001-f111-8406-6045bd00f798": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "512eea0a-39bf-f011-bbd3-00224808fcf0": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "fbf626c8-726a-f111-a826-000d3a36696c": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "c300a8cf-863f-f111-88b5-6045bd00f798": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "37499ba5-5b21-f011-9989-000d3a5b0147": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "7f75427b-473d-f111-88b5-002248085b3f": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "895d2725-473d-f111-88b5-002248085b3f": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "46b875fc-433d-f111-88b5-002248085b3f": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "5cd4b9a0-1322-f011-998a-0022480939f0": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "71757b56-6bf2-f111-84e9-6045bd033c2e": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "385260b0-5b07-ef11-9f89-000d3a34b75c": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "45a4fc04-9ab3-f011-bbd3-000d3a30273e": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "d1fca7f4-6fc2-f111-aaad-70a8a5b194d8": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "76968352-9a41-f111-88b5-002248085b3f": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "22187e7b-a1af-f111-aaab-70a8a59cb884": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "294ed21d-9d41-f111-88b5-002248085b3f": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "704213db-f23f-f111-88b5-6045bd00f798": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "8718f950-76b0-f111-aaab-70a8a59cb855": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "f5495e72-de01-f111-8406-6045bd00f798": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "a697c5aa-c99c-f111-b8db-6045bd02b37f": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "714d2deb-263e-f111-88b5-6045bd0066ad": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "6c5877d9-d6de-f111-84e8-00224809fcb6": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "e943c699-fca0-f111-b8db-000d3a3ad657": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "b7e155c6-94bf-f011-bbd3-000d3a5b0efa": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "c5a0b4cb-322e-f111-88b4-000d3a376137": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "97387551-49e6-f111-84e7-e4fade55d2a0": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "9696e3bc-49e6-f111-84e7-e4fade55d2a0": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "4739d37b-41e7-f111-84e7-e4fade55d2a0": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "6457e054-8d3f-f111-88b5-6045bd00f798": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "eb22e174-8e3f-f111-88b5-6045bd00f798": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "8790f16d-f23f-f111-88b5-6045bd00f798": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "a5261925-3edd-f111-84e8-00224809fcb6": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "e4bba09b-d6de-f111-84e8-00224809fcb6": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "658230d9-d7de-f111-84e8-00224809fcb6": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "5c93448a-d7de-f111-84e8-00224809fcb6": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "aa858b30-d73d-f111-88b5-6045bd0a8ec1": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "dd026247-931f-f011-998a-0022480939f0": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "2a543dc3-74db-f011-8544-000d3a3740cc": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "61e4ab87-eeb1-f111-aaab-70a8a59cbac4": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "89223235-516f-f111-ab0d-6045bd006301": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "0133b7a1-b6bb-f111-aaad-000d3a373559": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "8d8565f4-b5bb-f111-aaad-000d3a373559": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "7c2e515a-b6bb-f111-aaad-000d3a373559": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "a3c892bc-d7b2-f111-aaab-70a8a59cbac4": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "4121c862-f89f-f111-b8db-000d3a3adc9b": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "34631b0a-c065-f111-a826-6045bd00fc61": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "f661c4f7-8d3f-f111-88b5-6045bd00f798": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "17ed2f32-8e3f-f111-88b5-6045bd00f798": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "ce7f2f21-9421-f011-9989-000d3a302e4a": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "e8617575-b7bb-f111-aaad-000d3a373559": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "10dd8c0b-afb0-f111-aaab-70a8a59cbb0e": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "71469140-3550-f111-bec7-6045bd00fc61": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "9185ea8e-342e-f111-88b4-000d3a376137": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "403b7b13-0ca4-f011-bbd3-000d3a5b0efa": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "e240d768-fc21-f011-998a-0022480939f0": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "7c18efd5-e4c0-f011-bbd3-000d3a5b0efa": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "50f83e60-1f40-f111-88b5-000d3a376137": {
+      "status": "planned",
+      "when": "Q2 2027"
+    },
+    "3253d652-cf9c-f111-b8db-6045bd02b37f": {
+      "status": "planned",
+      "when": "Q2 2027"
+    },
+    "75004e12-2158-f111-bec7-6045bd00f798": {
+      "status": "planned",
+      "when": "Q2 2027"
+    },
+    "761be85d-2358-f111-bec7-6045bd00f798": {
+      "status": "planned",
+      "when": "Q2 2027"
+    },
+    "119b19a6-70ed-f111-84e7-e4fade55d2b0": {
+      "status": "planned",
+      "when": "Q2 2027"
+    },
+    "8a059230-3855-f111-bec7-000d3a36696c": {
+      "status": "planned",
+      "when": "Q2 2027"
+    },
+    "419cfd8b-face-f011-bbd3-000d3a30273e": {
+      "status": "planned",
+      "when": "Q2 2027"
+    },
+    "e15d3bcf-0db6-f111-aaab-7ced8d70bf41": {
+      "status": "planned",
+      "when": "Q3 2027"
+    },
+    "ef14c40e-0a6f-f011-bec2-00224804b6c3": {
+      "status": "planned",
+      "when": "Q4 2027"
+    },
+    "c13c3e13-0d22-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q2 2027"
+    },
+    "c6846700-9e3e-f111-88b5-6045bd0066ad": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "ee5af75d-3f4a-f111-bec7-002248085b3f": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "5952a1c1-60b0-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "8e73b44d-97b0-f111-aaab-70a8a59cbbb7": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "df66c8a5-d46f-f111-ab0d-000d3a376137": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "23d35747-b3ac-f111-aaab-70a8a5af0ad7": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "7ae96023-9ddf-f111-84e8-00224809f154": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "98a73759-e13c-f111-88b5-6045bd00fc61": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "f17f97e3-70c2-f111-aaad-70a8a5b194d8": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "1f2fe2c0-3535-f111-88b3-000d3a376c0f": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "8ea01c69-98a1-f111-b8db-0022480b837b": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "9cc12116-6ec2-f111-aaad-70a8a5b194d8": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "7a722b30-6dc2-f111-aaad-70a8a5b194d8": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "2650603c-6fc2-f111-aaad-70a8a5b194d8": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "2f052713-3235-f111-88b4-6045bd006301": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "5bcae213-57d1-f111-a059-0022480a4ef9": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "fbee65ff-2b8b-f111-ab0f-6045bd03ee11": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "e5e1c2f8-e640-f111-88b5-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "6c82e242-97c6-f111-aaad-000d3a5983ef": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "997c6d53-51ad-f111-aaab-6045bd041c54": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "afcd2c3d-5bb2-f111-aaab-70a8a5afd4dd": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "15b7fc3d-d31f-f111-8341-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "bd904fac-c7b2-f111-aaab-70a8a59cb78c": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "29a59504-db74-f111-ab0f-002248085b3f": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "63bc9274-98eb-f111-84e7-e4fade55d2f2": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "25d26f63-36b3-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "9bfc47ce-094d-f111-bec7-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "bfd72f56-e13c-f111-88b5-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "36015cfc-2bb4-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "f5e0f66e-63e4-f111-84e8-6045bd018eb6": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "0ba89ee5-81b3-f111-aaab-70a8a59cbac4": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "9f3c0884-71c2-f111-aaad-70a8a5b194d8": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "aceeae17-dfb8-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "233c01f6-ba72-f111-ab0f-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "edb33b5b-7f5d-f011-bec2-0022480939f0": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "2d60a7e8-b555-f011-877a-00224804ca88": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "d327a257-51ad-f111-aaab-6045bd041d32": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "ce1edca4-aa9f-f111-b8db-000d3a3ad8c1": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "744ac485-321d-f011-9989-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "f1adc9fb-31a7-f111-b8dd-6045bd019a0d": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "ddd81a72-da3d-f111-88b5-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "681eef41-b566-f111-a826-6045bd0066ad": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "1ded8037-31a7-f111-b8dd-6045bd019a0d": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "e6507870-5896-f111-8075-70a8a5aeeb54": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "ca270588-652c-f111-88b4-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "b5dc26c3-899a-f111-b8db-6045bd02b37f": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "dc8a0aee-e3c0-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "7d228f84-97b0-f111-aaab-70a8a59cb3e2": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "4a7a41b4-e2c0-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "0629b688-97b0-f111-aaab-70a8a59cba86": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "853c11fa-d11f-f111-8341-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "79c8ba5e-fd3c-f111-88b5-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "befaeef2-736a-f111-a826-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "0ba4b543-d83d-f111-88b5-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "aa94dc1e-14b9-f011-bbd2-0022480a2ecf": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "30f3ad4a-423d-f111-88b5-002248085b3f": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "71ffb0dc-c99a-f011-b4cc-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "07513d58-4161-f111-a826-6045bd00fc61": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "a42a4baf-483d-f111-88b5-002248085b3f": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "8afe9065-0c74-f111-ab0f-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "5f0a14b7-1d3c-f111-88b5-002248085b3f": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "e54c5e9c-8f3f-f111-88b5-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "e9e7c616-d289-f111-ab0f-6045bd03e6d8": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "429662c3-a361-f011-bec1-000d3a35e553": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "8640c298-fc68-f111-a826-6045bd0066ad": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "821da45a-199c-f111-b8db-6045bd02b7d4": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "fa80d3f3-0e98-f111-8075-70a8a5aee129": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "97d41049-3e9b-f111-b8db-6045bd02b663": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "f98cc7d2-5834-f111-88b4-6045bd00f506": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "5f7283fd-e03c-f111-88b5-6045bd00fc61": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "8ed33294-5a38-f111-88b5-6045bd00fc61": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "040fd657-b2a8-f111-b8dd-6045bd019dcf": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "603ac87e-3135-f111-88b4-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "2d795c03-a033-f111-88b4-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "78a9449f-c85e-f111-a826-000d3a366c85": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "478cfce8-9633-f111-88b4-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "d1f84414-4621-f011-998a-000d3a341dd9": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "eed6fd49-4461-f111-a826-000d3a376137": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "57d40a9a-3335-f111-88b4-6045bd00fc61": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "9209ff64-9633-f111-88b4-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "e3d18480-b4a8-f111-b8dd-6045bd019f33": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "35473b7a-e33c-f111-88b5-6045bd00fc61": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "f8f739d4-b850-f111-bec7-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "389a9a25-5ca2-f111-b8db-000d3a3ad841": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "ac18ff0a-9f06-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "14254506-0f3f-f111-88b5-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "d069ec35-02a1-f111-b8db-000d3a3ad657": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "725ed67e-0495-f011-b4cc-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "b18efefe-e55a-f111-bec7-6045bd006301": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "735659bf-146f-f111-ab0d-000d3a376137": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "71a7bef8-b766-f111-a826-6045bd0066ad": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "7351cde9-979a-f111-b8db-6045bd02b667": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "28c0d541-e64c-ef11-a317-0022480abf3c": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "a144449e-0780-f111-ab0f-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "4c1e5d6a-ff3f-f111-88b5-002248085b3f": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "452a8734-da3d-f111-88b5-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "c8df0463-d93d-f111-88b5-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "4ec67f5b-2c82-f111-ab0f-002248085b3f": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "ddb75e86-23a6-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "bf0b473d-cb3d-f111-88b5-6045bd0066ad": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "3aac4279-ca3d-f111-88b5-6045bd0066ad": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "816ee551-33a5-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "60246c0e-762f-f011-8c4d-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "a6aadfd9-4924-f011-8c4d-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "b682daa3-eeb0-f111-aaab-70a8a59cba8f": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "7ec29e0d-ad9d-f111-b8db-6045bd02b667": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "d2e07536-32b3-f011-bbd3-00224808fcf0": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "69db5ef2-7f01-f111-8406-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "ac3295f6-95ba-f011-bbd3-00224808fcf0": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "90151c44-1db1-f111-aaab-70a8a59cbbb7": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "a59cad5e-ddb8-f011-bbd3-6045bd05dd14": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "fb80b772-83ac-f111-aaab-6045bd04129f": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "1815358b-2a70-f111-ab0d-000d3a5b007c": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "78dc21fc-7420-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "6693ef43-ee7e-f111-ab0f-000d3a5a7aa2": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "d573bd24-ee7e-f111-ab0f-6045bd08179b": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "75a4fb7b-8452-f111-bec6-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "79538350-662c-f111-88b4-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "50289248-632c-f111-88b4-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "72fd68d2-642c-f111-88b4-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "c5945cb2-662c-f111-88b4-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "44beb659-642c-f111-88b4-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "b6d8618b-08a2-f111-b8db-000d3a3ad591": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "d7c986cd-1322-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "b1a70168-24a6-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "dc64604a-d948-f111-bec7-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "4dc5810b-2040-f111-88b5-6045bd0066ad": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "e45e0d20-dfb8-f011-bbd3-0022480b30e4": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "a5e3a618-146f-f111-ab0d-000d3a376137": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "c5b062b1-b8e6-4319-af42-c9369ccd032a": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "61b44f7d-5163-f111-a826-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "e64919b9-5163-f111-a826-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "5c4c10cd-5063-f111-a826-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "10e2a1c0-d664-f111-a826-000d3a5a7aa2": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "194d37ea-2aa6-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "4ec2618a-d849-f111-bec7-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "efd5c877-8f3f-f111-88b5-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "174dbee0-534a-f111-bec7-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "2774e8e2-ed5a-f111-bec7-000d3a376137": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "e52b1f9e-3e40-f111-88b4-000d3a308b7b": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "47f596b1-8d9a-f111-b8db-6045bd02b48d": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "c3efddcb-c0fb-f011-8406-000d3a376137": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "675ce012-f144-f111-88b5-6045bd006301": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "6c647278-de7f-f111-ab0f-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "385d42a4-419b-f111-b8db-6045bd02b663": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "a83463e5-6038-f111-88b5-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "b280a60f-4e9b-f111-b8db-6045bd02b663": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "c899806a-4e9b-f111-b8db-6045bd02b663": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "9f5f0427-5b38-f111-88b5-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "6b398705-1970-f111-ab0d-000d3a376137": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "2dae2810-6cb7-f111-aaab-7ced8d70bf41": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "d0437aab-da3d-f111-88b5-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "02c73718-e24a-f111-bec7-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "0733b6d7-0440-f111-88b5-002248085b3f": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "c418b243-333f-f111-88b5-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "af276605-e9b8-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "123d1b43-24a6-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "953fb7bc-2ca6-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "97bef576-3550-f111-bec7-6045bd00fc61": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "e75dc0ae-3722-f011-9989-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "84b3f55d-5e96-f111-8075-70a8a5aeeb54": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "d71ecbb9-9b41-f111-88b5-002248085b3f": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "3665d185-5b43-f111-88b5-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "3ee3efc1-4641-f111-88b5-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "136ee5c3-d63d-f111-88b5-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "f4c0ce02-2e61-f011-bec2-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "83351219-da49-f111-bec7-000d3a5b0273": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "f52bbc7f-0fb1-f111-aaab-70a8a59cbbb7": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "8b284de2-eb5a-f111-bec7-000d3a376137": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "246e8c98-903f-f111-88b5-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "1091ba5c-d78a-f111-ab0f-6045bd03ee11": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "767f61ff-f13f-f111-88b5-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "53a8b940-263e-f111-88b5-6045bd0066ad": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "c0831fd2-0a03-f111-8406-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "d52b1f9e-3e40-f111-88b4-000d3a308b7b": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "ccbc18bb-0b03-f111-8406-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "e7ec864d-0a03-f111-8406-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "18c74921-f1ce-f011-bbd3-6045bd00f9db": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "53e80eeb-efce-f011-bbd3-6045bd00f9db": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "ffd42d88-e631-f111-88b3-000d3a376c0f": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "3e080e94-cd53-f111-bec7-6045bd0066ad": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "d5aeaf0b-2701-f111-8406-000d3a376137": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "11114dc9-41ba-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "be6cef7e-4597-f011-b4cc-6045bd00f9db": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "efc9cb1a-4597-f011-b4cc-6045bd00f9db": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "a1bbb828-e731-f111-88b3-000d3a376c0f": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "c2142195-8d3f-f111-88b5-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "c70db653-4d92-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "9493500e-e1ce-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "d58f4693-ca80-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "d96c5a85-a200-f111-8406-000d3a376c0f": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "db90d1e4-cbf0-f011-8407-002248096d54": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "b693a00d-5eb0-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "9d8a208b-5eb0-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "d1728a35-5ef1-f011-8406-6045bd026004": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "5f825c8c-6021-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "8943d03e-433d-f111-88b5-002248085b3f": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "809be74d-1c32-f111-88b4-000d3a376137": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "c4e7283e-6821-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "d9063ae9-1c32-f111-88b4-000d3a376137": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "dbee8e7c-c29a-f011-b4cc-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "f00fb079-0b06-f111-8406-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "9d7d9b3d-0d77-f011-b4cb-000d3a329ecb": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "defc6e3d-9533-f111-88b4-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "40ff3bb4-e631-f111-88b4-6045bd00fc61": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "d5fe9cea-e731-f111-88b4-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "121655f6-1144-f111-88b5-000d3a5b0273": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "9da9331f-5629-f111-8341-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "48ffc4ba-fa13-f111-8406-002248085b3f": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "e48e6300-9a33-f111-88b4-6045bd00fc61": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "4833aefd-cc53-f111-bec7-6045bd0066ad": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "fe5f1d37-f13f-f111-88b5-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "1dbe5728-0aa4-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "bf9882f5-2c93-ef11-ac21-0022480ad80e": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "10d5069c-5df1-f011-8406-6045bd026004": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "e2e8767a-5df1-f011-8406-6045bd026004": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "2f67bbdd-cda4-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "d153a715-e29d-f011-b41c-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "ba53be36-59b0-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "aac8c150-b4b9-f011-bbd2-0022480a2ecf": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "e7719142-2202-f111-8406-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "ad7276d3-2202-f111-8406-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "a23feddf-2302-f111-8406-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "2365a2ad-2302-f111-8406-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "3fc4034c-2302-f111-8406-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "fc241721-2402-f111-8406-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "bf4b5edc-820b-f111-8406-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "766c85a9-a100-f111-8406-000d3a376c0f": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "f152e5fd-1fbf-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "399f07f8-96ba-f011-bbd3-00224808fcf0": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "b8bed2a5-5943-f111-88b5-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "74116db5-95ba-f011-bbd3-00224808fcf0": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "49834652-a41b-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "9b0e4fae-ecb8-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "76396892-86db-f011-8544-000d3a3b0571": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "4493d060-d848-f111-bec7-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "7d8ccddd-a1f0-f011-8406-6045bd026004": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "a7e979a9-d11f-f111-8341-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "6a3dbbe1-9d00-f111-8406-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "83266d3d-873f-f111-88b5-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "e5bc7caf-294e-f111-bec7-000d3a376137": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "a90a75b3-6753-f111-bec7-6045bd0066ad": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "7ebaa322-593f-f111-88b5-6045bd0066ad": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "850cf325-573f-f111-88b5-6045bd0066ad": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "dbfb5522-a703-f111-8406-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "38e581bb-4541-f111-88b5-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "3039617f-f9f5-f011-8406-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "d0e74e09-322e-f111-88b4-000d3a376137": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "c57ad776-e3b8-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "c265c7b8-09b9-f011-bbd3-6045bd00f9db": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "5d44c899-f7d1-f011-bbd3-00224808fcf0": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "5446bfac-7c90-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "e48ce514-09b9-f011-bbd3-000d3a5972d8": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "5616e2fd-bd49-f111-bec6-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "6ebbadfc-1dc5-f011-bbd3-6045bd00f9db": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "a5e7e388-2eba-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "a89ad580-f7bb-f011-bbd2-0022480a2ecf": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "143d1e3b-84bb-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "ce75a77c-88ba-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "db16cf39-2cb4-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "d05b40b6-77b3-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "a1ffca4a-6cb9-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "2241e980-2402-f111-8406-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "fa9df8b5-f6bb-f011-bbd2-0022480a2ecf": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "1006b113-9eba-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "c897392a-504e-f111-bec7-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "e586fbe4-1b02-f111-8406-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "89eb68a0-263e-f111-88b5-6045bd0066ad": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "d6e09340-c39d-f011-b41c-6045bd00f9db": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "fb27d618-16b1-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "da6082f1-1a9e-f011-b41c-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "422e1a3d-056f-f011-bec2-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "ecdec705-121b-f011-9989-6045bd03a542": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "1970e369-b3d6-f011-8544-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "d9ba17dc-d73d-f111-88b5-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "6c8b596e-0c71-f011-bec2-000d3a329ecb": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "1bfc0233-f9ce-f011-bbd3-0022480a2ecf": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "92bffcc0-bf04-f111-8406-6045bd0066ad": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "5a776051-c004-f111-8406-6045bd0066ad": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "b126ea44-39d5-f011-8544-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "d6f8f431-d3b5-f011-bbd2-0022480a2ecf": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "653e4f5f-d01f-f111-8341-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "3e7a7252-d11f-f111-8341-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "b1f0bc28-efba-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "511823c2-744d-f111-bec7-002248085b3f": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "19c79bf9-a6ec-f011-8544-002248096d54": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "9c1813a3-c43e-f111-88b5-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "8cdaf195-c4c4-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "ffb33b61-f380-f111-ab0f-6045bd00f506": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "a01bdd91-f480-f111-ab0f-6045bd00f506": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "aa43ab07-d11f-f111-8341-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "ec2baae9-c33e-f111-88b5-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "4eb2c1c2-41c4-f011-bbd3-6045bd00f9db": {
+      "status": "shipped",
+      "when": "Q2 2026"
+    },
+    "3a1e1a9b-1b12-f111-8406-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "ea64bc96-e805-f111-8406-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "397e4a71-ccf0-f011-8407-002248096d54": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "d9f40f14-f401-f111-8406-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "6b0c4600-6823-f011-8c4e-0022480939f0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "5fa7544e-c4c3-f011-bbd3-00224808fcf0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "c877e5fa-edb8-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "92e9ba56-9111-f111-8406-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "80494e4a-37bb-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "937c1656-05c2-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "8b17d0f4-2022-f011-8c4c-6045bd0555b7": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "ecfde9a1-a36b-f011-bec2-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "4ec0e5ee-2a22-f011-9989-6045bd030c4d": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "e6033a7e-029d-f011-b41c-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "ec4d989c-6921-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "91c99409-c19a-f011-b4cc-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "dca3a694-cb9a-f011-b4cc-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "167921c5-bf9a-f011-b4cc-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "bfdf06d7-6166-ef11-bfe3-0022480abf3c": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "a225ef78-02b9-f011-bbd3-6045bd05dd14": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "2e298f0f-3801-f111-8406-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "504f8364-4a24-f011-8c4d-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "7430b6f3-0cb8-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "2d29074d-f71a-f011-998a-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "ade0ee30-9220-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "7416faf1-32f6-f011-8406-6045bd0066ad": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "4f110cb5-98b3-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "8f1fd31b-3f21-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "374e4837-9ab3-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "5c4c956a-9ab3-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "b142ccd3-3f21-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "ed90fa62-4321-f011-9989-6045bd030c4d": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "77ade6da-4421-f011-9989-6045bd030c4d": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "2836ba07-98b3-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "4107059d-9220-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "d8e9db43-99b3-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "f6e9a495-4321-f011-9989-6045bd030c4d": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "08c6dc13-08a4-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "a88ab2ee-cbd4-ef11-8eea-0022480ad80e": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "e5da3598-2ca6-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "9c3c2e19-c5c3-f011-bbd3-00224808fcf0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "f84f82d7-1816-f011-998a-6045bd06bb0b": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "6e475f46-09a4-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "42a4721c-2aa6-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "3876cd93-2aa6-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "6baa61eb-29a6-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "383587b8-2aa6-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "f02ba56e-8492-ef11-ac21-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "4a26c768-1ea4-f011-bbd3-6045bd00f9db": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "02df17af-6fb8-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "dd18e6e7-6fbb-f011-bbd3-6045bd00f9db": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "4c239f36-96ba-f011-bbd3-6045bd05dd14": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "eeae4859-c029-f011-8c4e-0022480939f0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "35a5688b-91ba-f011-bbd3-00224808fcf0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "5d62411a-20db-f011-8544-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "3bf3fb7e-b5b9-f011-bbd2-0022480a2ecf": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "84cab79e-89ba-f011-bbd3-6045bd05dd14": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "ce38d70a-e401-f111-8406-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "153fef79-95ba-f011-bbd3-6045bd05dd14": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "2ffb8c93-29bb-f011-bbd3-6045bd00f9db": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "25c46393-1fbf-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "d9e7840d-67f0-f011-8406-6045bd026004": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "86a39e25-2f62-f011-bec2-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "1575ebb1-8af4-f011-8406-000d3a376137": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "d569f830-2abb-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "56c93a41-95ba-f011-bbd3-00224808fcf0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "5c4ed978-98ba-f011-bbd3-00224808fcf0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "2ff1693f-85ba-f011-bbd3-6045bd00f9db": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "7946a34c-8d00-f111-8406-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "58bab3d6-4e01-f111-8406-000d3a376137": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "ab5d87c7-f86e-f011-bec3-0022480939f0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "2b64b096-5eb3-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "fbc4cae9-0693-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "0b5b5933-5ac0-f011-bbd3-6045bd05dd14": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "d77c56b0-21b0-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "fcac4983-f212-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "aba77a52-20b0-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "bf2b19e2-2c22-f011-9989-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "875584c6-23b4-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "af1fcea0-05c2-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "9e8228c5-f994-ef11-8a6a-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "d838b85d-e1b2-f011-bbd2-0022480a2ecf": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "e1e96015-25b6-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "dfb57116-0cbc-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "c2dd0925-05bc-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "77907be1-4fb9-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "521a7203-3ebf-f011-bbd3-00224808fcf0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "0d95b212-e2b8-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "30cf803d-ab7e-f011-b4cc-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "af0622f7-13be-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "06d40912-0c02-f111-8406-6045bd00fc61": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "57d46f23-e1b8-f011-bbd3-000d3a366ca0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "37c7467d-2501-f111-8406-000d3a376137": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "5122feaa-f421-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "03cee1d1-fd21-f011-9989-6045bd06bb0b": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "78b6ff36-22f3-f011-8407-000d3a33bffb": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "71f7af86-d2b8-f011-bbd3-00224808fcf0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "c65a74e8-f421-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "43353ff1-04c2-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "62fd9c61-06c2-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "cda45361-58b3-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "aabe7b0e-5020-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "09bbedaf-e800-f111-8406-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "a328d155-cf01-f111-8406-6045bd0a8ec1": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "7ff0d0de-5020-f011-9989-6045bd030c4d": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "60638d9d-68d1-f011-bbd3-00224808fcf0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "75ddcecb-b0a8-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "8ce7d723-fdb8-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "be7227c8-6d24-f011-8c4d-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "b9cdb593-9fbb-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "3e495edc-9dba-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "b5548630-c4bb-f011-bbd3-6045bd00f9db": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "e3b77c88-c4bb-f011-bbd3-6045bd00f9db": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "98f36dfc-eba9-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "052d34f1-22a6-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "1eb78e87-5221-f011-8c4c-000d3a5c9fe1": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "0a6f3f61-199e-f011-b41c-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "a5ecd396-14b1-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "1edadc5a-026f-f011-bec2-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "fd135b6a-fc9a-f011-b4cc-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "be21e5f9-7dba-f011-bbd2-0022480a2ecf": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "26fa1ede-3e23-f011-8c4d-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "9c64d5e2-fdce-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "5c1d6f03-7320-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "ff9764d8-9e00-f111-8406-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "1e748b92-d2fa-ee11-a1ff-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "267b969a-e3d9-f011-8544-0022480a2ecf": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "6aa6c918-e3b8-f011-bbd3-6045bd05dd14": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "4660613a-9d00-f111-8406-6045bd0a886d": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "6946f1ec-7a74-f011-bec3-0022480939f0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "c310a3bc-ee22-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "3ed3d63a-6eb8-f011-bbd3-00224808fcf0": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "15ce2a2c-c6c4-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "93425130-8100-f111-8406-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "a55e652b-91b3-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "4c64d677-d1b5-f011-bbd2-0022480a2ecf": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "5390b772-41c4-f011-bbd3-6045bd00f9db": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "68563b95-25a4-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "ff58d457-f3b8-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "c0f2ed53-f2b8-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "ad51ac7c-e520-f011-9989-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "743b7ba3-dc01-f111-8406-6045bd00f798": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "804e3217-9521-f011-9989-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "c49f9680-33b3-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "8b400811-8400-f111-8406-000d3a36696c": {
+      "status": "shipped",
+      "when": "Q1 2026"
+    },
+    "f12482a4-e7bf-f011-bbd3-6045bd05dd14": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "9f3e8191-53b3-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "b43787b0-0eb1-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "8f28de71-0eb1-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "ab01c7d9-92ba-f011-bbd3-00224808fcf0": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "0227ebbc-9f1b-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "5d4dfe86-26a5-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "6cc920bf-d89e-f011-b41c-6045bd05dd14": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "57ee901c-1bb5-f011-bbd3-000d3a366ca0": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "03a9bc58-5fb0-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "26450555-49b3-f011-bbd2-0022480a2ecf": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "b6fd3d47-7fa7-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "f0a40ab7-0972-f011-bec3-00224802d8fd": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "89d671fa-8c20-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "fab08e48-e11b-f011-998a-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "1258ff8c-c09a-f011-b4cc-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "1670c585-c19a-f011-b4cc-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "13725833-bb9a-f011-b4cc-0022480b30e4": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "f9d01fc9-b79a-f011-b4cc-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "ee445270-cc9a-f011-b4cc-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "e1d73f32-b99a-f011-b4cc-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "3ade39a2-6821-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "049d5744-c59a-f011-b4cc-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "9b42191b-fb9c-f011-b41c-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "5706d64b-9721-f011-9989-6045bd096807": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "34d3c0cd-ca90-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "216667c8-3e68-f011-bec3-000d3a329ecb": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "d8b8c72e-7f82-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "1e89879f-5a21-f011-9989-000d3a5b0147": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "11e6c855-b090-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "9f97e0b6-99b3-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "d33a4d87-58b6-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "663a3600-e21b-f011-998a-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "e5867f80-8897-f011-b4cc-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "b2e2f16c-a97e-f011-b4cc-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "13096836-b77e-f011-b4cc-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "628783c0-c4d4-ef11-8eea-0022480ad80e": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "6a1c65e6-c4d4-ef11-8eea-0022480ad80e": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "1612c1b8-eb22-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "b1c46b53-f390-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "6ff574e2-b5b9-f011-bbd2-0022480a2ecf": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "7275a5ad-93ba-f011-bbd3-00224808fcf0": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "0781625c-21ba-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "cbcd7d3a-572f-f011-8c4e-0022480939f0": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "b55b5022-229e-f011-b41c-00224808fcf0": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "81643458-b721-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "97cad90e-ba5d-f011-bec1-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "467aabb6-8897-f011-b4cc-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "62789c47-9a82-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "823bcd14-04c2-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "8bc8911e-a461-f011-bec1-000d3a35e553": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "6fffac4b-d2fa-ee11-a1ff-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "d9761ec0-04c2-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "274b528d-5907-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "29ba43dd-ec21-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "9484955e-569d-f011-b41c-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "06b04c89-569d-f011-b41c-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "72b4e006-fd55-f011-877a-00224804ca88": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "d67fb797-009b-f011-b4cc-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "878ac7c1-a461-f011-bec1-000d3a35e553": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "13f1b373-04c2-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "d7638308-5020-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "a5931131-7020-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "d41ff5cc-3f46-f011-8779-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "b632b753-9a1f-f011-9989-000d3a329ecb": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "74045e2c-30ba-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "f90da208-3d8f-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "65cd5ddb-28a8-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "56a6595c-7532-f011-8c4e-0022480939f0": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "19e9105a-eba9-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "e3bc5737-fbb8-f011-bbd3-000d3a5b0efa": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "fd5af9a9-21c5-f011-bbd3-6045bd00f9db": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "e33b0ce3-2fba-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "52d118fc-14f3-ef11-be21-00224806b5e1": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "c029fe93-ba5d-f011-bec1-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "22864ab2-51a4-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "f282e269-15be-f011-bbd3-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "5075a5ad-93ba-f011-bbd3-00224808fcf0": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "ab8fc46b-42c4-f011-bbd3-6045bd00f9db": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "11be4ad2-c1b9-f011-bbd3-6045bd05dd14": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "c39f77e9-7d57-f011-877a-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q4 2025"
+    },
+    "c638bc4d-6f5e-f011-bec2-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "c9992756-086f-f011-bec2-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "f9487714-096f-f011-bec2-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "f05720bb-8a06-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "6b49ee02-1932-f011-8c4e-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "bc4db3eb-ed23-f011-8c4d-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "077c2224-b47e-f011-b4cc-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "0fcf93b5-8d20-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "303d924a-8d20-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "7fa0c00a-ad98-ef11-8a6a-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "acf66e0e-f821-f011-9989-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "9b6904f3-5f21-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "60bbee84-5e21-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "096743c8-3f07-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "4d25c195-3f07-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "1b76b45c-3922-f011-9989-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "403e7c7b-6821-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "08d5ee47-6a21-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "2b2a6a86-7532-f011-8c4d-6045bd030c4d": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "f216721c-7532-f011-8c4d-6045bd030c4d": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "85e052f5-6821-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "96d3bf2a-6921-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "73928fca-7532-f011-8c4d-6045bd030c4d": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "a18ba874-fa21-f011-9989-6045bd06bb0b": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "3384cd31-6a83-f011-b4cc-000d3a30273e": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "fdb2922d-4b24-f011-8c4d-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "9e6a5f0c-b7d4-ef11-8eea-0022480ad80e": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "e1155791-5721-f011-9989-000d3a329ecb": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "a5d1415d-5c21-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "bb46c2fe-5a21-f011-9989-000d3a5b0147": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "225c27e6-5721-f011-9989-000d3a329ecb": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "3c280916-5321-f011-8c4c-000d3a5c9fe1": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "5dc82151-6921-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "26739be5-5821-f011-9989-000d3a329ecb": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "2a69c172-f821-f011-9989-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "8585898f-026f-f011-bec2-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "0dc39b62-5621-f011-9989-000d3a329ecb": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "de61694f-5821-f011-9989-000d3a329ecb": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "c4d21eae-7320-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "26af2807-a01b-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "e53ea767-5a21-f011-9989-000d3a329ecb": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "3e4859a0-9c20-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "5aa45afb-ac90-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "930baaa2-4521-f011-998a-000d3a341dd9": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "c5823840-3f21-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "0912c593-ad90-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "2f295c52-4221-f011-9989-6045bd030c4d": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "fd98de79-3f21-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "f9b1c2d4-4521-f011-998a-000d3a341dd9": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "b9a3f371-3e21-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "f4bb1ee7-f621-f011-9989-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "f0c20973-f412-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "aa67c070-3e22-f011-998a-00224809ba60": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "a7762e6d-b555-f011-877a-00224804ca88": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "f8490283-102d-f011-8c4e-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "a7f59d33-b3d4-ef11-8eea-0022480ad80e": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "e2ba111b-1441-f011-b4ca-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "94e9567f-1541-f011-b4cb-6045bd030c4d": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "f43570c1-1141-f011-b4ca-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "5d0bf9bd-bc29-f011-8c4e-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "0fc35ee9-1241-f011-b4ca-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "78bd9572-bb29-f011-8c4e-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "54d9c519-8c06-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "608d20dd-a31b-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "c38385ff-ce24-f011-8c4e-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "757a16ef-dc94-ef11-8a6a-002248098a98": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "637716a7-a41b-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "053c13db-53b3-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "a090fbc0-3571-f011-bec3-00224809ba60": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "3903b8a6-d637-f011-8c4e-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "bd35ecc1-4880-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "7086191a-4e20-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "b502af0d-6d63-f011-bec2-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "a2562580-fd21-f011-9989-6045bd06bb0b": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "017899b7-ec21-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "61dd158c-ec21-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "97887aab-f221-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "47788cdd-f321-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "bfaf01f7-b652-f011-877a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "995d66e7-0422-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "773dc722-f421-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "2218d20b-5321-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "218081a2-3871-f011-bec2-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "b03de64d-6e20-f011-998a-000d3a341dd9": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "9e815d56-7c90-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "4e35a12f-5092-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "80d82af8-7874-f011-bec3-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "7dffc9c9-f203-ef11-a1fd-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "788fc62e-7d57-f011-877a-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "43047daa-3471-f011-bec3-00224809ba60": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "635cb2b6-6324-f011-8c4d-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "7c7676a3-1b06-ef11-9f89-000d3a36eea4": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "f57885b0-c6d4-ef11-8eea-0022480ad80e": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "7bf12c7a-3332-f011-8c4d-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "c9743bf2-3d22-f011-998a-00224809ba60": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "011bbbda-a399-f011-b4cc-0022480a2ecf": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "2ec6301c-1806-ef11-9f89-000d3a36eea4": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "a269d067-3164-f011-bec2-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "be908870-b856-f011-877a-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "0fe8ec31-4c20-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "0e984416-8723-f011-8c4e-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "b642566a-b37e-f011-b4cc-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "a3b61e19-5da0-ef11-8a6a-00224804e9b4": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "882ff212-c735-f011-8c4e-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "dc534013-ab2b-f011-8c4d-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "85ae3c26-a882-ef11-ac21-00224804e9b4": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "83a34661-4e20-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "0fbf16dd-ce8c-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "95ca1631-45b8-ef11-b8e9-002248098a98": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "7c0616b3-1204-ef11-a1ff-000d3a34140d": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "ddc0530a-7220-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "83d01d43-3d22-f011-998a-00224809ba60": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "75dc6436-a31b-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "5a0dc7f5-7974-f011-bec3-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "c501a0bc-7974-f011-bec3-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "4d0a2b79-f3ba-f011-bbd3-000d3a3740cc": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "9744ebb8-0280-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "8ab10225-1277-f011-b4cb-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "365e47c9-c88c-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "ad21c5df-5521-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "d178dc35-7a74-f011-bec3-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "3087be0d-3771-f011-bec2-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "b8260445-1d03-ef11-a1fe-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "76338012-b2f8-ee11-a1fe-000d3a3419a8": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "a1e6fda0-0a72-f011-bec3-00224802d8fd": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "a01efd73-614b-f011-877a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "318af3b0-6c4b-f011-8779-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "8d813219-0a72-f011-bec3-00224802d8fd": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "c45f038f-d1c6-ef11-b8e9-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "2ce1b487-b17e-f011-b4cc-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "f7581238-3f22-f011-9989-6045bd030c4d": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "3a31cb8c-8503-ef11-a1fd-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "7603d03c-8603-ef11-a1fd-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "21a906cd-8603-ef11-a1fd-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "b3428049-1b67-f011-bec3-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "163b3249-c940-f011-b4ca-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "0a04371a-103b-f011-b4cc-0022480939f0": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "9b571ad3-abd4-ef11-8eea-0022480ad80e": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "3a88492a-6b71-f011-bec3-6045bd09dba9": {
+      "status": "shipped",
+      "when": "Q3 2025"
+    },
+    "d81f42ec-ee09-ef11-9f89-000d3a36eea4": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "1efedfac-1a91-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "833e115d-8d82-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "43b91a54-7191-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "712f98b2-c780-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "9e68f53a-7f98-ef11-8a6a-002248098a98": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "58ccbc3d-e9cc-ef11-b8e9-002248098a98": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "1f20b760-5807-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "a7454e43-04bd-ef11-b8e8-6045bd034fed": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "fdf30c71-ae90-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "7a2592b6-4f92-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "533be634-4c25-f011-8c4d-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "4f59ff7b-0226-f011-8c4d-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "f56759a9-b3d4-ef11-8eea-0022480ad80e": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "ef6a9c0f-5021-f011-8c4c-000d3a5c9fe1": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "13a80108-ac90-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "7a5844c6-ad90-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "5fa6736f-ac90-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "fcd697cd-e59a-ef11-8a6a-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "26b7e462-542e-f011-8c4e-0022480939f0": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "a4da4c38-c6d4-ef11-8eea-0022480ad80e": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "b3a4a44a-8098-ef11-8a6a-002248098a98": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "582cac3f-d791-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "7627fb72-ce07-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "d79ffab3-1357-f011-877a-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "f48255c7-8140-f011-b4ca-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "c413da2d-e720-f011-9989-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "6aba60f0-b3d4-ef11-8eea-0022480ad80e": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "24b1a369-c4d4-ef11-8eea-0022480ad80e": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "ed6dc194-acd4-ef11-8eea-0022480ad80e": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "f6ab6d15-add4-ef11-8eea-0022480ad80e": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "110b1483-b2d4-ef11-8eea-0022480ad80e": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "d4218602-b3d4-ef11-8eea-0022480ad80e": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "357fe638-f807-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "ac9e9fff-def2-ef11-be21-0022480939f0": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "e6afc514-44be-ef11-b8e9-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "2b104a7d-b408-ef11-9f89-000d3a36eea4": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "1f850fdf-85d8-ef11-8ee9-6045bd082f70": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "152a5f87-f112-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "71d4e7c7-6d0b-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "e3b1e6c9-c98c-ef11-ac21-00224804e9b4": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "6a229e5c-1a03-ef11-a1fd-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "52399de6-7108-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "352114c7-5dfb-ef11-be20-002248093503": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "eb119a69-5dfb-ef11-be20-002248093503": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "66e456fc-3721-f011-9989-6045bd030c4d": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "a4ad1c7d-1322-f011-9989-6045bd096807": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "541e051a-1322-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "c6fc0eaa-a392-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "821b0b4a-5092-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "50f82738-cdf8-ee11-a1fe-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "585d3195-b880-ef11-ac21-00224804e9b4": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "93f026d7-f7d6-ef11-8ee9-6045bd082f70": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "3c983a47-9840-f011-b4ca-000d3a302e4a": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "60d11456-ca1b-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "e399e3d4-b624-f011-8c4d-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "e1f36798-f012-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "776373e0-87fb-ef11-be20-6045bd09ddd1": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "ca78acee-dddb-ef11-a730-0022480405c9": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "9a5b1514-5221-f011-9989-000d3a34671f": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "43025100-7421-f011-9989-6045bd030c4d": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "6e2bdf98-4c20-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "0fd69121-5d1f-f011-998a-0022480939f0": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "8e3883bd-1c91-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "89813fc3-8e82-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "5c05195c-b0fe-ef11-bae3-0022480939f0": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "b5b2f6a7-63a2-ef11-8a6a-002248098a98": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "82a45049-0c22-f011-9989-00224804b6c3": {
+      "status": "shipped",
+      "when": "Q2 2025"
+    },
+    "f42ba56e-8492-ef11-ac21-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "85ea3e52-4706-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "39d793d1-b79c-ef11-8a6a-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "a6cf3d58-6aa0-ef11-8a6a-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "45a0a782-4c92-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "a9514e2d-9bf9-ef11-be20-002248093503": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "f34c4bdb-5536-f011-8c4e-0022480939f0": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "4270e2be-7f98-ef11-8a6a-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "4f3fc1d6-7ab2-ef11-b8e9-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "1eb2c309-13e0-ef11-a730-6045bd077c18": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "b80e7f80-a682-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "1f049b30-a482-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "f8366fc1-ae90-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "131216f5-ae90-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "2c0ec114-af90-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "2057f15f-af90-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "0f4e0001-0933-ef11-8409-000d3a31cfdc": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "ad15fc14-4196-ef11-8a6a-00224804e9b4": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "05a34653-7091-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "cc6fa771-6f91-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "129a139a-0793-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "a3f8cd0d-7091-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "57b79e2e-4494-ef11-8a6a-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "9f42a218-ae90-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "3ef2d98c-f9d6-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "1411f167-ad90-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "de4682f1-ad90-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "6eaf2b7f-b7f8-ee11-a1fe-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "c335ffc2-dc0a-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "d7cde7a9-aad4-ef11-8eea-0022480ad80e": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "7b372b3b-aad4-ef11-8eea-0022480ad80e": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "eb5a5641-83f4-ef11-be21-6045bd077c18": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "45c41540-4606-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "1217315f-45be-ef11-b8e9-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "a53c2ff6-f894-ef11-8a6a-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "fb4cbf11-63d6-ef11-8ee9-6045bd082f70": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "19f16cf7-64cd-ef11-b8e9-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "f2cf7a7a-5d36-f011-8c4e-0022480939f0": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "7c9a04b4-0997-ef11-8a6a-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "b0d01e2d-ce07-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "aed2bded-61d6-ef11-8ee9-6045bd082f70": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "0ebf2013-b7f8-ee11-a1fe-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "ac0d47ad-3e08-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "2171f73c-5efb-ef11-be20-002248093503": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "dd54c7b8-5ffb-ef11-be20-002248093503": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "0dfbf36c-0993-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "ea1fc0f1-6d20-f011-998a-000d3a341dd9": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "adf0cd57-5d36-f011-8c4e-0022480939f0": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "bb0f1553-dfd1-ef11-8ee9-6045bd082f70": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "ee2ba56e-8492-ef11-ac21-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "dd27d4bc-1a0a-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "7bf646ea-b1f8-ee11-a1fe-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "a53c54ce-4806-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "c517ae9b-4d92-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "b53e0bb7-4c95-ef11-8a6a-002248098a98": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "c3301691-de9c-ef11-8a6a-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "a0e76d04-0b93-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "cb93b10e-f181-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "1c90397d-1d93-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "04084454-159d-ef11-8a6a-00224804e9b4": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "a0e8b3bd-4e92-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "a190bc15-9796-ef11-8a6a-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "8270c739-9796-ef11-8a6a-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "7ee91f26-5d36-f011-8c4e-0022480939f0": {
+      "status": "shipped",
+      "when": "Q1 2025"
+    },
+    "e62ba56e-8492-ef11-ac21-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "dda56349-9102-ef11-a1fd-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "e42ba56e-8492-ef11-ac21-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "e22ba56e-8492-ef11-ac21-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "7a0616b3-1204-ef11-a1ff-000d3a34140d": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "5104f09a-bf8c-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "2e8680e3-0c93-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "d088dc22-d1fa-ee11-a1ff-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "e6c8be8b-89d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "6936c712-bb91-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "6ec641c0-5a07-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "51063ee7-4b31-ef11-8409-000d3a31cfdc": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "427ca404-ce02-ef11-a1fd-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "8c815e8c-c453-ef11-a317-000d3a31cfdc": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "2689b555-4a31-ef11-8409-000d3a31cfdc": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "45bcb820-d691-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "f788e85b-d891-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "235a4a58-888e-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "28698c8d-6f91-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "383f21bd-d491-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "7582f9ee-0cd4-ef11-8eea-000d3a5bffe9": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "383d8580-d691-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "ac9a51d5-d591-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "30775480-c591-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "e243f293-6287-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "e82ba56e-8492-ef11-ac21-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "ec2ba56e-8492-ef11-ac21-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "e6127528-be08-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "d6abe9af-f4a0-ef11-8a69-6045bd034fed": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "6c0616b3-1204-ef11-a1ff-000d3a34140d": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "4ef2d0cd-878e-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "e896353f-4506-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "1f690b06-ce80-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "a05607d1-c758-ef11-a317-0022480abf3c": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "ea2ba56e-8492-ef11-ac21-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "28acfc1a-e9d6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "4c3f9aed-8a06-ef11-9f89-000d3a36eea4": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "cbd7f1b7-9d9d-ef11-8a6a-002248098a98": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "41038408-f907-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "5e3574f8-d2fa-ee11-a1ff-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "1506f7fe-d791-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "7372eea3-eb59-ef11-a317-000d3a31cfdc": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "8a1d5cc3-f2d6-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "4e47b9fc-e59a-ef11-8a6a-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "6c81e4f2-d691-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "ebc896f3-eb59-ef11-a317-0022480a694f": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "6db09e13-b8f8-ee11-a1fe-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "66bd23aa-4008-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "664c319c-0380-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "fc610760-4931-ef11-8409-000d3a31cfdc": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "6a0616b3-1204-ef11-a1ff-000d3a34140d": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "0379ec90-a09d-ef11-8a6a-002248098a98": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "e89fd148-bb91-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "6ed5224b-d691-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "a1c5d72a-6287-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "59321613-bc91-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "92f3df07-a982-ef11-ac21-00224804e9b4": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "45053108-d5fa-ee11-a1ff-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "3d030128-d3fa-ee11-a1ff-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "a0d659cf-d4fa-ee11-a1ff-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "9a692305-fa05-ef11-9f89-000d3a36eea4": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "bb144e63-e7d6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "ee5c1d37-4e92-ef11-ac21-6045bd062aa2": {
+      "status": "shipped",
+      "when": "Q4 2024"
+    },
+    "9baaa967-d1fa-ee11-a1ff-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "2fcc529e-764b-ef11-a317-000d3a31cfdc": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "06e75a00-87d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "b7bef350-174a-ef11-a317-0022480abf3c": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "81f56ec4-f8d6-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "990f6c78-1308-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "be88936f-9d06-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "c96ec639-5807-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "51053c51-3f07-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "8d7e4e5e-da0a-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "e0b8abf3-3e07-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "1f2d4051-b707-ef11-9f89-000d3a36eea4": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "50f3c278-f64a-ef11-a317-000d3a31cfdc": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "800616b3-1204-ef11-a1ff-000d3a34140d": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "7e0616b3-1204-ef11-a1ff-000d3a34140d": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "bb19728e-ed09-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "4a891a09-8d0c-ef11-9f89-000d3a36eea4": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "68f476e0-9f44-ef11-8409-0022480a694f": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "a1774a7b-790b-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "c80a6673-710b-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "f344553d-3aca-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "40a32cea-900c-ef11-9f89-000d3a36eea4": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "fb13dc63-5b07-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "5ecbb806-f7d6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "f8f74484-e90b-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "a70d8815-4207-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "b6260445-1d03-ef11-a1fe-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "158a00a1-5afb-ef11-be20-002248093503": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "b4260445-1d03-ef11-a1fe-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "3b570cac-5048-ef11-a317-000d3a31cfdc": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "780616b3-1204-ef11-a1ff-000d3a34140d": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "5ad9f68f-d102-ef11-a1fd-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "c73c87a7-8882-ef11-ac21-002248098a98": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "5294a2e1-4107-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "86ec4b62-0833-ef11-8409-000d3a31cfdc": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "237204de-e8d6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "0eef9779-9202-ef11-a1fd-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "b0260445-1d03-ef11-a1fe-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "8558481c-9e06-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "360952d9-b7f8-ee11-a1fe-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "09ba8118-d4fa-ee11-a1ff-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "adcdbb71-b307-ef11-9f89-000d3a36eea4": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "6a41a0ad-d1fa-ee11-a1ff-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "1f11814b-b8f8-ee11-a1fe-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "3883f4a4-4506-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "5f63b925-ca16-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q3 2024"
+    },
+    "c0837f80-9306-ef11-9f89-000d3a36eea4": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "4c70dab9-4406-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "32aa8fc1-84d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "9f097738-89d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "05238e90-d4fa-ee11-a1ff-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "1603a8bd-f905-ef11-9f89-000d3a36eea4": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "953e72e4-d3fa-ee11-a1ff-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "f09a6609-1904-ef11-a1fe-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "272a48a1-85d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "435d0880-f2d6-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "c3e08972-3e07-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "ac260445-1d03-ef11-a1fe-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "20850fc1-9d06-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "108da855-9f06-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "c2bb8276-8506-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "21222dfc-f7d6-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "760616b3-1204-ef11-a1ff-000d3a34140d": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "b91a1d03-4706-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "b6f48695-ebd6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "ec9a6609-1904-ef11-a1fe-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "ee9a6609-1904-ef11-a1fe-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "f49a6609-1904-ef11-a1fe-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "740616b3-1204-ef11-a1ff-000d3a34140d": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "bac9d235-f707-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "722a3ba1-1706-ef11-9f89-000d3a36eea4": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "82e983ae-eb09-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "2f3b0ced-cc08-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "aa260445-1d03-ef11-a1fe-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "69c1aa9f-d3fa-ee11-a1ff-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "5bd4e7bb-b1f8-ee11-a1fe-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "41e2c570-1706-ef11-9f89-000d3a36eea4": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "7b6866db-8403-ef11-a1fd-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "d673a4dc-4306-ef11-9f89-000d3a36eea4": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "ebae5677-5e07-ef11-9f89-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "f69a6609-1904-ef11-a1fe-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "700616b3-1204-ef11-a1ff-000d3a34140d": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "6e0616b3-1204-ef11-a1ff-000d3a34140d": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "13498a98-f103-ef11-a1fd-000d3a34b75c": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "4929212f-b1f8-ee11-a1fe-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "35cac4f3-85d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "61fce18f-e505-ef11-9f89-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "222fe8ec-83d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "501b1947-ebd6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "720616b3-1204-ef11-a1ff-000d3a34140d": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "b0745ee1-b6f8-ee11-a1fe-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "3b2d2ca6-8603-ef11-a1fd-000d3a33ff0b": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "f29a6609-1904-ef11-a1fe-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "ae260445-1d03-ef11-a1fe-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "f89a6609-1904-ef11-a1fe-000d3a32c2f2": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "27bd32c2-fcd6-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q2 2024"
+    },
+    "b07941c2-87d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "7f6b48a3-e6d6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "2de278c1-86d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "deda5fc6-99fc-ee11-a1ff-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "4d814d44-99fc-ee11-a1ff-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "e648f127-86d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "fe569d01-88d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "dc119338-8ffc-ee11-a1ff-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "8680dd77-9cfc-ee11-a1ff-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "fc396a93-98fc-ee11-a1ff-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "2050e4d3-8efc-ee11-a1ff-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "839a0894-8dfc-ee11-a1ff-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "42360780-9afc-ee11-a1ff-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "b259c1c7-98fc-ee11-a1ff-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "bbc79463-89d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "c990fd58-05d7-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "01ed4164-f6d6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "6920d992-86d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "1b40aec1-e5d6-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "7f318b3e-9bfc-ee11-a1ff-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "790a1e49-88d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "f6cd7171-d7f8-ee11-a1fe-000d3a340b2c": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "562778a0-f6d6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "76d53900-9bfc-ee11-a1ff-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "f38c475a-84d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "961d2a03-e6d6-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "c8a29f6b-e5d6-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "f325f15a-f7d6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "a1d58647-f8d6-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "b475de8d-84d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "90eb7896-87d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "b246d0c0-9bfc-ee11-a1ff-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "5ea3eda9-32c7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "f6fa6e0b-ead6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "da30d189-e8d6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "179f5142-8efc-ee11-a1ff-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "cac14157-85d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "b8bf2150-86d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "4952757f-f8d6-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "670671be-9afc-ee11-a1ff-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "c5d5b8ce-02d7-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "f0bba2db-2fc7-ee11-9079-000d3a3419a8": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "11fdb55a-e9d6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "b83c58d9-e7d6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "f21b52a0-e7d6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "45c15e26-e8d6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "1e9b9a79-88d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "e1799059-fed6-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "e237b18d-fed6-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "d904b510-3aca-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "f9e31341-9cfc-ee11-a1ff-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "ad65f3e8-88d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "0c61a2b6-88d7-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "f22de583-99fc-ee11-a1ff-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "3d5176e9-e6d6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q1 2024"
+    },
+    "f172c4ef-9bfc-ee11-a1ff-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q4 2023"
+    },
+    "2bfd1ca9-f7d6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q4 2023"
+    },
+    "adbc8280-9bfc-ee11-a1ff-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q4 2023"
+    },
+    "b2233349-ead6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q4 2023"
+    },
+    "e1cbba8d-e9d6-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q4 2023"
+    },
+    "3a202b9c-02d7-ee11-9079-000d3a341a60": {
+      "status": "shipped",
+      "when": "Q4 2023"
+    },
+    "7aa64cda-fdd6-ee11-9079-000d3a310f67": {
+      "status": "shipped",
+      "when": "Q4 2023"
+    }
+  }
+}

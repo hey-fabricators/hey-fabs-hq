@@ -64,7 +64,7 @@
     "posts": {
       "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/AI-assisted-Synapse-Spark-and-pipeline-migration-to-Microsoft/ba-p/5234478": {
         "date": null,
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "error": "HTTP Error 403: Forbidden"
       }
     }
@@ -230,7 +230,7 @@
     "posts": {
       "https://blog.fabric.microsoft.com/blog/azure-monitor-to-fabric-eventhouse-preview": {
         "date": null,
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "error": "HTTP Error 403: Forbidden"
       }
     }

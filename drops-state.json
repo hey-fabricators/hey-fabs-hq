@@ -125,7 +125,7 @@
     "posts": {
       "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Introducing-anonymous-data-access-for-Fabric-Apps-Preview/ba-p/5361116": {
         "date": null,
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "error": "HTTP Error 403: Forbidden"
       }
     }
@@ -405,7 +405,7 @@
     "posts": {
       "https://blog.fabric.microsoft.com/blog/continuous-ingestion-from-azure-storage-to-eventhouse-preview?ft=All": {
         "date": null,
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "error": "HTTP Error 403: Forbidden"
       }
     }

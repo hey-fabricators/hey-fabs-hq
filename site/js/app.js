@@ -144,6 +144,14 @@
       <small>Powered by <a href="https://buttondown.com" rel="noopener">Buttondown</a>. Unsubscribe any time.</small>`;
     box.querySelector("form").addEventListener("submit", () => window.open(`https://buttondown.com/${user}`, "popupwindow"));
     box.hidden = false;
+    const jump = $("#btn-subscribe");
+    if (jump) {
+      jump.hidden = false;
+      jump.addEventListener("click", () => {
+        box.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+        setTimeout(() => $("#sub-email")?.focus({ preventScroll: true }), 350);
+      });
+    }
   }
 
   /* ---------- roadmap ---------- */

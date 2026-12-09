@@ -139,7 +139,7 @@
     "posts": {
       "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Pipelines-are-evolving-beyond-ETL/ba-p/5177527": {
         "date": null,
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "error": "HTTP Error 403: Forbidden"
       }
     }
@@ -419,7 +419,7 @@
     "posts": {
       "https://blog.fabric.microsoft.com/blog/copilot-in-fabric-preview-is-available-worldwide": {
         "date": null,
-        "checked": "2026-12-08",
+        "checked": "2026-12-09",
         "error": "HTTP Error 403: Forbidden"
       }
     }

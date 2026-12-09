@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:26:23+00:00",
+  "generated_at": "2026-12-09T21:07:09+00:00",
   "source": "https://roadmap.fabric.microsoft.com",
   "products": [
     {
@@ -840,22 +840,6 @@
       "wave": "2026 Wave 1 (Rubidium) (Public)",
       "description": "The REST API allows users to export the full warehouse definition, including schemas, tables, views, functions, and stored procedures, with filtering options to support exporting a subset of the warehouse definition.",
       "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse",
-      "first_seen": "2026-12-08",
-      "moved_from": null
-    },
-    {
-      "id": "409987af-d649-f111-bec7-6045bd00f506",
-      "title": "Lakehouse Delta table change feed connector for Eventstream",
-      "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
-      "product": "Real-Time Intelligence",
-      "type": "preview",
-      "type_label": "Public preview",
-      "status": "planned",
-      "when": "Q4 2026",
-      "sort": 202612,
-      "wave": "2026 Wave 1 (Rubidium) (Public)",
-      "description": "Eventstream now reads change records directly from change-enabled Delta tables in a Lakehouse and streams them in real time. This lets teams act on data changes as they happen.With this capability, you can:- Stream inserts, updates, and deletes from Lakehouse Delta tables into Eventstream.- Build incremental analytics and dashboards on table changes.- Trigger alerts and event-driven actions using Eventstream operators.",
-      "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
       "first_seen": "2026-12-08",
       "moved_from": null
     },
@@ -1754,6 +1738,22 @@
       "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
       "first_seen": "2026-12-08",
       "moved_from": null
+    },
+    {
+      "id": "409987af-d649-f111-bec7-6045bd00f506",
+      "title": "Lakehouse Delta table change feed connector for Eventstream",
+      "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
+      "product": "Real-Time Intelligence",
+      "type": "preview",
+      "type_label": "Public preview",
+      "status": "planned",
+      "when": "Q1 2027",
+      "sort": 202703,
+      "wave": "2026 Wave 1 (Rubidium) (Public)",
+      "description": "Eventstream now reads change records directly from change-enabled Delta tables in a Lakehouse and streams them in real time. This lets teams act on data changes as they happen.With this capability, you can:- Stream inserts, updates, and deletes from Lakehouse Delta tables into Eventstream.- Build incremental analytics and dashboards on table changes.- Trigger alerts and event-driven actions using Eventstream operators.",
+      "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
+      "first_seen": "2026-12-08",
+      "moved_from": "Q4 2026"
     },
     {
       "id": "8790f16d-f23f-f111-88b5-6045bd00f798",

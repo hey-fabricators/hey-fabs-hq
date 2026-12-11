@@ -29,7 +29,7 @@
     "posts": {
       "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_71": {
         "date": null,
-        "checked": "2026-12-09",
+        "checked": "2026-12-11",
         "error": "HTTP Error 403: Forbidden"
       }
     }
@@ -38,7 +38,8 @@
     "first_seen": "2026-09-01",
     "first_seen_basis": "history",
     "seen_as": [
-      "preview"
+      "preview",
+      "ga"
     ],
     "posts": {
       "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Advanced-DAX-generation-for-semantic-models-in-Fabric-data/ba-p/5363136": {
@@ -46,7 +47,9 @@
         "checked": "2026-12-09",
         "error": "HTTP Error 403: Forbidden"
       }
-    }
+    },
+    "went_ga": true,
+    "ga_seen": "2026-12-11"
   },
   "advanced-edit-for-data-destination-queries-in-dataflow-gen2": {
     "first_seen": "2026-03-13",
@@ -111,7 +114,7 @@
       },
       "https://blog.fabric.microsoft.com/blog/billing-for-anomaly-detector-in-real-time-intelligence?ft=All": {
         "date": null,
-        "checked": "2026-12-09",
+        "checked": "2026-12-11",
         "error": "HTTP Error 403: Forbidden"
       }
     }

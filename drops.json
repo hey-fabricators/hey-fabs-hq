@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:55:08+00:00",
+  "generated_at": "2026-12-11T23:35:43+00:00",
   "source": "https://github.com/MicrosoftDocs/fabric-docs/blob/main/docs/fundamentals/whats-new.md",
   "learn_url": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
   "workloads": [
@@ -19,9 +19,9 @@
   ],
   "counts": {
     "total": 294,
-    "preview": 183,
-    "ga": 111,
-    "went_ga": 0,
+    "preview": 182,
+    "ga": 112,
+    "went_ga": 1,
     "undated": 0
   },
   "items": [
@@ -177,6 +177,27 @@
         {
           "label": "Manage surge protection for Fabric capacities",
           "url": "https://learn.microsoft.com/en-us/fabric/enterprise/surge-protection#workspace-level-surge-protection"
+        }
+      ]
+    },
+    {
+      "id": "advanced-dax-generation-for-semantic-models",
+      "title": "Advanced DAX generation for semantic models",
+      "summary": "Advanced DAX generation for Fabric data agents lets a data agent plan its approach, inspect semantic model values and intermediate results, refine its reasoning, and execute a final DAX query before answering. For more information, see Fabric data agent runtime.",
+      "status": "ga",
+      "workload": "Data Science",
+      "date": "2026-11-01",
+      "date_precision": "month",
+      "date_basis": "ga-month",
+      "went_ga": true,
+      "links": [
+        {
+          "label": "Advanced DAX generation for Fabric data agents",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-semantic-model-sources#how-data-agent-answers-questions-over-semantic-models"
+        },
+        {
+          "label": "Fabric data agent runtime",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-runtime"
         }
       ]
     },
@@ -1157,7 +1178,7 @@
         },
         {
           "label": "Update policies on accelerated shortcuts",
-          "url": "https://aka.ms/qap-up-shortcuts"
+          "url": "https://learn.microsoft.com/en-us/kusto/management/update-policy?view=microsoft-fabric&preserve-view=true#update-policy-over-external-delta-tables-preview"
         }
       ]
     },
@@ -1802,31 +1823,6 @@
         {
           "label": "ADO.NET driver high concurrency",
           "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/spark-adonet-driver"
-        }
-      ]
-    },
-    {
-      "id": "advanced-dax-generation-for-semantic-models",
-      "title": "Advanced DAX generation for semantic models",
-      "summary": "Advanced DAX generation for Fabric data agents (Preview) lets a data agent plan its approach, inspect semantic model values and intermediate results, refine its reasoning, and execute a final DAX query before answering. For more information, see Fabric data agent runtime and Semantic model best practices for data agent.",
-      "status": "preview",
-      "workload": "Data Science",
-      "date": "2026-09-01",
-      "date_precision": "day",
-      "date_basis": "git-history",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Advanced DAX generation for Fabric data agents (Preview)",
-          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Advanced-DAX-generation-for-semantic-models-in-Fabric-data/ba-p/5363136"
-        },
-        {
-          "label": "Fabric data agent runtime",
-          "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-runtime"
-        },
-        {
-          "label": "Semantic model best practices for data agent",
-          "url": "https://learn.microsoft.com/en-us/fabric/data-science/semantic-model-best-practices"
         }
       ]
     },

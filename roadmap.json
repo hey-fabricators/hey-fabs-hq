@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:55:18+00:00",
+  "generated_at": "2026-12-11T23:35:52+00:00",
   "source": "https://roadmap.fabric.microsoft.com",
   "products": [
     {
@@ -1708,38 +1708,6 @@
       "moved_from": null
     },
     {
-      "id": "6457e054-8d3f-f111-88b5-6045bd00f798",
-      "title": "JDBC source connector for Eventstream",
-      "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
-      "product": "Real-Time Intelligence",
-      "type": "preview",
-      "type_label": "Public preview",
-      "status": "planned",
-      "when": "Q1 2027",
-      "sort": 202703,
-      "wave": "2026 Wave 1 (Rubidium) (Public)",
-      "description": "Eventstream offers a JDBC source connector, letting you stream from databases that expose a JDBC interface.With this capability, you can:- Stream data from JDBC-compatible databases into Eventstream.- Customize the open-source connector for specialized sources.",
-      "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
-      "first_seen": "2026-12-08",
-      "moved_from": null
-    },
-    {
-      "id": "eb22e174-8e3f-f111-88b5-6045bd00f798",
-      "title": "JMS Eventstream connector",
-      "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
-      "product": "Real-Time Intelligence",
-      "type": "preview",
-      "type_label": "Public preview",
-      "status": "planned",
-      "when": "Q1 2027",
-      "sort": 202703,
-      "wave": "2026 Wave 1 (Rubidium) (Public)",
-      "description": "Eventstream now supports a Java Message Service source connector, extending coverage to another widely used message broker type. Teams running JMS brokers can stream those messages into Microsoft Fabric for real-time analytics.With this capability, you can:- Connect Eventstream to Java Message Service brokers.- Stream JMS messages into Fabric destinations.- Process broker data with no-code operators or SQL operators.",
-      "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
-      "first_seen": "2026-12-08",
-      "moved_from": null
-    },
-    {
       "id": "409987af-d649-f111-bec7-6045bd00f506",
       "title": "Lakehouse Delta table change feed connector for Eventstream",
       "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
@@ -2218,6 +2186,38 @@
       "url": "https://roadmap.fabric.microsoft.com/?product=datascience",
       "first_seen": "2026-12-08",
       "moved_from": null
+    },
+    {
+      "id": "6457e054-8d3f-f111-88b5-6045bd00f798",
+      "title": "JDBC source connector for Eventstream",
+      "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
+      "product": "Real-Time Intelligence",
+      "type": "preview",
+      "type_label": "Public preview",
+      "status": "planned",
+      "when": "Q2 2027",
+      "sort": 202706,
+      "wave": "2026 Wave 1 (Rubidium) (Public)",
+      "description": "Eventstream offers a JDBC source connector, letting you stream from databases that expose a JDBC interface.With this capability, you can:- Stream data from JDBC-compatible databases into Eventstream.- Customize the open-source connector for specialized sources.",
+      "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
+      "first_seen": "2026-12-08",
+      "moved_from": "Q1 2027"
+    },
+    {
+      "id": "eb22e174-8e3f-f111-88b5-6045bd00f798",
+      "title": "JMS Eventstream connector",
+      "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
+      "product": "Real-Time Intelligence",
+      "type": "preview",
+      "type_label": "Public preview",
+      "status": "planned",
+      "when": "Q2 2027",
+      "sort": 202706,
+      "wave": "2026 Wave 1 (Rubidium) (Public)",
+      "description": "Eventstream now supports a Java Message Service source connector, extending coverage to another widely used message broker type. Teams running JMS brokers can stream those messages into Microsoft Fabric for real-time analytics.With this capability, you can:- Connect Eventstream to Java Message Service brokers.- Stream JMS messages into Fabric destinations.- Process broker data with no-code operators or SQL operators.",
+      "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
+      "first_seen": "2026-12-08",
+      "moved_from": "Q1 2027"
     },
     {
       "id": "761be85d-2358-f111-bec7-6045bd00f798",

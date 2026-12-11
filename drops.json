@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:43:15+00:00",
+  "generated_at": "2026-12-11T05:55:08+00:00",
   "source": "https://github.com/MicrosoftDocs/fabric-docs/blob/main/docs/fundamentals/whats-new.md",
   "learn_url": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
   "workloads": [
@@ -19,12 +19,37 @@
   ],
   "counts": {
     "total": 294,
-    "preview": 184,
-    "ga": 110,
+    "preview": 183,
+    "ga": 111,
     "went_ga": 0,
     "undated": 0
   },
   "items": [
+    {
+      "id": "data-agent-topics-and-schema-object-descriptions",
+      "title": "Data agent topics and schema object descriptions",
+      "summary": "Topics provide large, subject-specific guidance, and schema object descriptions add business context for SQL schema elements. Both are generally available on the standard runtime.",
+      "status": "ga",
+      "workload": "Data Science",
+      "date": "2026-12-11",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": false,
+      "links": [
+        {
+          "label": "Topics",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-topics"
+        },
+        {
+          "label": "schema object descriptions",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-schema-object-descriptions"
+        },
+        {
+          "label": "standard runtime",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-runtime#standard-runtime"
+        }
+      ]
+    },
     {
       "id": "sql-analytics-endpoint-metadata-sync",
       "title": "SQL analytics endpoint metadata sync",
@@ -333,27 +358,6 @@
         {
           "label": "Fabric data agent runtimes",
           "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-runtime"
-        }
-      ]
-    },
-    {
-      "id": "data-agent-topics",
-      "title": "Data agent topics",
-      "summary": "Topics in Fabric data agents (Preview) provide large, subject-specific guidance for supported data sources. For more information, see Configure Fabric data agents.",
-      "status": "preview",
-      "workload": "Data Science",
-      "date": "2026-10-02",
-      "date_precision": "day",
-      "date_basis": "git-history",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Topics in Fabric data agents (Preview)",
-          "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_94"
-        },
-        {
-          "label": "Configure Fabric data agents",
-          "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-configurations"
         }
       ]
     },

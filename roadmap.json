@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:35:52+00:00",
+  "generated_at": "2026-12-12T14:51:05+00:00",
   "source": "https://roadmap.fabric.microsoft.com",
   "products": [
     {
@@ -85,8 +85,8 @@
   ],
   "failed_products": [],
   "counts": {
-    "total": 1151,
-    "planned": 139,
+    "total": 1149,
+    "planned": 137,
     "shipped": 1012,
     "products": 16
   },
@@ -1148,22 +1148,6 @@
       "moved_from": null
     },
     {
-      "id": "02b2d2a5-ecc0-f011-bbd3-6045bd05dd14",
-      "title": "Anomaly Detection Events in Real-Time Hub",
-      "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
-      "product": "Real-Time Intelligence",
-      "type": "ga",
-      "type_label": "General availability",
-      "status": "planned",
-      "when": "Q1 2027",
-      "sort": 202703,
-      "wave": "2025 Wave 2 (Krypton) (Public)",
-      "description": "**Anomaly Detection Events in Real-Time Hub****Overview**Enable Real-Time hub to surface anomaly detection signals as Business Events—allowing users to monitor, react, and automate responses to unusual patterns in real time.**Key Capabilities*** Anomaly Signals as Business Events: Represent detected anomalies (e.g., spikes, drops, deviations) as standardized Business Events that can be consumed across Fabric.* Real-time Event Monitoring & Alerts:…",
-      "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
-      "first_seen": "2026-12-08",
-      "moved_from": null
-    },
-    {
       "id": "34fee3ee-8e3f-f111-88b5-6045bd00f798",
       "title": "Azure Data Explorer source connector for Eventstream",
       "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
@@ -1240,22 +1224,6 @@
       "wave": "2026 Wave 1 (Rubidium) (Public)",
       "description": "Build Agent with AI Mode file support lets users upload existing text-based business context such as documentation, glossaries, process guides, and data dictionaries, so Creator Agent can use it to generate more complete and accurate Data Agent configurations. This reduces repetitive setup work by allowing users to reuse knowledge that already exists in files, rather than manually recreating that context through long chat interactions.",
       "url": "https://roadmap.fabric.microsoft.com/?product=conversationalanalytics",
-      "first_seen": "2026-12-08",
-      "moved_from": null
-    },
-    {
-      "id": "766d62fa-d63d-f111-88b5-6045bd0a8ec1",
-      "title": "Business events selector when publishing events from Notebook",
-      "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
-      "product": "Real-Time Intelligence",
-      "type": "ga",
-      "type_label": "General availability",
-      "status": "planned",
-      "when": "Q1 2027",
-      "sort": 202703,
-      "wave": "2026 Wave 1 (Rubidium) (Public)",
-      "description": "**Business Events Selection from Notebook to Create Dynamic Publishing Code****Overview**Enable users to select Business Events directly from within Notebooks and automatically generate publishing code—bridging schema discovery with code-first development in a seamless, guided workflow.**Key Capabilities*** Inline Business Events Selection in Notebook: Browse and select Business Events schemas directly from within the Notebook environment, without…",
-      "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
       "first_seen": "2026-12-08",
       "moved_from": null
     },
@@ -1477,7 +1445,7 @@
       "status": "planned",
       "when": "Q1 2027",
       "sort": 202703,
-      "wave": "2026 Wave 1 (Rubidium) (Public)",
+      "wave": "FY27 Q3 (Jan-Mar 2027) [Public]",
       "description": "Eventstream now makes change data capture (CDC) feeds analytics ready by automatically turning raw change events into structured tables. Developers and analysts can work with change data as if it were regular tables, without interpreting complex CDC semantics. This speeds the development of operational dashboards, event-driven applications, and real-time analytics.With this capability, you can:- Convert raw change events into tables that match the source…",
       "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
       "first_seen": "2026-12-08",
@@ -1804,22 +1772,6 @@
       "moved_from": null
     },
     {
-      "id": "aa858b30-d73d-f111-88b5-6045bd0a8ec1",
-      "title": "Notebook as a Business Events Publisher from Real-Time Hub",
-      "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
-      "product": "Real-Time Intelligence",
-      "type": "ga",
-      "type_label": "General availability",
-      "status": "planned",
-      "when": "Q1 2027",
-      "sort": 202703,
-      "wave": "2026 Wave 1 (Rubidium) (Public)",
-      "description": "**Notebook as a Business Events Publisher from Real-Time Hub****Overview**Enable users to generate and publish Business Events directly from Notebooks using guided experiences in Real-Time hub—combining data exploration, custom logic, and event emission in a single workflow.**Key Capabilities*** Notebook Publisher Creation from Real-Time Hub: Launch and configure Notebooks directly from Real-Time hub to publish Business Events without leaving the…",
-      "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
-      "first_seen": "2026-12-08",
-      "moved_from": null
-    },
-    {
       "id": "dd026247-931f-f011-998a-0022480939f0",
       "title": "OneLake security - dynamic and multi-table RLS",
       "product_id": "338c69fe-dcd6-ee11-9079-000d3a310f67",
@@ -2105,6 +2057,22 @@
       "description": "The integration of Real-Time Intelligence with CopyJob in Microsoft Fabric empowers organizations to stream incremental updates from traditionally “batch” data sources directly into Eventstreams. Simultaneously, users can ingest data from streaming sources into any CopyJob destination that supports incremental updates. This unified experience makes it easy to build hybrid data platforms that combine batch and streaming assets. As a result, creating…",
       "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
       "first_seen": "2026-12-08",
+      "moved_from": null
+    },
+    {
+      "id": "8b67aadc-d4f5-f111-84e9-6045bd03380c",
+      "title": "Unify schematized and untyped event processing with Schema-aware Eventstreams",
+      "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
+      "product": "Real-Time Intelligence",
+      "type": "ga",
+      "type_label": "General availability",
+      "status": "planned",
+      "when": "Q1 2027",
+      "sort": 202703,
+      "wave": "FY27 Q3 (Jan-Mar 2027) [Public]",
+      "description": "",
+      "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
+      "first_seen": "2026-12-12",
       "moved_from": null
     },
     {

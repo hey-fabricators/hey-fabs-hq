@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:50:53+00:00",
+  "generated_at": "2026-12-13T05:58:24+00:00",
   "channel_id": "UCjsYKYnqkgN-t0ThciAfzyw",
   "channel_url": "https://www.youtube.com/@Hey-Fabricators",
   "videos": [
@@ -10,7 +10,7 @@
       "url": "https://www.youtube.com/watch?v=UotSFGMGG1E",
       "thumbnail": "https://i.ytimg.com/vi/UotSFGMGG1E/hqdefault.jpg",
       "description": "AI is writing more of our Fabric code every week. Is anyone checking it? We use AI for our development every day, and this got us both thinking about how we use Claude to build, why experience matters more now and not less, and what happens to the junior developer pipeline when s",
-      "views": 127,
+      "views": 128,
       "is_short": false
     },
     {
@@ -90,7 +90,7 @@
       "url": "https://www.youtube.com/watch?v=ULgch40JgbE",
       "thumbnail": "https://i.ytimg.com/vi/ULgch40JgbE/hqdefault.jpg",
       "description": "Join Craig and Johnny as they discuss workspace strategies for Microsoft Fabric. How many workspaces do you actually need? What considerations should you take into account when planning your workspaces? Craig and Johnny discuss their thoughts and share a couple of example strateg",
-      "views": 260,
+      "views": 262,
       "is_short": false
     },
     {

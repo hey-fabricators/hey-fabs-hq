@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:43:15+00:00",
+  "generated_at": "2026-12-14T14:13:05+00:00",
   "source": "https://roadmap.fabric.microsoft.com",
   "products": [
     {
@@ -1069,7 +1069,7 @@
     },
     {
       "id": "cde82016-24a6-f011-bbd3-000d3a5b0efa",
-      "title": "Workspace Private Link for Eventstream’s Select Sources & Destinations",
+      "title": "Workspace Private Link Support for Eventstream",
       "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
       "product": "Real-Time Intelligence",
       "type": "ga",
@@ -1549,7 +1549,7 @@
     },
     {
       "id": "714d2deb-263e-f111-88b5-6045bd0066ad",
-      "title": "Eventstream HTTP Connector GA",
+      "title": "Eventstream HTTP Connector",
       "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
       "product": "Real-Time Intelligence",
       "type": "ga",
@@ -2070,7 +2070,7 @@
       "when": "Q1 2027",
       "sort": 202703,
       "wave": "FY27 Q3 (Jan-Mar 2027) [Public]",
-      "description": "",
+      "description": "Schema-aware Eventstreams (Preview) bring schema-level understanding to mixed event streams. Governed data contracts work through registered schemas. Existing event feeds work through classification, with no producer changes or upfront schema registration. Exploratory data stays usable as untyped events. All three can be processed and routed in the same eventstream.",
       "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
       "first_seen": "2026-12-12",
       "moved_from": null

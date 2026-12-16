@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:02:15+00:00",
+  "generated_at": "2026-12-16T05:58:29+00:00",
   "source": "https://roadmap.fabric.microsoft.com",
   "products": [
     {
@@ -85,8 +85,8 @@
   ],
   "failed_products": [],
   "counts": {
-    "total": 1152,
-    "planned": 137,
+    "total": 1153,
+    "planned": 138,
     "shipped": 1015,
     "products": 16
   },
@@ -1321,6 +1321,22 @@
       "description": "Data Clustering enables faster read performance by allowing users to specify columns for co-locating data on ingestion and perform file skipping on read.",
       "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse",
       "first_seen": "2026-12-08",
+      "moved_from": null
+    },
+    {
+      "id": "7927f977-b6f8-f111-a2ce-000d3a34435c",
+      "title": "Data Source - Catalog and sync metadata from external data sources",
+      "product_id": "a821f83f-dbd6-ee11-9079-000d3a310f67",
+      "product": "Data Factory",
+      "type": "preview",
+      "type_label": "Public preview",
+      "status": "planned",
+      "when": "Q1 2027",
+      "sort": 202703,
+      "wave": "FY27 Q3 (Jan-Mar 2027) [Public]",
+      "description": "We are introducing **Data Source**, a new Microsoft Fabric item that brings the metadata of your external data sources into Fabric, keeps it in sync, and makes it discoverable in OneLake catalog alongside your Fabric items. You get one view of your data estate for governance, analytics, and AI, before any data moves.As Microsoft consolidates its data governance capabilities in Fabric, Data Source gives organizations that scan external sources with…",
+      "url": "https://roadmap.fabric.microsoft.com/?product=datafactory",
+      "first_seen": "2026-12-16",
       "moved_from": null
     },
     {

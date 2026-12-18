@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-18T09:39:54+00:00",
+  "generated_at": "2026-12-18T17:43:57+00:00",
   "channel_id": "UCjsYKYnqkgN-t0ThciAfzyw",
   "channel_url": "https://www.youtube.com/@Hey-Fabricators",
   "videos": [
+    {
+      "id": "u-RvNezPJ0M",
+      "title": "What made Microsoft Fabrics Naughty List?",
+      "published": "2026-12-18T11:16:31+00:00",
+      "url": "https://www.youtube.com/watch?v=u-RvNezPJ0M",
+      "thumbnail": "https://i.ytimg.com/vi/u-RvNezPJ0M/hqdefault.jpg",
+      "description": "Microsoft Fabric has been making a list, and checking it twice. Not all of it has been behaving. In this festive special, Johnny and Craig stick their Santa hats on to work out what's made it onto the nice list this year, what's getting a lump of coal, and what they'd ask Santa t",
+      "views": 13,
+      "is_short": false
+    },
     {
       "id": "UotSFGMGG1E",
       "title": "Will AI Replace Data Engineers?",

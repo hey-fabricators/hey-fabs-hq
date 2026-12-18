@@ -88,7 +88,7 @@
     "posts": {
       "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Simplify-Schema-Changes-in-Fabric-Data-Warehouse-with-ALTER/ba-p/5177593": {
         "date": null,
-        "checked": "2026-12-17",
+        "checked": "2026-12-18",
         "error": "HTTP Error 403: Forbidden"
       }
     }
@@ -233,7 +233,7 @@
     "posts": {
       "https://blog.fabric.microsoft.com/blog/azure-monitor-to-fabric-eventhouse-preview": {
         "date": null,
-        "checked": "2026-12-17",
+        "checked": "2026-12-18",
         "error": "HTTP Error 403: Forbidden"
       }
     }

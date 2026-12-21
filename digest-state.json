@@ -1,12 +1,14 @@
 {
-  "last_digest": "2026-12-09T17:12:33+00:00",
+  "last_digest": "2026-12-21T00:24:57+00:00",
   "drops": {
+    "data-agent-topics-and-schema-object-descriptions": "ga",
     "sql-analytics-endpoint-metadata-sync": "ga",
     "publish-and-consume-business-events-from-eventstream": "ga",
     "database-hub": "ga",
     "fabric-horizondb": "preview",
     "mapping-data-flow-transforms-in-dataflow-gen2": "ga",
     "workspace-level-surge-protection": "ga",
+    "advanced-dax-generation-for-semantic-models": "ga",
     "activator-rule-management": "preview",
     "activator-rules-from-catalog-and-workspace": "preview",
     "back-up-dataflow-query-results": "preview",
@@ -16,7 +18,6 @@
     "custom-sort-in-dataflow-gen2": "preview",
     "data-agent-feedback-in-microsoft-365-copilot": "preview",
     "data-agent-runtime-model-upgrade": "preview",
-    "data-agent-topics": "preview",
     "data-agents-return-up-to-1-000-rows": "preview",
     "database-agent": "preview",
     "dataflow-data-visuals": "preview",
@@ -89,7 +90,6 @@
     "activator-query-visibility": "ga",
     "activator-stateful-conditions": "ga",
     "ado-net-driver-high-concurrency": "ga",
-    "advanced-dax-generation-for-semantic-models": "preview",
     "arcgis-maps-for-fabric": "ga",
     "atlan-connector-for-fabric": "ga",
     "branch-workspaces-and-selective-branching": "ga",
@@ -341,14 +341,6 @@
       "status": "planned",
       "when": "Q3 2026"
     },
-    "46139b5a-c49d-f011-b41c-6045bd00f9db": {
-      "status": "planned",
-      "when": "Q3 2026"
-    },
-    "e31334da-267e-f111-ab0f-6045bd00f798": {
-      "status": "planned",
-      "when": "Q3 2026"
-    },
     "34a3246d-5921-f011-9989-000d3a329ecb": {
       "status": "planned",
       "when": "Q3 2026"
@@ -390,18 +382,6 @@
       "when": "Q3 2026"
     },
     "072d08ee-fd7e-f111-ab0f-6045bd00f798": {
-      "status": "planned",
-      "when": "Q3 2026"
-    },
-    "6c71cf1a-007f-f111-ab0f-6045bd00f798": {
-      "status": "planned",
-      "when": "Q3 2026"
-    },
-    "754bc857-509d-f011-b41c-6045bd00f9db": {
-      "status": "planned",
-      "when": "Q3 2026"
-    },
-    "f8636911-7191-ef11-ac21-002248098a98": {
       "status": "planned",
       "when": "Q3 2026"
     },
@@ -485,10 +465,6 @@
       "status": "planned",
       "when": "Q4 2026"
     },
-    "409987af-d649-f111-bec7-6045bd00f506": {
-      "status": "planned",
-      "when": "Q4 2026"
-    },
     "a9abe16a-7faf-f011-bbd3-000d3a3740cc": {
       "status": "planned",
       "when": "Q4 2026"
@@ -525,10 +501,6 @@
       "status": "planned",
       "when": "Q4 2026"
     },
-    "009295f2-84b6-f111-aaab-7ced8d70bb60": {
-      "status": "planned",
-      "when": "Q4 2026"
-    },
     "f0f360ab-3350-f111-bec7-6045bd00fc61": {
       "status": "planned",
       "when": "Q4 2026"
@@ -561,11 +533,15 @@
       "status": "planned",
       "when": "Q1 2027"
     },
-    "c287226c-6ec2-f111-aaad-70a8a5b19412": {
+    "46139b5a-c49d-f011-b41c-6045bd00f9db": {
       "status": "planned",
       "when": "Q1 2027"
     },
-    "02b2d2a5-ecc0-f011-bbd3-6045bd05dd14": {
+    "e31334da-267e-f111-ab0f-6045bd00f798": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "c287226c-6ec2-f111-aaad-70a8a5b19412": {
       "status": "planned",
       "when": "Q1 2027"
     },
@@ -586,10 +562,6 @@
       "when": "Q1 2027"
     },
     "54678565-fb68-f111-a826-6045bd0066ad": {
-      "status": "planned",
-      "when": "Q1 2027"
-    },
-    "766d62fa-d63d-f111-88b5-6045bd0a8ec1": {
       "status": "planned",
       "when": "Q1 2027"
     },
@@ -625,7 +597,15 @@
       "status": "planned",
       "when": "Q1 2027"
     },
+    "34fd093e-e9f7-f111-a2ce-000d3a34471f": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
     "5cd4b9a0-1322-f011-998a-0022480939f0": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "7927f977-b6f8-f111-a2ce-000d3a34435c": {
       "status": "planned",
       "when": "Q1 2027"
     },
@@ -685,6 +665,10 @@
       "status": "planned",
       "when": "Q1 2027"
     },
+    "79338ca9-bd3f-f111-88b5-000d3a36696c": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
     "b7e155c6-94bf-f011-bbd3-000d3a5b0efa": {
       "status": "planned",
       "when": "Q1 2027"
@@ -705,11 +689,7 @@
       "status": "planned",
       "when": "Q1 2027"
     },
-    "6457e054-8d3f-f111-88b5-6045bd00f798": {
-      "status": "planned",
-      "when": "Q1 2027"
-    },
-    "eb22e174-8e3f-f111-88b5-6045bd00f798": {
+    "409987af-d649-f111-bec7-6045bd00f506": {
       "status": "planned",
       "when": "Q1 2027"
     },
@@ -733,10 +713,6 @@
       "status": "planned",
       "when": "Q1 2027"
     },
-    "aa858b30-d73d-f111-88b5-6045bd0a8ec1": {
-      "status": "planned",
-      "when": "Q1 2027"
-    },
     "dd026247-931f-f011-998a-0022480939f0": {
       "status": "planned",
       "when": "Q1 2027"
@@ -750,6 +726,10 @@
       "when": "Q1 2027"
     },
     "89223235-516f-f111-ab0d-6045bd006301": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "6c71cf1a-007f-f111-ab0f-6045bd00f798": {
       "status": "planned",
       "when": "Q1 2027"
     },
@@ -809,7 +789,15 @@
       "status": "planned",
       "when": "Q1 2027"
     },
+    "8b67aadc-d4f5-f111-84e9-6045bd03380c": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
     "e240d768-fc21-f011-998a-0022480939f0": {
+      "status": "planned",
+      "when": "Q1 2027"
+    },
+    "6b6fb3b9-b1b6-f111-aaab-7ced8d70b9bd": {
       "status": "planned",
       "when": "Q1 2027"
     },
@@ -826,6 +814,14 @@
       "when": "Q2 2027"
     },
     "75004e12-2158-f111-bec7-6045bd00f798": {
+      "status": "planned",
+      "when": "Q2 2027"
+    },
+    "6457e054-8d3f-f111-88b5-6045bd00f798": {
+      "status": "planned",
+      "when": "Q2 2027"
+    },
+    "eb22e174-8e3f-f111-88b5-6045bd00f798": {
       "status": "planned",
       "when": "Q2 2027"
     },
@@ -998,6 +994,10 @@
       "when": "Q4 2026"
     },
     "2d60a7e8-b555-f011-877a-00224804ca88": {
+      "status": "shipped",
+      "when": "Q4 2026"
+    },
+    "009295f2-84b6-f111-aaab-7ced8d70bb60": {
       "status": "shipped",
       "when": "Q4 2026"
     },
@@ -1426,6 +1426,14 @@
       "when": "Q3 2026"
     },
     "675ce012-f144-f111-88b5-6045bd006301": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "754bc857-509d-f011-b41c-6045bd00f9db": {
+      "status": "shipped",
+      "when": "Q3 2026"
+    },
+    "f8636911-7191-ef11-ac21-002248098a98": {
       "status": "shipped",
       "when": "Q3 2026"
     },

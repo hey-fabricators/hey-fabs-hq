@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:39:44+00:00",
+  "generated_at": "2026-12-21T21:05:43+00:00",
   "source": "https://github.com/MicrosoftDocs/fabric-docs/blob/main/docs/fundamentals/whats-new.md",
   "learn_url": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
   "workloads": [
@@ -19,12 +19,29 @@
   ],
   "counts": {
     "total": 294,
-    "preview": 182,
-    "ga": 112,
-    "went_ga": 1,
+    "preview": 181,
+    "ga": 113,
+    "went_ga": 2,
     "undated": 0
   },
   "items": [
+    {
+      "id": "real-time-dashboards-time-series-visualization",
+      "title": "Real-Time Dashboards Time Series visualization",
+      "summary": "The Time Series visualization in Real-Time Dashboards is generally available for navigating, comparing, and customizing time-based data.",
+      "status": "ga",
+      "workload": "Real-Time Intelligence",
+      "date": "2026-12-21",
+      "date_precision": "day",
+      "date_basis": "added-to-docs",
+      "went_ga": true,
+      "links": [
+        {
+          "label": "Time Series visualization",
+          "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/dashboard-time-series"
+        }
+      ]
+    },
     {
       "id": "data-agent-topics-and-schema-object-descriptions",
       "title": "Data agent topics and schema object descriptions",
@@ -3625,23 +3642,6 @@
         {
           "label": "What is Microsoft Fabric Embed in Microsoft Fabric (Preview)?",
           "url": "https://learn.microsoft.com/en-us/fabric/embed/what-is-fabric-embed"
-        }
-      ]
-    },
-    {
-      "id": "real-time-dashboards-time-series-visualization",
-      "title": "Real-Time Dashboards Time Series Visualization",
-      "summary": "Real-Time Dashboard-specific visuals in Real-Time Dashboards adds dedicated capabilities for navigating, comparing, and customizing time-based data, including a legend search bar, pin-and-overlay for series comparison, multiple aligned-time panels, flexible Y-axis scaling, color assignment, and zoom with a time slider.",
-      "status": "preview",
-      "workload": "Real-Time Intelligence",
-      "date": "2026-08-04",
-      "date_precision": "day",
-      "date_basis": "git-history",
-      "went_ga": false,
-      "links": [
-        {
-          "label": "Real-Time Dashboard-specific visuals",
-          "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/dashboard-visuals"
         }
       ]
     },

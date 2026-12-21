@@ -67,7 +67,7 @@
     "posts": {
       "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/AI-assisted-Synapse-Spark-and-pipeline-migration-to-Microsoft/ba-p/5234478": {
         "date": null,
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "error": "HTTP Error 403: Forbidden"
       }
     }
@@ -156,7 +156,7 @@
     "posts": {
       "https://blog.fabric.microsoft.com/blog/associated-identities-for-items-preview?ft=All": {
         "date": null,
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "error": "HTTP Error 403: Forbidden"
       }
     }
@@ -2014,8 +2014,11 @@
     "first_seen": "2026-08-04",
     "first_seen_basis": "history",
     "seen_as": [
-      "preview"
-    ]
+      "preview",
+      "ga"
+    ],
+    "went_ga": true,
+    "ga_seen": "2026-12-21"
   },
   "recent-data-in-dataflow-gen2": {
     "first_seen": "2026-02-25",

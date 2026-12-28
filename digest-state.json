@@ -1,6 +1,7 @@
 {
-  "last_digest": "2026-12-21T00:24:57+00:00",
+  "last_digest": "2026-12-28T01:09:51+00:00",
   "drops": {
+    "real-time-dashboards-time-series-visualization": "ga",
     "data-agent-topics-and-schema-object-descriptions": "ga",
     "sql-analytics-endpoint-metadata-sync": "ga",
     "publish-and-consume-business-events-from-eventstream": "ga",
@@ -176,7 +177,6 @@
     "investigator-insights-in-operations-agent": "preview",
     "materialized-lake-view-refresh-features": "preview",
     "microsoft-fabric-embed": "preview",
-    "real-time-dashboards-time-series-visualization": "preview",
     "activator-rules-in-eventstream": "ga",
     "copy-into-with-workspace-identity": "ga",
     "data-driven-styling-and-map-improvements": "ga",

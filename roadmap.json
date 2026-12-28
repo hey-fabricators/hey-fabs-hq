@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:37:11+00:00",
+  "generated_at": "2026-12-28T22:31:47+00:00",
   "source": "https://roadmap.fabric.microsoft.com",
   "products": [
     {
@@ -85,9 +85,9 @@
   ],
   "failed_products": [],
   "counts": {
-    "total": 1153,
-    "planned": 138,
-    "shipped": 1015,
+    "total": 1154,
+    "planned": 136,
+    "shipped": 1018,
     "products": 16
   },
   "items": [
@@ -508,22 +508,6 @@
       "moved_from": null
     },
     {
-      "id": "e326538e-d31f-f111-8341-6045bd0a8ec1",
-      "title": "Add to preset for Power BI visuals",
-      "product_id": "642a8375-05fc-ee11-a1ff-000d3a341a60",
-      "product": "Power BI",
-      "type": "preview",
-      "type_label": "Public preview",
-      "status": "planned",
-      "when": "Q4 2026",
-      "sort": 202612,
-      "wave": "2025 Wave 2 (Krypton) (Public)",
-      "description": "Take the formatting on an individual visual and add it to the custom report theme for re-use on other visuals in the same report or a new report.",
-      "url": "https://roadmap.fabric.microsoft.com/?product=powerbi",
-      "first_seen": "2026-12-08",
-      "moved_from": null
-    },
-    {
       "id": "bd066fe5-adac-f111-aaab-7ced8d70ff57",
       "title": "Advanced NL2SQL Agent (General Availability)",
       "product_id": "951b64e0-a663-f111-a826-6045bd00f798",
@@ -732,22 +716,6 @@
       "moved_from": null
     },
     {
-      "id": "4ffd1a22-b7bb-f111-aaad-000d3a373559",
-      "title": "Filter action button to show filter options on the visual",
-      "product_id": "642a8375-05fc-ee11-a1ff-000d3a341a60",
-      "product": "Power BI",
-      "type": "preview",
-      "type_label": "Public preview",
-      "status": "planned",
-      "when": "Q4 2026",
-      "sort": 202612,
-      "wave": "2026 Wave 1 (Rubidium) (Public)",
-      "description": "Bringing the filter pane to your visual with a new top level action buttons in your visual title.",
-      "url": "https://roadmap.fabric.microsoft.com/?product=powerbi",
-      "first_seen": "2026-12-08",
-      "moved_from": null
-    },
-    {
       "id": "f151890c-74ed-f011-8544-000d3a33bffb",
       "title": "Get Warehouse Schema Rest API",
       "product_id": "fa3a73cd-dcd6-ee11-9079-000d3a310f67",
@@ -776,38 +744,6 @@
       "wave": "2026 Wave 1 (Rubidium) (Public)",
       "description": "Lakehouse Streaming Tables bring real-time data processing and analytics to the Fabric Real Time hub, making it easier for data engineers and data scientists to discover, explore, and act on streaming data - all in one central location. With seamless integration to Spark and AI Skills, users can filter, open, and endorse streaming tables, and launch advanced analytics experiences. This feature is designed to boost engagement and productivity by providing…",
       "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
-      "first_seen": "2026-12-08",
-      "moved_from": null
-    },
-    {
-      "id": "ba851f2d-d21f-f111-8341-6045bd0a8ec1",
-      "title": "List slicer with dropdown mode",
-      "product_id": "642a8375-05fc-ee11-a1ff-000d3a341a60",
-      "product": "Power BI",
-      "type": "ga",
-      "type_label": "General availability",
-      "status": "planned",
-      "when": "Q4 2026",
-      "sort": 202612,
-      "wave": "2025 Wave 2 (Krypton) (Public)",
-      "description": "List slicer with drop down mode and advanced search options.",
-      "url": "https://roadmap.fabric.microsoft.com/?product=powerbi",
-      "first_seen": "2026-12-08",
-      "moved_from": null
-    },
-    {
-      "id": "6cda5cd3-d31f-f111-8341-6045bd0a8ec1",
-      "title": "Organizational themes for Power BI reports",
-      "product_id": "642a8375-05fc-ee11-a1ff-000d3a341a60",
-      "product": "Power BI",
-      "type": "ga",
-      "type_label": "General availability",
-      "status": "planned",
-      "when": "Q4 2026",
-      "sort": 202612,
-      "wave": "2025 Wave 2 (Krypton) (Public)",
-      "description": "Organizational themes (preview) allow Power BI administrators to centrally manage and distribute custom report themes across the organization. Maintaining a consistent visual identity across Power BI reports is now simpler and more scalable, thanks to organizational themes. Whether reports are built manually or generated with Copilot, this feature ensures that styling and branding stay aligned with your organization's identity and design standards.",
-      "url": "https://roadmap.fabric.microsoft.com/?product=powerbi",
       "first_seen": "2026-12-08",
       "moved_from": null
     },
@@ -888,22 +824,6 @@
       "wave": "2026 Wave 1 (Rubidium) (Public)",
       "description": "The new Report Ribbon on the web brings the familiar Power BI Desktop ribbon experience to the browser, providing a more intuitive, organized, and consistent way to access report actions and authoring capabilities.",
       "url": "https://roadmap.fabric.microsoft.com/?product=powerbi",
-      "first_seen": "2026-12-08",
-      "moved_from": null
-    },
-    {
-      "id": "61963fc1-c6f0-f011-8407-000d3a3ac4a5",
-      "title": "Secure Fabric Eventstreams with customer-managed keys",
-      "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
-      "product": "Real-Time Intelligence",
-      "type": "preview",
-      "type_label": "Public preview",
-      "status": "planned",
-      "when": "Q4 2026",
-      "sort": 202612,
-      "wave": "2026 Wave 1 (Rubidium) (Public)",
-      "description": "Apply Fabric workspace customer managed keys to Eventstreams to add an extra layer of encryption for data at rest. When CMK is enabled for a workspace, Eventstreams automatically use the workspace key configuration via Azure Key Vault, including key rotation and revocation handling.",
-      "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
       "first_seen": "2026-12-08",
       "moved_from": null
     },
@@ -1788,6 +1708,22 @@
       "moved_from": null
     },
     {
+      "id": "6cda5cd3-d31f-f111-8341-6045bd0a8ec1",
+      "title": "Organizational themes for Power BI reports",
+      "product_id": "642a8375-05fc-ee11-a1ff-000d3a341a60",
+      "product": "Power BI",
+      "type": "ga",
+      "type_label": "General availability",
+      "status": "planned",
+      "when": "Q1 2027",
+      "sort": 202703,
+      "wave": "2025 Wave 2 (Krypton) (Public)",
+      "description": "Organizational themes (preview) allow Power BI administrators to centrally manage and distribute custom report themes across the organization. Maintaining a consistent visual identity across Power BI reports is now simpler and more scalable, thanks to organizational themes. Whether reports are built manually or generated with Copilot, this feature ensures that styling and branding stay aligned with your organization's identity and design standards.",
+      "url": "https://roadmap.fabric.microsoft.com/?product=powerbi",
+      "first_seen": "2026-12-08",
+      "moved_from": "Q4 2026"
+    },
+    {
       "id": "61e4ab87-eeb1-f111-aaab-70a8a59cbac4",
       "title": "Outbound Access Protection for Fabric SQL DB (Preview)",
       "product_id": "347da228-ea54-ef11-a317-0022480a694f",
@@ -1964,6 +1900,22 @@
       "moved_from": null
     },
     {
+      "id": "61963fc1-c6f0-f011-8407-000d3a3ac4a5",
+      "title": "Secure Fabric Eventstreams with customer-managed keys",
+      "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
+      "product": "Real-Time Intelligence",
+      "type": "preview",
+      "type_label": "Public preview",
+      "status": "planned",
+      "when": "Q1 2027",
+      "sort": 202703,
+      "wave": "2026 Wave 1 (Rubidium) (Public)",
+      "description": "Apply Fabric workspace customer managed keys to Eventstreams to add an extra layer of encryption for data at rest. When CMK is enabled for a workspace, Eventstreams automatically use the workspace key configuration via Azure Key Vault, including key rotation and revocation handling.",
+      "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
+      "first_seen": "2026-12-08",
+      "moved_from": "Q4 2026"
+    },
+    {
       "id": "ce7f2f21-9421-f011-9989-000d3a302e4a",
       "title": "Shortcuts in Fabric Data Warehouse",
       "product_id": "fa3a73cd-dcd6-ee11-9079-000d3a310f67",
@@ -2089,6 +2041,22 @@
       "description": "Ability to clone warehouse across workspaces",
       "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse",
       "first_seen": "2026-12-08",
+      "moved_from": null
+    },
+    {
+      "id": "fbfc5577-f002-f211-b015-e4fade55e21b",
+      "title": "Workspace identity authentication for Eventstream sources in private networks",
+      "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
+      "product": "Real-Time Intelligence",
+      "type": "preview",
+      "type_label": "Public preview",
+      "status": "planned",
+      "when": "Q1 2027",
+      "sort": 202703,
+      "wave": "FY27 Q3 (Jan-Mar 2027) [Public]",
+      "description": "Eventstream connectors can now use Fabric workspace identity to authenticate to streaming sources in private networks through a streaming virtual network data gateway. Now you can keep traffic off the public internet and avoid storing or rotating keys and secrets. This capability is available first for Azure Event Hubs, with support for more sources planned soon.",
+      "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
+      "first_seen": "2026-12-28",
       "moved_from": null
     },
     {
@@ -2312,6 +2280,22 @@
       "wave": "2026 Wave 1 (Rubidium) (Public)",
       "description": "Ability to configure retention between 1 to 30 days",
       "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse",
+      "first_seen": "2026-12-08",
+      "moved_from": null
+    },
+    {
+      "id": "e326538e-d31f-f111-8341-6045bd0a8ec1",
+      "title": "Add to preset for Power BI visuals",
+      "product_id": "642a8375-05fc-ee11-a1ff-000d3a341a60",
+      "product": "Power BI",
+      "type": "ga",
+      "type_label": "General availability",
+      "status": "shipped",
+      "when": "Q4 2026",
+      "sort": 202612,
+      "wave": "2025 Wave 2 (Krypton) (Public)",
+      "description": "Take the formatting on an individual visual and add it to the custom report theme for re-use on other visuals in the same report or a new report.",
+      "url": "https://roadmap.fabric.microsoft.com/?product=powerbi",
       "first_seen": "2026-12-08",
       "moved_from": null
     },
@@ -2636,6 +2620,22 @@
       "moved_from": null
     },
     {
+      "id": "4ffd1a22-b7bb-f111-aaad-000d3a373559",
+      "title": "Filter action button to show filter options on the visual",
+      "product_id": "642a8375-05fc-ee11-a1ff-000d3a341a60",
+      "product": "Power BI",
+      "type": "ga",
+      "type_label": "General availability",
+      "status": "shipped",
+      "when": "Q4 2026",
+      "sort": 202612,
+      "wave": "2026 Wave 1 (Rubidium) (Public)",
+      "description": "Bringing the filter pane to your visual with a new top level action buttons in your visual title.",
+      "url": "https://roadmap.fabric.microsoft.com/?product=powerbi",
+      "first_seen": "2026-12-08",
+      "moved_from": null
+    },
+    {
       "id": "afcd2c3d-5bb2-f111-aaab-70a8a5afd4dd",
       "title": "Fuzzy string match is available across Microsoft SQL offerings",
       "product_id": "347da228-ea54-ef11-a317-0022480a694f",
@@ -2663,6 +2663,22 @@
       "sort": 202612,
       "wave": "2025 Wave 2 (Krypton) (Public)",
       "description": "A new core visual in Power BI -- the gantt chart, visualizing all your product tasks in a Power BI report.",
+      "url": "https://roadmap.fabric.microsoft.com/?product=powerbi",
+      "first_seen": "2026-12-08",
+      "moved_from": null
+    },
+    {
+      "id": "ba851f2d-d21f-f111-8341-6045bd0a8ec1",
+      "title": "List slicer with dropdown mode",
+      "product_id": "642a8375-05fc-ee11-a1ff-000d3a341a60",
+      "product": "Power BI",
+      "type": "ga",
+      "type_label": "General availability",
+      "status": "shipped",
+      "when": "Q4 2026",
+      "sort": 202612,
+      "wave": "2025 Wave 2 (Krypton) (Public)",
+      "description": "List slicer with drop down mode and advanced search options.",
       "url": "https://roadmap.fabric.microsoft.com/?product=powerbi",
       "first_seen": "2026-12-08",
       "moved_from": null

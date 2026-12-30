@@ -2149,7 +2149,8 @@
   },
   "cde82016-24a6-f011-bbd3-000d3a5b0efa": {
     "first_seen": "2026-12-08",
-    "when": "Q4 2026"
+    "when": "Q1 2027",
+    "moved_from": "Q4 2026"
   },
   "123d1b43-24a6-f011-bbd3-000d3a5b0efa": {
     "first_seen": "2026-12-08",
@@ -2712,7 +2713,8 @@
   },
   "b3544bc9-afb7-f111-aaab-7ced8d70b853": {
     "first_seen": "2026-12-08",
-    "when": "Q4 2026"
+    "when": "Q1 2027",
+    "moved_from": "Q4 2026"
   },
   "e15d3bcf-0db6-f111-aaab-7ced8d70bf41": {
     "first_seen": "2026-12-08",

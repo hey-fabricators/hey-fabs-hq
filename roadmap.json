@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:41:34+00:00",
+  "generated_at": "2026-12-30T06:34:39+00:00",
   "source": "https://roadmap.fabric.microsoft.com",
   "products": [
     {
@@ -860,22 +860,6 @@
       "moved_from": null
     },
     {
-      "id": "b3544bc9-afb7-f111-aaab-7ced8d70b853",
-      "title": "Unified GetData Full Page Experience",
-      "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
-      "product": "Real-Time Intelligence",
-      "type": "ga",
-      "type_label": "General availability",
-      "status": "planned",
-      "when": "Q4 2026",
-      "sort": 202612,
-      "wave": "2026 Wave 1 (Rubidium) (Public)",
-      "description": "Unified GetData Full Page Experience is a unified, full-screen workflow for completing a data-ingestion job from entry points such as Real-Time Hub, Eventhouse, and Eventstream. It guides users through source discovery, connector configuration, preview, optional schema handling and transformation, destination setup, and creation or update of the required ingestion pipeline—with autosave and resume support.",
-      "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
-      "first_seen": "2026-12-08",
-      "moved_from": null
-    },
-    {
       "id": "49ca9d78-7cd1-f111-a059-0022480a4051",
       "title": "Vnode utilization in Query Insights SQL pool insights",
       "product_id": "fa3a73cd-dcd6-ee11-9079-000d3a310f67",
@@ -888,22 +872,6 @@
       "wave": "2023 Wave 2 (Germanium) - (public)",
       "description": "See how much compute your SQL pools use, directly in T-SQL. The queryinsights.sql_pool_insights view now includes vnode utilization for all pools: vnodes_used shows how many vnodes a pool used, max_vnodes_available shows the most it can use, and includes_cache_vnodes shows when vnodes kept warm for read caching are counted. Compare usage to the limit to spot pools that are close to full, check whether slow queries ran during busy periods by joining with…",
       "url": "https://roadmap.fabric.microsoft.com/?product=datawarehouse",
-      "first_seen": "2026-12-08",
-      "moved_from": null
-    },
-    {
-      "id": "cde82016-24a6-f011-bbd3-000d3a5b0efa",
-      "title": "Workspace Private Link Support for Eventstream",
-      "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
-      "product": "Real-Time Intelligence",
-      "type": "ga",
-      "type_label": "General availability",
-      "status": "planned",
-      "when": "Q4 2026",
-      "sort": 202612,
-      "wave": "2025 Wave 2 (Krypton) (Public)",
-      "description": "Private Link enables secure, private connectivity between your virtual network and Microsoft Fabric, eliminating exposure to the public internet. With Eventstream’s integration with Workspace Private Link, you gain granular access control at the workspace level enhancing data security by minimizing the risk of unauthorized access and potential data breaches.",
-      "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
       "first_seen": "2026-12-08",
       "moved_from": null
     },
@@ -1980,6 +1948,22 @@
       "moved_from": null
     },
     {
+      "id": "b3544bc9-afb7-f111-aaab-7ced8d70b853",
+      "title": "Unified GetData Full Page Experience",
+      "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
+      "product": "Real-Time Intelligence",
+      "type": "ga",
+      "type_label": "General availability",
+      "status": "planned",
+      "when": "Q1 2027",
+      "sort": 202703,
+      "wave": "2026 Wave 1 (Rubidium) (Public)",
+      "description": "Unified GetData Full Page Experience is a unified, full-screen workflow for completing a data-ingestion job from entry points such as Real-Time Hub, Eventhouse, and Eventstream. It guides users through source discovery, connector configuration, preview, optional schema handling and transformation, destination setup, and creation or update of the required ingestion pipeline—with autosave and resume support.",
+      "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
+      "first_seen": "2026-12-08",
+      "moved_from": "Q4 2026"
+    },
+    {
       "id": "403b7b13-0ca4-f011-bbd3-000d3a5b0efa",
       "title": "Unify batch & streaming data platforms with CopyJob & Real-Time Intelligence",
       "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
@@ -2058,6 +2042,22 @@
       "url": "https://roadmap.fabric.microsoft.com/?product=sqldatabase",
       "first_seen": "2026-12-15",
       "moved_from": null
+    },
+    {
+      "id": "cde82016-24a6-f011-bbd3-000d3a5b0efa",
+      "title": "Workspace Private Link Support for Eventstream",
+      "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
+      "product": "Real-Time Intelligence",
+      "type": "ga",
+      "type_label": "General availability",
+      "status": "planned",
+      "when": "Q1 2027",
+      "sort": 202703,
+      "wave": "2025 Wave 2 (Krypton) (Public)",
+      "description": "Private Link enables secure, private connectivity between your virtual network and Microsoft Fabric, eliminating exposure to the public internet. With Eventstream’s integration with Workspace Private Link, you gain granular access control at the workspace level enhancing data security by minimizing the risk of unauthorized access and potential data breaches.",
+      "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence",
+      "first_seen": "2026-12-08",
+      "moved_from": "Q4 2026"
     },
     {
       "id": "7c18efd5-e4c0-f011-bbd3-000d3a5b0efa",

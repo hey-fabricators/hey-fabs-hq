@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:34:39+00:00",
+  "generated_at": "2026-12-30T17:02:20+00:00",
   "source": "https://roadmap.fabric.microsoft.com",
   "products": [
     {
@@ -85,8 +85,8 @@
   ],
   "failed_products": [],
   "counts": {
-    "total": 1154,
-    "planned": 135,
+    "total": 1158,
+    "planned": 139,
     "shipped": 1019,
     "products": 16
   },
@@ -1548,6 +1548,22 @@
       "moved_from": null
     },
     {
+      "id": "555073fd-24b0-f111-aaab-70a8a59cb66a",
+      "title": "Granular runtime lineage for Spark, Pipelines, and Copy Job",
+      "product_id": "796a0af7-2dc7-ee11-9079-000d3a3419a8",
+      "product": "Administration, Governance and Security",
+      "type": "preview",
+      "type_label": "Public preview",
+      "status": "planned",
+      "when": "Q1 2027",
+      "sort": 202703,
+      "wave": "FY27 Q3 (Jan-Mar 2027) [Public]",
+      "description": "Capture granular runtime lineage for Spark, Pipelines, and Copy Job in Microsoft Fabric. For Spark, this includes file-, table-, and column-level relationships. Lineage events are captured using the OpenLineage standard and stored in OneLake, enabling organizations to trace actual data movement, assess downstream impact, and integrate lineage into their existing governance tools.",
+      "url": "https://roadmap.fabric.microsoft.com/?product=administration,governanceandsecurity",
+      "first_seen": "2026-12-30",
+      "moved_from": null
+    },
+    {
       "id": "409987af-d649-f111-bec7-6045bd00f506",
       "title": "Lakehouse Delta table change feed connector for Eventstream",
       "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
@@ -1641,6 +1657,22 @@
       "description": "",
       "url": "https://roadmap.fabric.microsoft.com/?product=datafactory",
       "first_seen": "2026-12-08",
+      "moved_from": null
+    },
+    {
+      "id": "35456e46-22b0-f111-aaab-70a8a59cb66a",
+      "title": "OneLake catalog Search API - Semantic Search support",
+      "product_id": "796a0af7-2dc7-ee11-9079-000d3a3419a8",
+      "product": "Administration, Governance and Security",
+      "type": "preview",
+      "type_label": "Public preview",
+      "status": "planned",
+      "when": "Q1 2027",
+      "sort": 202703,
+      "wave": "FY27 Q3 (Jan-Mar 2027) [Public]",
+      "description": "Enable semantic search in OneLake Catalog, allowing users to discover data assets based on business meaning and intent rather than exact keyword matches.",
+      "url": "https://roadmap.fabric.microsoft.com/?product=administration,governanceandsecurity",
+      "first_seen": "2026-12-30",
       "moved_from": null
     },
     {
@@ -2092,6 +2124,22 @@
       "moved_from": null
     },
     {
+      "id": "2a41de53-24b0-f111-aaab-70a8a59cb66a",
+      "title": "Discover Fabric items and request access",
+      "product_id": "796a0af7-2dc7-ee11-9079-000d3a3419a8",
+      "product": "Administration, Governance and Security",
+      "type": "preview",
+      "type_label": "Public preview",
+      "status": "planned",
+      "when": "Q2 2027",
+      "sort": 202706,
+      "wave": "FY27 Q4 (Apr-June 2027) [Public]",
+      "description": "Enable users to discover relevant data assets they do not currently have access to and seamlessly request access directly from the catalog experience.",
+      "url": "https://roadmap.fabric.microsoft.com/?product=administration,governanceandsecurity",
+      "first_seen": "2026-12-30",
+      "moved_from": null
+    },
+    {
       "id": "3253d652-cf9c-f111-b8db-6045bd02b37f",
       "title": "Eventhouse Onboarding in copilot [PuPr]",
       "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
@@ -2121,6 +2169,22 @@
       "description": "Fabric feature store is a centralized system that manages the data inputs, called features, that power machine learning models. It bridges raw data and ML models, giving teams one place to define, store, serve, and discover features instead of each team building its own pipelines.",
       "url": "https://roadmap.fabric.microsoft.com/?product=datascience",
       "first_seen": "2026-12-08",
+      "moved_from": null
+    },
+    {
+      "id": "b3a79b18-21b0-f111-aaab-70a8a59cb66a",
+      "title": "Granular lineage graph API",
+      "product_id": "796a0af7-2dc7-ee11-9079-000d3a3419a8",
+      "product": "Administration, Governance and Security",
+      "type": "preview",
+      "type_label": "Public preview",
+      "status": "planned",
+      "when": "Q2 2027",
+      "sort": 202706,
+      "wave": "FY27 Q4 (Apr-June 2027) [Public]",
+      "description": "Programmatically explore granular lineage across Microsoft Fabric using new REST APIs. Users and applications can trace upstream dependencies and downstream impact across items and their underlying objects, including tables and columns, across workspaces. This enables organizations to automate impact analysis, troubleshoot data dependencies, and integrate Fabric lineage into their governance solutions.",
+      "url": "https://roadmap.fabric.microsoft.com/?product=administration,governanceandsecurity",
+      "first_seen": "2026-12-30",
       "moved_from": null
     },
     {

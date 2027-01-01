@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:28:19+00:00",
+  "generated_at": "2027-01-01T23:42:24+00:00",
   "channel_id": "UCjsYKYnqkgN-t0ThciAfzyw",
   "channel_url": "https://www.youtube.com/@Hey-Fabricators",
   "videos": [
@@ -20,7 +20,7 @@
       "url": "https://www.youtube.com/watch?v=UotSFGMGG1E",
       "thumbnail": "https://i.ytimg.com/vi/UotSFGMGG1E/hqdefault.jpg",
       "description": "AI is writing more of our Fabric code every week. Is anyone checking it? We use AI for our development every day, and this got us both thinking about how we use Claude to build, why experience matters more now and not less, and what happens to the junior developer pipeline when s",
-      "views": 132,
+      "views": 133,
       "is_short": false
     },
     {
